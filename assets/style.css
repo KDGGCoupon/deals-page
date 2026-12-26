@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;background:#fff8f0;color:#222;line-height:1.5}
+header{padding:20px 16px 8px;text-align:center}h1{margin:0;font-size:30px}header p{margin:4px 0;color:#555}.meta{font-size:13px}
+.sister{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}.sister a{background:#fff;border:1px solid #f0c9a0;border-radius:999px;padding:6px 14px;color:#b35400;text-decoration:none;font-weight:700}
+.toolbar{position:sticky;top:0;background:#fff8f0f2;backdrop-filter:blur(6px);padding:10px 12px;border-bottom:1px solid #f3ddc4;z-index:5}
+#q{width:100%;font-size:17px;padding:12px 14px;border:2px solid #f0a35e;border-radius:12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;-webkit-overflow-scrolling:touch}
+.tab{flex:0 0 auto;border:1px solid #e8c39a;background:#fff;border-radius:999px;padding:8px 16px;font-size:16px;cursor:pointer}
+.tab.on{background:#e8590c;color:#fff;border-color:#e8590c;font-weight:700}
+.check{display:inline-block;margin:6px 14px 0 2px;font-size:14px;color:#444}
+main{max-width:760px;margin:0 auto;padding:12px}
+h2{font-size:20px;margin:22px 4px 8px}
+.card{background:#fff;border:1px solid #f0ddc8;border-radius:14px;padding:14px;margin:0 0 10px}
+.brand{font-weight:800;color:#b35400;font-size:15px}
+.title{font-size:17px;font-weight:700;margin:2px 0 6px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.code{font-family:ui-monospace,monospace;font-size:20px;font-weight:800;letter-spacing:1px;background:#fff3e6;border:2px dashed #f0a35e;border-radius:10px;padding:6px 14px;word-break:break-all}
+.copy{background:#e8590c;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:16px;font-weight:700;cursor:pointer}
+.copy:active{transform:scale(.97)}
+.badge{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;background:#e7f5e9;color:#1e7a34}
+.badge.today{background:#ffe3e3;color:#c92a2a}.badge.soon{background:#fff3bf;color:#8a6d00}.badge.exp{background:#eee;color:#888}
+.small{font-size:14px;color:#555;margin:2px 0}
+.src{font-size:14px;color:#1971c2}
+#empty{text-align:center;color:#777;padding:30px}
+footer{max-width:760px;margin:0 auto;padding:16px;font-size:13px;color:#777}
+@media(min-width:700px){main{display:block}.card{padding:16px 18px}}
