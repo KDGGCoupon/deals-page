@@ -1,4 +1,4 @@
-const ICONS={"超商":"🏪","餐飲":"🍔","外送":"🛵","交通":"🚕","購物":"🛒","旅遊":"✈️"};
+const ICONS={"PTT熱門":"🔥","超商":"🏪","餐飲":"🍔","外送":"🛵","交通":"🚕","購物":"🛒","旅遊":"✈️"};
 let DATA=null,cat="全部";
 const $=s=>document.querySelector(s);
 function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
@@ -23,6 +23,7 @@ function render(){
   if(!groupEarliest[k]||d<groupEarliest[k])groupEarliest[k]=d}
  items.sort((a,b)=>{
   if(catOrder[a.cat]!==catOrder[b.cat])return catOrder[a.cat]-catOrder[b.cat];
+  if(a.cat==="PTT熱門")return (b.pushes||0)-(a.pushes||0);
   const ga=groupEarliest[a.cat+"|"+brandKey(a.brand)],gb=groupEarliest[b.cat+"|"+brandKey(b.brand)];
   if(ga!==gb)return ga<gb?-1:1;
   const ba=brandKey(a.brand),bb=brandKey(b.brand);
@@ -36,7 +37,7 @@ function render(){
    ${it.code?`<div class="row"><span class="code">${esc(it.code)}</span><button class="copy" data-code="${esc(it.code)}">複製代碼</button></div>`:""}
    <div class="row">${badge(it)}</div>
    <p class="small">條件：${esc(it.condition)}</p>
-   <p class="small">查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">官方來源 ↗</a></p>
+   <p class="small">查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${it.cat==="PTT熱門"?"PTT原文 ↗":"官方來源 ↗"}</a></p>
   </article>`}
  $("#list").innerHTML=html;$("#empty").hidden=items.length>0;
  document.querySelectorAll(".copy").forEach(b=>b.onclick=async()=>{
