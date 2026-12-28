@@ -13,14 +13,38 @@
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
+      "title": "Re: [情報] LINE+3",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "12/28・45推",
+      "condition": "LINE禮物 +3，回文多回報有領到，領取方式見原文",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798423580.A.C35.html",
+      "verified": "2026-12-28",
+      "pushes": 45
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] 肯德基：末日漢堡買一送一",
+      "code": "",
+      "deadline": "2026-12-30",
+      "deadlineText": "至12/30・30推",
+      "condition": "12/28–12/30末日漢堡買一送一，兩顆115元；口味評價兩極",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798442511.A.0E2.html",
+      "verified": "2026-12-28",
+      "pushes": 30
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
       "title": "[情報] 王品瘋美食問券 送石二鍋上選豬",
       "code": "",
       "deadline": "2027-12-31",
-      "deadlineText": "至2027/12/31・16推",
+      "deadlineText": "至2027/12/31・25推",
       "condition": "王品瘋美食LINE官方帳號問券送兌換券，石二鍋點鍋可換上選豬",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798398131.A.99E.html",
       "verified": "2026-12-28",
-      "pushes": 16
+      "pushes": 25
     },
     {
       "cat": "PTT熱門",
@@ -28,35 +52,11 @@
       "title": "[情報] Epic 紀念碑谷3 限免一天",
       "code": "",
       "deadline": "2026-12-28",
-      "deadlineText": "至12/28・11推",
+      "deadlineText": "至12/28・19推",
       "condition": "Epic年末連送，紀念碑谷3限免一天，記得領取",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798387258.A.E04.html",
       "verified": "2026-12-28",
-      "pushes": 11
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "[情報] 必勝客兌換隨饗券送百事可樂1.25L",
-      "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31・9推",
-      "condition": "PK雙饗卡APP優惠券匣，兌換隨饗券取餐時出示QR碼，一會員限換一次；回文多回報沒收到，疑為分眾券",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798354876.A.800.html",
-      "verified": "2026-12-28",
-      "pushes": 9
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "Re: [情報] LINE+3",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "12/28・8推",
-      "condition": "LINE禮物 +3，回文多回報有領到，領取方式見原文",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798423580.A.C35.html",
-      "verified": "2026-12-28",
-      "pushes": 8
+      "pushes": 19
     },
     {
       "cat": "PTT熱門",
@@ -64,11 +64,11 @@
       "title": "[情報] Yahoo illy 咖啡3罐$759",
       "code": "",
       "deadline": "",
-      "deadlineText": "12/28・0推",
+      "deadlineText": "12/28・3推",
       "condition": "Yahoo購物 illy咖啡3罐759元，平均單罐253元；地圖系列3罐899元",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798424239.A.7BA.html",
       "verified": "2026-12-28",
-      "pushes": 0
+      "pushes": 3
     },
     {
       "cat": "超商",
