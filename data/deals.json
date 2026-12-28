@@ -2,13 +2,13 @@
   "updatedAt": "2026-12-28",
   "categories": [
     "PTT熱門",
-    "各大速食價目表",
     "超商",
     "餐飲",
     "外送",
     "交通",
     "購物",
-    "旅遊"
+    "旅遊",
+    "各大速食價目表"
   ],
   "items": [
     {
@@ -70,18 +70,6 @@
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798424239.A.7BA.html",
       "verified": "2026-12-28",
       "pushes": 3
-    },
-    {
-      "cat": "各大速食價目表",
-      "brand": "肯德基 KFC",
-      "title": "肯德基完整餐點價目表：炸雞、漢堡、蛋撻、早餐（正餐188項）",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "每日更新",
-      "condition": "官網菜單價格，正餐／早餐、自取／外送分開看，可搜尋品項；實際以官網選門市後為準",
-      "source": "https://www.kfcclub.com.tw/",
-      "verified": "2026-12-28",
-      "link": "menu-kfc.html"
     },
     {
       "cat": "超商",
@@ -588,6 +576,18 @@
       "condition": "週五APP下單刷兆豐萬事達卡，每週50份",
       "source": "https://www.eztravel.com.tw/activity/events/member/?p=member2",
       "verified": "2026-12-27"
+    },
+    {
+      "cat": "各大速食價目表",
+      "brand": "肯德基 KFC",
+      "title": "肯德基完整餐點價目表：炸雞、漢堡、蛋撻、早餐（正餐188項）",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "每日更新",
+      "condition": "官網菜單價格，正餐／早餐、自取／外送分開看，可搜尋品項；實際以官網選門市後為準",
+      "source": "https://www.kfcclub.com.tw/",
+      "verified": "2026-12-28",
+      "link": "menu-kfc.html"
     }
   ]
 }
