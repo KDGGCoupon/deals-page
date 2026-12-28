@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>肯德基完整餐點價目表｜KFC菜單價格・早餐正餐自取外送｜Deals 蒂爾絲</title>
+<meta name="description" content="肯德基 KFC 完整餐點價目表：咔啦脆雞、漢堡、原味蛋撻、紙包雞、早餐、點心飲料單點與套餐價格，正餐／早餐、自取／外送分開看，官網菜單每日更新。">
+<meta name="keywords" content="肯德基價目表,肯德基菜單,KFC菜單價格,肯德基蛋撻價格,肯德基漢堡價格,肯德基早餐菜單,各大速食價目表">
+<meta property="og:title" content="肯德基完整餐點價目表｜Deals 蒂爾絲">
+<meta property="og:description" content="炸雞、漢堡、蛋撻、早餐完整價格，正餐／早餐、自取／外送分開看，每日更新。">
+<meta property="og:image" content="https://deals.kdggcoupon.com/assets/logo.png">
+<link rel="canonical" href="https://deals.kdggcoupon.com/menu-kfc.html">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.tab.combo.on{background:#c8102e;border-color:#c8102e}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #f0ddc8;border-radius:12px;padding:12px 14px;margin:0 0 8px}
+.name{font-size:16px;font-weight:600}.sub{font-size:13px;color:#888}
+.price{font-size:22px;font-weight:900;color:#c8102e;white-space:nowrap}
+.price small{font-size:13px;font-weight:700}
+.back{display:inline-block;margin:12px 0 0;color:#fff;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img class="brand-logo" src="assets/logo.gif" alt="Deals 蒂爾絲吉祥物"><span class="brand-name">Deals 蒂爾絲</span></div>
+  <h1>🍗 肯德基完整餐點價目表</h1>
+  <p class="subtitle">各大速食價目表・來找Deals，一起省荷包</p>
+  <p class="meta" id="meta">載入中…</p>
+  <p>自取／外送、早餐／正餐價格分開看，點分類或搜尋品名</p>
+  <nav class="sister"><a href="https://kdggcoupon.com">🍗 肯德基優惠看這裡 →</a><a href="https://psk.kdggcoupon.com">🍕 必勝客優惠看這裡 →</a></nav>
+  <a class="back" href="./">← 回優惠總整理</a>
+</header>
+<div class="toolbar">
+  <input id="q" type="search" placeholder="搜尋品項，例如：蛋撻、咔啦脆雞、紙包雞" aria-label="搜尋品項">
+  <div class="tabs" id="combos"></div>
+  <div class="tabs" id="cats"></div>
+</div>
+<main id="main" aria-live="polite"></main>
+<p id="empty" hidden>找不到符合的品項，換個關鍵字試試。</p>
+<section aria-label="肯德基價目表說明" style="max-width:760px;margin:0 auto;padding:12px 16px;font-size:14px;line-height:1.7;color:#444">
+  <h2 style="font-size:17px;color:#222">肯德基菜單價格怎麼看</h2>
+  <p>本頁整理肯德基（KFC）官網點餐系統的完整菜單：炸雞／紙包雞、漢堡／飯、原味蛋撻、點心飲料、經典炸雞桶與多人分享餐，套餐含 A經典餐、B雞汁飯餐、C雙享餐與 XL全明星餐價格。早餐時段另有早餐套餐與單點，正餐與早餐、自取與外送價格不同，可用上方按鈕切換；外送價多數比自取高。</p>
+  <h2 style="font-size:17px;color:#222">查完價目表再找優惠碼</h2>
+  <p>先用價目表確認單點與套餐原價，再到肯德基優惠專站找優惠代碼比價，省得點餐時站在櫃檯慢慢翻。麥當勞、必勝客等其他速食店價目表會陸續加入「各大速食價目表」分類。</p>
+</section>
+<footer>
+  <p>資料來源：肯德基官網點餐系統菜單，每日自動更新。價格為未選門市的預設價，套餐價含中杯飲料；部分品項為期間限定、預訂快取或限定門市，實際供應與價格以官網選門市後及門市現場為準。非官方網站。</p>
+</footer>
+<script>
+let DATA=null,comboIdx=2,catTitle="全部";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function renderCombos(){
+ $("combos").innerHTML=DATA.combos.map((c,i)=>`<button class="tab combo ${i===comboIdx?'on':''}" data-i="${i}">${c.mealPeriod}・${c.orderType}（${c.uniqueItems}項）</button>`).join("");
+ document.querySelectorAll("#combos .tab").forEach(b=>b.onclick=()=>{comboIdx=+b.dataset.i;catTitle="全部";render();});
+}
+function render(){
+ renderCombos();
+ const combo=DATA.combos[comboIdx];
+ const cats=combo.categories.filter(c=>c.items.length);
+ $("cats").innerHTML=["全部",...cats.map(c=>c.title)].map(t=>`<button class="tab ${t===catTitle?'on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join("");
+ document.querySelectorAll("#cats .tab").forEach(b=>b.onclick=()=>{catTitle=b.dataset.t;render();});
+ const q=$("q").value.trim();
+ let html="",shown=0;
+ for(const c of cats){
+   if(catTitle!=="全部"&&c.title!==catTitle)continue;
+   const seen=new Set(),rows=[];
+   for(const it of c.items){
+     const key=it.name+"|"+it.checkoutPrice;
+     if(seen.has(key))continue; seen.add(key);
+     if(q&&!it.name.includes(q))continue;
+     rows.push(it);
+   }
+   if(!rows.length)continue;
+   shown+=rows.length;
+   html+=`<h2>${esc(c.title)}（${rows.length}）</h2>`+rows.map(it=>`<div class="item"><div><div class="name">${esc(it.name)}</div>${it.endDate?`<div class="sub">供應至 ${esc(it.endDate)}</div>`:""}</div><div class="price"><small>NT$</small>${it.checkoutPrice}</div></div>`).join("");
+ }
+ $("main").innerHTML=html;
+ $("empty").hidden=shown>0;
+}
+$("q").addEventListener("input",render);
+fetch("data/menu-kfc.json").then(r=>r.json()).then(d=>{DATA=d;
+ $("meta").textContent="資料更新："+(d.fetchedAt||d.updatedAt||"").slice(0,16).replace("T"," ")+"（官網菜單）";
+ render();
+}).catch(()=>{$("main").innerHTML="<p>資料載入失敗，請重新整理。</p>";});
+</script>
+</body>
+</html>
