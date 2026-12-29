@@ -14,26 +14,14 @@
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] 蝦皮 資安補償 500蝦幣",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "12/28・88推",
-      "condition": "蝦皮資安補償500蝦幣，非所有帳號都有，請自行查看是否入帳",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798452807.A.F87.html",
-      "verified": "2026-12-29",
-      "pushes": 88
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
       "title": "[情報] line禮物 32折15（限送好友）",
       "code": "",
       "deadline": "2026-12-31",
-      "deadlineText": "至12/31・17推",
+      "deadlineText": "至12/31・37推",
       "condition": "LINE禮物優惠券滑到最底，送好友指定商品滿32元折15元，限量88000張",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
       "verified": "2026-12-29",
-      "pushes": 17
+      "pushes": 37
     },
     {
       "cat": "PTT熱門",
@@ -41,11 +29,11 @@
       "title": "[情報] 溪頭洪董百歲誕辰送20萬紅包",
       "code": "",
       "deadline": "2027-01-09",
-      "deadlineText": "1/9・15推",
+      "deadlineText": "1/9・20推",
       "condition": "1/9溪頭天文台發1000個200元紅包與1000個便當，須到天文台領取",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798462662.A.620.html",
       "verified": "2026-12-29",
-      "pushes": 15
+      "pushes": 20
     },
     {
       "cat": "PTT熱門",
@@ -53,11 +41,23 @@
       "title": "[情報] 爭鮮 豪邁吃飽飽！第8份起通通半價！",
       "code": "",
       "deadline": "2027-01-14",
-      "deadlineText": "至1/14・11推",
+      "deadlineText": "至1/14・19推",
       "condition": "1/4–1/14限定門市14:00–17:00內用，前7份原價、第8份起半價，限時60分鐘",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798465169.A.4DA.html",
       "verified": "2026-12-29",
-      "pushes": 11
+      "pushes": 19
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] PChome威克士電動起子機26件組 $588",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "12/29・16推",
+      "condition": "PChome威克士電動起子機26件組588元，作者稱平台史低（平均約799元）",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
+      "verified": "2026-12-29",
+      "pushes": 16
     },
     {
       "cat": "PTT熱門",
@@ -65,11 +65,11 @@
       "title": "[情報] 讀墨 魔戒全集(全新修訂版)$149",
       "code": "",
       "deadline": "2026-12-29",
-      "deadlineText": "至12/29・5推",
+      "deadlineText": "至12/29・11推",
       "condition": "讀墨12/29首日魔戒三部曲電子書全套149元，12/30–1/31套書77折",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798475527.A.61B.html",
       "verified": "2026-12-29",
-      "pushes": 5
+      "pushes": 11
     },
     {
       "cat": "超商",
