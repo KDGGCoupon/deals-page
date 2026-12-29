@@ -23,3 +23,5 @@ h2{font-size:20px;margin:22px 4px 8px}
 #empty{text-align:center;color:#777;padding:30px}
 footer{max-width:760px;margin:0 auto;padding:16px;font-size:13px;color:#777}
 @media(min-width:700px){main{display:block}.card{padding:16px 18px}}
+
+@media(min-width:641px){.sister{display:inline-flex;flex-direction:row;flex-wrap:wrap;justify-content:center;vertical-align:middle}.fav-wrap{display:inline-block;vertical-align:middle;margin:6px 0 0 8px!important}}
