@@ -1,7 +1,7 @@
 {
  "brand": "肯德基 KFC",
- "updatedAt": "2026-12-29",
- "fetchedAt": "2026-12-29T01:05:06+08:00",
+ "updatedAt": "2026-12-30",
+ "fetchedAt": "2026-12-30T08:22:34+08:00",
  "source": "https://olo-api.kfcclub.com.tw/menu/v1/GetQueryMenu + GetQueryFood + GetQueryFoodDetail（免登入，shopcode 空字串）",
  "note": "價格為官網點餐系統未選門市的預設價；外送價多數比自取高；部分分類為期間限定/預訂快取/限定門市，實際以官網選門市後為準。checkoutPrice 以官網列表價為準；套餐變體=明細Upa_Group+必選加價+中杯飲料38（飲料組不在明細Details，實測列表價差額驗證）。",
  "combos": [
@@ -28,7 +28,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/02/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA088",
@@ -42,7 +42,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA065",
@@ -55,8 +55,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA117",
@@ -70,7 +70,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA116",
@@ -84,7 +84,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA158",
@@ -112,17 +112,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA156",
        "name": "阿薩姆無糖紅茶(小)",
        "price": 33,
+       "listPrice": 33,
+       "originalPrice": 33,
        "checkoutPrice": 33,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/07/01",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA003",
@@ -135,8 +139,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA002",
@@ -149,8 +153,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA059",
@@ -163,8 +167,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA058",
@@ -177,8 +181,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA009",
@@ -191,8 +195,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA008",
@@ -205,8 +209,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA006",
@@ -219,8 +223,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA005",
@@ -233,8 +237,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA074",
@@ -247,8 +251,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA152",
@@ -262,7 +266,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/10/29",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA076",
@@ -275,8 +279,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA075",
@@ -289,8 +293,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA018",
@@ -303,8 +307,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA071",
@@ -317,8 +321,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -345,7 +349,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2022/11/22",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA012",
@@ -359,7 +363,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA211",
@@ -373,7 +377,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2022/11/22",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA112",
@@ -386,8 +390,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA008",
@@ -400,8 +404,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA204",
@@ -414,8 +418,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA220",
@@ -428,8 +432,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -450,7 +454,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/11",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA207",
@@ -464,7 +468,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2022/11/22",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA111",
@@ -477,8 +481,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA203",
@@ -491,8 +495,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA206",
@@ -506,7 +510,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2022/11/22",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA002",
@@ -520,7 +524,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/27",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA116",
@@ -534,7 +538,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA117",
@@ -548,7 +552,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA220",
@@ -562,7 +566,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/02/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     }
@@ -595,7 +599,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/02/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA088",
@@ -609,7 +613,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA065",
@@ -622,8 +626,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA117",
@@ -637,7 +641,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "HA116",
@@ -651,7 +655,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA158",
@@ -679,7 +683,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA003",
@@ -692,8 +696,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA059",
@@ -706,8 +710,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA009",
@@ -720,8 +724,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA006",
@@ -734,8 +738,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA074",
@@ -748,18 +752,22 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA152",
        "name": "100%蘋果汁",
        "price": 40,
+       "listPrice": 40,
+       "originalPrice": 40,
        "checkoutPrice": 40,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/10/29",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA076",
@@ -772,8 +780,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA018",
@@ -786,8 +794,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA071",
@@ -800,8 +808,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -854,7 +862,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA659",
@@ -910,7 +918,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1548",
@@ -924,7 +932,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1048",
@@ -938,7 +946,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0548",
@@ -952,7 +960,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2516",
@@ -966,7 +974,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0054",
@@ -980,7 +988,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1504",
@@ -994,7 +1002,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1004",
@@ -1008,7 +1016,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0504",
@@ -1022,7 +1030,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2004",
@@ -1036,7 +1044,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA261",
@@ -1050,7 +1058,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA776",
@@ -1064,21 +1072,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
-      },
-      {
-       "fcode": "FA248",
-       "name": "鱈魚圈圈第二件半價",
-       "price": 89,
-       "listPrice": 89,
-       "originalPrice": 89,
-       "checkoutPrice": 89,
-       "mandatoryExtra": 0,
-       "soldOut": false,
-       "limitShop": false,
-       "variantOf": null,
-       "startDate": "2026/09/02",
-       "endDate": "2026/12/28"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0056",
@@ -1092,17 +1086,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA001",
        "name": "原味蛋撻禮盒",
        "price": 257,
+       "listPrice": 257,
+       "originalPrice": 257,
        "checkoutPrice": 257,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/01/28",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -1157,7 +1155,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0142",
@@ -1171,7 +1169,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1546",
@@ -1185,7 +1183,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1046",
@@ -1199,7 +1197,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0546",
@@ -1213,7 +1211,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3027",
@@ -1227,37 +1225,217 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0146",
+       "name": "末日嚼起可樂無骨霸XL全明星餐",
+       "price": 221,
+       "listPrice": null,
+       "originalPrice": 221,
+       "checkoutPrice": 259,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1548",
+       "name": "末日嚼起可樂無骨霸A經典餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1048",
+       "name": "末日嚼起可樂無骨霸B雞汁飯餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0548",
+       "name": "末日嚼起可樂無骨霸C雙享餐",
+       "price": 185,
+       "listPrice": null,
+       "originalPrice": 185,
+       "checkoutPrice": 223,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2516",
        "name": "末日嚼起可樂無骨霸2塊",
        "price": 141,
+       "listPrice": 141,
+       "originalPrice": 141,
        "checkoutPrice": 141,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0148",
+       "name": "末日嚼起煙燻綠醬無骨霸XL全明星餐",
+       "price": 221,
+       "listPrice": null,
+       "originalPrice": 221,
+       "checkoutPrice": 259,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1549",
+       "name": "末日嚼起煙燻綠醬無骨霸A經典餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1049",
+       "name": "末日嚼起煙燻綠醬無骨霸B雞汁飯餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0549",
+       "name": "末日嚼起煙燻綠醬無骨霸C雙享餐",
+       "price": 185,
+       "listPrice": null,
+       "originalPrice": 185,
+       "checkoutPrice": 223,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2517",
        "name": "末日嚼起煙燻綠醬無骨霸兩塊",
        "price": 141,
+       "listPrice": 141,
+       "originalPrice": 141,
        "checkoutPrice": 141,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0144",
+       "name": "末日嚼起無骨雞腿霸XL全明星餐",
+       "price": 209,
+       "listPrice": null,
+       "originalPrice": 209,
+       "checkoutPrice": 247,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1547",
+       "name": "末日嚼起無骨雞腿霸A經典餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1047",
+       "name": "末日嚼起無骨雞腿霸B雞汁飯餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0547",
+       "name": "末日嚼起無骨雞腿霸C雙享餐",
+       "price": 173,
+       "listPrice": null,
+       "originalPrice": 173,
+       "checkoutPrice": 211,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2515",
        "name": "末日嚼起無骨雞腿霸兩塊",
        "price": 129,
+       "listPrice": 129,
+       "originalPrice": 129,
        "checkoutPrice": 129,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA261",
@@ -1271,7 +1449,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA164",
@@ -1285,7 +1463,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA259",
@@ -1299,7 +1477,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA165",
@@ -1313,7 +1491,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA782",
@@ -1327,7 +1505,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA783",
@@ -1341,7 +1519,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA784",
@@ -1355,7 +1533,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA262",
@@ -1369,7 +1547,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA263",
@@ -1383,7 +1561,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA393",
@@ -1397,7 +1575,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA394",
@@ -1411,7 +1589,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -1421,34 +1599,214 @@
      "sort": 4,
      "items": [
       {
+       "fcode": "CO0146",
+       "name": "末日嚼起可樂無骨霸XL全明星餐",
+       "price": 221,
+       "listPrice": null,
+       "originalPrice": 221,
+       "checkoutPrice": 259,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1548",
+       "name": "末日嚼起可樂無骨霸A經典餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1048",
+       "name": "末日嚼起可樂無骨霸B雞汁飯餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0548",
+       "name": "末日嚼起可樂無骨霸C雙享餐",
+       "price": 185,
+       "listPrice": null,
+       "originalPrice": 185,
+       "checkoutPrice": 223,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
        "fcode": "CO2516",
        "name": "末日嚼起可樂無骨霸2塊",
        "price": 141,
+       "listPrice": 141,
+       "originalPrice": 141,
        "checkoutPrice": 141,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0148",
+       "name": "末日嚼起煙燻綠醬無骨霸XL全明星餐",
+       "price": 221,
+       "listPrice": null,
+       "originalPrice": 221,
+       "checkoutPrice": 259,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1549",
+       "name": "末日嚼起煙燻綠醬無骨霸A經典餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1049",
+       "name": "末日嚼起煙燻綠醬無骨霸B雞汁飯餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0549",
+       "name": "末日嚼起煙燻綠醬無骨霸C雙享餐",
+       "price": 185,
+       "listPrice": null,
+       "originalPrice": 185,
+       "checkoutPrice": 223,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2517",
        "name": "末日嚼起煙燻綠醬無骨霸兩塊",
        "price": 141,
+       "listPrice": 141,
+       "originalPrice": 141,
        "checkoutPrice": 141,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0144",
+       "name": "末日嚼起無骨雞腿霸XL全明星餐",
+       "price": 209,
+       "listPrice": null,
+       "originalPrice": 209,
+       "checkoutPrice": 247,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1547",
+       "name": "末日嚼起無骨雞腿霸A經典餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1047",
+       "name": "末日嚼起無骨雞腿霸B雞汁飯餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0547",
+       "name": "末日嚼起無骨雞腿霸C雙享餐",
+       "price": 173,
+       "listPrice": null,
+       "originalPrice": 173,
+       "checkoutPrice": 211,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2515",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2515",
        "name": "末日嚼起無骨雞腿霸兩塊",
        "price": 129,
+       "listPrice": 129,
+       "originalPrice": 129,
        "checkoutPrice": 129,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0138",
@@ -1462,7 +1820,7 @@
        "limitShop": false,
        "variantOf": "CO2514",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1544",
@@ -1476,7 +1834,7 @@
        "limitShop": false,
        "variantOf": "CO2514",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1044",
@@ -1490,7 +1848,7 @@
        "limitShop": false,
        "variantOf": "CO2514",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0544",
@@ -1504,7 +1862,7 @@
        "limitShop": false,
        "variantOf": "CO2514",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2514",
@@ -1518,17 +1876,77 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0105",
+       "name": "爆脆無骨雞腿霸 XL全明星餐",
+       "price": 204,
+       "listPrice": null,
+       "originalPrice": 204,
+       "checkoutPrice": 242,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1528",
+       "name": "爆脆無骨雞腿霸 A經典餐",
+       "price": 142,
+       "listPrice": null,
+       "originalPrice": 142,
+       "checkoutPrice": 180,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1028",
+       "name": "爆脆無骨雞腿霸 B雞汁飯餐",
+       "price": 142,
+       "listPrice": null,
+       "originalPrice": 142,
+       "checkoutPrice": 180,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0528",
+       "name": "爆脆無骨雞腿霸 C雙享餐",
+       "price": 168,
+       "listPrice": null,
+       "originalPrice": 168,
+       "checkoutPrice": 206,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2507",
        "name": "爆脆無骨雞腿霸 2塊",
        "price": 124,
+       "listPrice": 124,
+       "originalPrice": 124,
        "checkoutPrice": 124,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0050",
@@ -1542,7 +1960,7 @@
        "limitShop": false,
        "variantOf": "CO2500",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1500",
@@ -1556,7 +1974,7 @@
        "limitShop": false,
        "variantOf": "CO2500",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1000",
@@ -1570,7 +1988,7 @@
        "limitShop": false,
        "variantOf": "CO2500",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0500",
@@ -1584,7 +2002,7 @@
        "limitShop": false,
        "variantOf": "CO2500",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2500",
@@ -1598,7 +2016,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0102",
@@ -1612,7 +2030,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1526",
@@ -1626,7 +2044,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1026",
@@ -1640,7 +2058,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0526",
@@ -1654,7 +2072,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2506",
@@ -1668,27 +2086,147 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0053",
+       "name": "青花椒香麻脆雞XL全明星餐",
+       "price": 218,
+       "listPrice": null,
+       "originalPrice": 218,
+       "checkoutPrice": 256,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2503",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1503",
+       "name": "青花椒香麻脆雞A經典餐",
+       "price": 156,
+       "listPrice": null,
+       "originalPrice": 156,
+       "checkoutPrice": 194,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2503",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1003",
+       "name": "青花椒香麻脆雞B雞汁飯餐",
+       "price": 156,
+       "listPrice": null,
+       "originalPrice": 156,
+       "checkoutPrice": 194,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2503",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0503",
+       "name": "青花椒香麻脆雞C雙享餐",
+       "price": 182,
+       "listPrice": null,
+       "originalPrice": 182,
+       "checkoutPrice": 220,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2503",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2503",
        "name": "青花椒香麻脆雞 2塊",
        "price": 138,
+       "listPrice": 138,
+       "originalPrice": 138,
        "checkoutPrice": 138,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0054",
+       "name": "義式香草紙包雞XL全明星餐",
+       "price": 211,
+       "listPrice": null,
+       "originalPrice": 211,
+       "checkoutPrice": 249,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2004",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1504",
+       "name": "義式香草紙包雞A經典餐",
+       "price": 149,
+       "listPrice": null,
+       "originalPrice": 149,
+       "checkoutPrice": 187,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2004",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1004",
+       "name": "義式香草紙包雞B雞汁飯餐",
+       "price": 149,
+       "listPrice": null,
+       "originalPrice": 149,
+       "checkoutPrice": 187,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2004",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0504",
+       "name": "義式香草紙包雞C雙享餐",
+       "price": 175,
+       "listPrice": null,
+       "originalPrice": 175,
+       "checkoutPrice": 213,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2004",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2004",
        "name": "義式香草紙包雞",
        "price": 131,
+       "listPrice": 131,
+       "originalPrice": 131,
        "checkoutPrice": 131,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -1709,7 +2247,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1546",
@@ -1723,7 +2261,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1046",
@@ -1737,7 +2275,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0546",
@@ -1751,7 +2289,7 @@
        "limitShop": false,
        "variantOf": "CO3027",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3027",
@@ -1765,7 +2303,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0056",
@@ -1779,7 +2317,7 @@
        "limitShop": false,
        "variantOf": "CO3000",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1506",
@@ -1793,7 +2331,7 @@
        "limitShop": false,
        "variantOf": "CO3000",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1006",
@@ -1807,7 +2345,7 @@
        "limitShop": false,
        "variantOf": "CO3000",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0506",
@@ -1821,7 +2359,7 @@
        "limitShop": false,
        "variantOf": "CO3000",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3000",
@@ -1835,7 +2373,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3002",
@@ -1849,7 +2387,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0057",
@@ -1862,8 +2400,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": "CO3001",
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1507",
@@ -1876,8 +2414,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": "CO3001",
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1007",
@@ -1890,8 +2428,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": "CO3001",
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0507",
@@ -1904,8 +2442,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": "CO3001",
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3001",
@@ -1918,8 +2456,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0062",
@@ -1933,7 +2471,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1512",
@@ -1947,7 +2485,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1012",
@@ -1961,7 +2499,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0512",
@@ -1975,7 +2513,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3006",
@@ -1989,7 +2527,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0067",
@@ -2003,7 +2541,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1517",
@@ -2017,7 +2555,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1017",
@@ -2031,7 +2569,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0517",
@@ -2045,7 +2583,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3011",
@@ -2059,7 +2597,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0066",
@@ -2073,7 +2611,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1516",
@@ -2087,7 +2625,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1016",
@@ -2101,7 +2639,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0516",
@@ -2115,7 +2653,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3010",
@@ -2129,7 +2667,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0122",
@@ -2143,7 +2681,7 @@
        "limitShop": false,
        "variantOf": "CO3021",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1536",
@@ -2157,7 +2695,7 @@
        "limitShop": false,
        "variantOf": "CO3021",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1036",
@@ -2171,7 +2709,7 @@
        "limitShop": false,
        "variantOf": "CO3021",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0536",
@@ -2185,7 +2723,7 @@
        "limitShop": false,
        "variantOf": "CO3021",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3021",
@@ -2199,17 +2737,77 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0124",
+       "name": "蒜香白醬脆雞飯 XL全明星餐",
+       "price": 179,
+       "listPrice": null,
+       "originalPrice": 179,
+       "checkoutPrice": 217,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3022",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1537",
+       "name": "蒜香白醬脆雞飯 A經典餐",
+       "price": 117,
+       "listPrice": null,
+       "originalPrice": 117,
+       "checkoutPrice": 155,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3022",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1037",
+       "name": "蒜香白醬脆雞飯B雞汁飯餐",
+       "price": 117,
+       "listPrice": null,
+       "originalPrice": 117,
+       "checkoutPrice": 155,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3022",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0537",
+       "name": "蒜香白醬脆雞飯 C雙享餐",
+       "price": 143,
+       "listPrice": null,
+       "originalPrice": 143,
+       "checkoutPrice": 181,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3022",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3022",
        "name": "蒜香白醬脆雞飯",
        "price": 99,
+       "listPrice": 99,
+       "originalPrice": 99,
        "checkoutPrice": 99,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -2284,11 +2882,15 @@
        "fcode": "OA657",
        "name": "北海道特濃牛奶好時光",
        "price": 115,
+       "listPrice": 115,
+       "originalPrice": 115,
        "checkoutPrice": 115,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/04",
+       "endDate": "2027/01/11"
       },
       {
        "fcode": "JA164",
@@ -2302,7 +2904,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA259",
@@ -2316,7 +2918,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA165",
@@ -2330,17 +2932,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA001",
        "name": "原味蛋撻禮盒",
        "price": 257,
+       "listPrice": 257,
+       "originalPrice": 257,
        "checkoutPrice": 257,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/01/28",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA001",
@@ -2354,7 +2960,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -2375,7 +2981,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA262",
@@ -2389,7 +2995,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA263",
@@ -2403,21 +3009,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
-      },
-      {
-       "fcode": "FA248",
-       "name": "鱈魚圈圈第二件半價",
-       "price": 89,
-       "listPrice": 89,
-       "originalPrice": 89,
-       "checkoutPrice": 89,
-       "mandatoryExtra": 0,
-       "soldOut": false,
-       "limitShop": false,
-       "variantOf": null,
-       "startDate": "2026/09/02",
-       "endDate": "2026/12/28"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA168",
@@ -2431,7 +3023,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/03",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA228",
@@ -2445,7 +3037,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA229",
@@ -2459,7 +3051,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA221",
@@ -2473,17 +3065,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/03/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA220",
        "name": "薯餅",
        "price": 40,
+       "listPrice": 40,
+       "originalPrice": 40,
        "checkoutPrice": 40,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/02/05",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA191",
@@ -2497,17 +3093,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/14",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA033",
        "name": "香酥脆薯(大)",
        "price": 69,
+       "listPrice": 69,
+       "originalPrice": 69,
        "checkoutPrice": 69,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA032",
@@ -2520,8 +3120,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA031",
@@ -2534,8 +3134,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA013",
@@ -2548,8 +3148,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "DA062",
@@ -2563,7 +3163,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA250",
@@ -2591,7 +3191,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA236",
@@ -2605,7 +3205,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA125",
@@ -2619,7 +3219,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA173",
@@ -2633,7 +3233,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA177",
@@ -2647,17 +3247,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA088",
        "name": "草苺起司冰淇淋大福",
        "price": 55,
+       "listPrice": 55,
+       "originalPrice": 55,
        "checkoutPrice": 55,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2024/09/01",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2010",
@@ -2671,17 +3275,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2000",
        "name": "咔啦脆雞",
        "price": 71,
+       "listPrice": 71,
+       "originalPrice": 71,
        "checkoutPrice": 71,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2009",
@@ -2695,7 +3303,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2003",
@@ -2709,7 +3317,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA050",
@@ -2723,7 +3331,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/01/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA141",
@@ -2736,8 +3344,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA174",
@@ -2751,7 +3359,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA071",
@@ -2764,8 +3372,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA065",
@@ -2778,8 +3386,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA548",
@@ -2793,7 +3401,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/07/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA536",
@@ -2807,7 +3415,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA393",
@@ -2821,7 +3429,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA394",
@@ -2835,7 +3443,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA391",
@@ -2849,7 +3457,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/08/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA389",
@@ -2863,7 +3471,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA390",
@@ -2877,17 +3485,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA383",
        "name": "青花椒香麻沾醬",
        "price": 16,
+       "listPrice": 16,
+       "originalPrice": 16,
        "checkoutPrice": 16,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/05/12",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA072",
@@ -2900,18 +3512,22 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA022",
        "name": "玉米濃湯(小)",
        "price": 40,
+       "listPrice": 40,
+       "originalPrice": 40,
        "checkoutPrice": 40,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA158",
@@ -2939,7 +3555,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA156",
@@ -2953,7 +3569,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA003",
@@ -2966,8 +3582,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA002",
@@ -2980,8 +3596,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA059",
@@ -2994,8 +3610,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA058",
@@ -3008,8 +3624,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA009",
@@ -3022,8 +3638,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA008",
@@ -3036,8 +3652,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA006",
@@ -3050,8 +3666,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA005",
@@ -3064,18 +3680,22 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA074",
        "name": "經典冰奶茶",
        "price": 38,
+       "listPrice": 38,
+       "originalPrice": 38,
        "checkoutPrice": 38,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA152",
@@ -3089,17 +3709,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/10/29",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA076",
        "name": "經典熱奶茶(中)",
        "price": 38,
+       "listPrice": 38,
+       "originalPrice": 38,
        "checkoutPrice": 38,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA075",
@@ -3112,8 +3736,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA018",
@@ -3126,8 +3750,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA071",
@@ -3140,8 +3764,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -3162,17 +3786,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/02/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA621",
        "name": "A+B=$69",
        "price": 69,
+       "listPrice": 69,
+       "originalPrice": 69,
        "checkoutPrice": 69,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/02/03",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -3193,7 +3821,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA784",
@@ -3207,7 +3835,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA654",
@@ -3220,8 +3848,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA775",
@@ -3235,7 +3863,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA778",
@@ -3249,7 +3877,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA779",
@@ -3263,7 +3891,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -3284,7 +3912,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA782",
@@ -3298,7 +3926,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA773",
@@ -3312,7 +3940,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA776",
@@ -3326,17 +3954,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA774",
        "name": "8塊雞分享餐",
        "price": 619,
+       "listPrice": 619,
+       "originalPrice": 619,
        "checkoutPrice": 619,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA777",
@@ -3350,7 +3982,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA780",
@@ -3364,7 +3996,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/04"
       }
      ]
     },
@@ -3376,12 +4008,72 @@
       {
        "fcode": "CO0142",
        "name": "末日漢堡XL全明星餐",
-       "price": 233,
+       "price": 195,
+       "listPrice": 233,
+       "originalPrice": 195,
        "checkoutPrice": 233,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1546",
+       "name": "末日漢堡A經典餐",
+       "price": 133,
+       "listPrice": null,
+       "originalPrice": 133,
+       "checkoutPrice": 171,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0142",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1046",
+       "name": "末日漢堡B雞汁飯餐",
+       "price": 133,
+       "listPrice": null,
+       "originalPrice": 133,
+       "checkoutPrice": 171,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0142",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0546",
+       "name": "末日漢堡C雙享餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0142",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO3027",
+       "name": "末日漢堡",
+       "price": 115,
+       "listPrice": null,
+       "originalPrice": 115,
+       "checkoutPrice": 115,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0142",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0146",
@@ -3395,7 +4087,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1548",
@@ -3409,7 +4101,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1048",
@@ -3423,7 +4115,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0548",
@@ -3437,7 +4129,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2516",
@@ -3451,7 +4143,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0144",
@@ -3465,7 +4157,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1547",
@@ -3479,7 +4171,7 @@
        "limitShop": false,
        "variantOf": "CO0144",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1047",
@@ -3493,7 +4185,7 @@
        "limitShop": false,
        "variantOf": "CO0144",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0547",
@@ -3507,7 +4199,7 @@
        "limitShop": false,
        "variantOf": "CO0144",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2515",
@@ -3521,7 +4213,7 @@
        "limitShop": false,
        "variantOf": "CO0144",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0148",
@@ -3535,7 +4227,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1549",
@@ -3549,7 +4241,7 @@
        "limitShop": false,
        "variantOf": "CO0148",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1049",
@@ -3563,7 +4255,7 @@
        "limitShop": false,
        "variantOf": "CO0148",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0549",
@@ -3577,7 +4269,7 @@
        "limitShop": false,
        "variantOf": "CO0148",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2517",
@@ -3591,17 +4283,77 @@
        "limitShop": false,
        "variantOf": "CO0148",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0122",
        "name": "青花椒醬脆雞飯XL全明星餐",
-       "price": 217,
+       "price": 179,
+       "listPrice": 217,
+       "originalPrice": 179,
        "checkoutPrice": 217,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1536",
+       "name": "青花椒醬脆雞飯 A經典餐",
+       "price": 117,
+       "listPrice": null,
+       "originalPrice": 117,
+       "checkoutPrice": 155,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0122",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1036",
+       "name": "青花椒醬脆雞飯B雞汁飯餐",
+       "price": 117,
+       "listPrice": null,
+       "originalPrice": 117,
+       "checkoutPrice": 155,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0122",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0536",
+       "name": "青花椒醬脆雞飯 C雙享餐",
+       "price": 143,
+       "listPrice": null,
+       "originalPrice": 143,
+       "checkoutPrice": 181,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0122",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO3021",
+       "name": "青花椒醬脆雞飯",
+       "price": 99,
+       "listPrice": null,
+       "originalPrice": 99,
+       "checkoutPrice": 99,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO0122",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0124",
@@ -3615,7 +4367,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1537",
@@ -3629,7 +4381,7 @@
        "limitShop": false,
        "variantOf": "CO0124",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1037",
@@ -3643,7 +4395,7 @@
        "limitShop": false,
        "variantOf": "CO0124",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0537",
@@ -3657,7 +4409,7 @@
        "limitShop": false,
        "variantOf": "CO0124",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3022",
@@ -3671,7 +4423,7 @@
        "limitShop": false,
        "variantOf": "CO0124",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0138",
@@ -3685,7 +4437,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1544",
@@ -3699,7 +4451,7 @@
        "limitShop": false,
        "variantOf": "CO0138",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1044",
@@ -3713,7 +4465,7 @@
        "limitShop": false,
        "variantOf": "CO0138",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0544",
@@ -3727,7 +4479,7 @@
        "limitShop": false,
        "variantOf": "CO0138",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2514",
@@ -3741,7 +4493,7 @@
        "limitShop": false,
        "variantOf": "CO0138",
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0105",
@@ -3755,7 +4507,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0056",
@@ -3769,7 +4521,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0050",
@@ -3782,8 +4534,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0057",
@@ -3797,7 +4549,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0054",
@@ -3811,17 +4563,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0058",
        "name": "青花椒咔啦雞腿堡XL全明星餐",
-       "price": 223,
+       "price": 185,
+       "listPrice": 223,
+       "originalPrice": 185,
        "checkoutPrice": 223,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0053",
@@ -3835,17 +4591,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0062",
        "name": "雙層咔啦雞腿堡XL全明星餐",
-       "price": 263,
+       "price": 225,
+       "listPrice": 263,
+       "originalPrice": 225,
        "checkoutPrice": 263,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0066",
@@ -3859,7 +4619,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0067",
@@ -3872,8 +4632,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -3894,7 +4654,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA782",
@@ -3908,7 +4668,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA783",
@@ -3922,7 +4682,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA784",
@@ -3936,7 +4696,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA654",
@@ -3949,8 +4709,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA775",
@@ -3964,7 +4724,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA778",
@@ -3978,7 +4738,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA779",
@@ -3992,7 +4752,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA773",
@@ -4006,7 +4766,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA776",
@@ -4020,17 +4780,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA774",
        "name": "8塊雞分享餐",
        "price": 619,
+       "listPrice": 619,
+       "originalPrice": 619,
        "checkoutPrice": 619,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA777",
@@ -4044,7 +4808,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA780",
@@ -4058,7 +4822,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/04"
       }
      ]
     },
@@ -4079,7 +4843,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -4273,8 +5037,8 @@
    ],
    "categoryCount": 13,
    "listedCategoryCount": 15,
-   "itemRows": 249,
-   "uniqueItems": 182
+   "itemRows": 295,
+   "uniqueItems": 187
   },
   {
    "mealPeriod": "正餐",
@@ -4313,7 +5077,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA659",
@@ -4369,7 +5133,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1548",
@@ -4383,7 +5147,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1048",
@@ -4397,7 +5161,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0548",
@@ -4411,7 +5175,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2516",
@@ -4425,7 +5189,7 @@
        "limitShop": false,
        "variantOf": "CO0146",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0054",
@@ -4439,7 +5203,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1504",
@@ -4453,7 +5217,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1004",
@@ -4467,7 +5231,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0504",
@@ -4481,7 +5245,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2004",
@@ -4495,7 +5259,7 @@
        "limitShop": false,
        "variantOf": "CO1004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA261",
@@ -4509,7 +5273,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA776",
@@ -4523,21 +5287,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
-      },
-      {
-       "fcode": "FA248",
-       "name": "鱈魚圈圈第二件半價",
-       "price": 89,
-       "listPrice": 89,
-       "originalPrice": 89,
-       "checkoutPrice": 89,
-       "mandatoryExtra": 0,
-       "soldOut": false,
-       "limitShop": false,
-       "variantOf": null,
-       "startDate": "2026/09/02",
-       "endDate": "2026/12/28"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0056",
@@ -4551,7 +5301,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA001",
@@ -4565,7 +5315,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/01/28",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -4620,37 +5370,217 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0142",
+       "name": "末日漢堡XL全明星餐",
+       "price": 200,
+       "listPrice": null,
+       "originalPrice": 200,
+       "checkoutPrice": 238,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1546",
+       "name": "末日漢堡A經典餐",
+       "price": 138,
+       "listPrice": null,
+       "originalPrice": 138,
+       "checkoutPrice": 176,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1046",
+       "name": "末日漢堡B雞汁飯餐",
+       "price": 138,
+       "listPrice": null,
+       "originalPrice": 138,
+       "checkoutPrice": 176,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0546",
+       "name": "末日漢堡C雙享餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3027",
        "name": "末日漢堡",
        "price": 120,
+       "listPrice": 120,
+       "originalPrice": 120,
        "checkoutPrice": 120,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0146",
+       "name": "末日嚼起可樂無骨霸XL全明星餐",
+       "price": 226,
+       "listPrice": null,
+       "originalPrice": 226,
+       "checkoutPrice": 264,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1548",
+       "name": "末日嚼起可樂無骨霸A經典餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1048",
+       "name": "末日嚼起可樂無骨霸B雞汁飯餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0548",
+       "name": "末日嚼起可樂無骨霸C雙享餐",
+       "price": 190,
+       "listPrice": null,
+       "originalPrice": 190,
+       "checkoutPrice": 228,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2516",
        "name": "末日嚼起可樂無骨霸2塊",
        "price": 146,
+       "listPrice": 146,
+       "originalPrice": 146,
        "checkoutPrice": 146,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0148",
+       "name": "末日嚼起煙燻綠醬無骨霸XL全明星餐",
+       "price": 226,
+       "listPrice": null,
+       "originalPrice": 226,
+       "checkoutPrice": 264,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1549",
+       "name": "末日嚼起煙燻綠醬無骨霸A經典餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1049",
+       "name": "末日嚼起煙燻綠醬無骨霸B雞汁飯餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0549",
+       "name": "末日嚼起煙燻綠醬無骨霸C雙享餐",
+       "price": 190,
+       "listPrice": null,
+       "originalPrice": 190,
+       "checkoutPrice": 228,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2517",
        "name": "末日嚼起煙燻綠醬無骨霸兩塊",
        "price": 146,
+       "listPrice": 146,
+       "originalPrice": 146,
        "checkoutPrice": 146,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0144",
@@ -4664,7 +5594,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1547",
@@ -4678,7 +5608,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1047",
@@ -4692,7 +5622,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0547",
@@ -4706,7 +5636,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2515",
@@ -4720,7 +5650,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA261",
@@ -4734,7 +5664,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA164",
@@ -4748,7 +5678,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA259",
@@ -4762,7 +5692,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA165",
@@ -4776,17 +5706,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA782",
        "name": "末日嚼起無骨雞腿霸沾沾樂分享盒",
        "price": 524,
+       "listPrice": 524,
+       "originalPrice": 524,
        "checkoutPrice": 524,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA783",
@@ -4800,7 +5734,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA784",
@@ -4814,7 +5748,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA262",
@@ -4828,7 +5762,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA263",
@@ -4842,7 +5776,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA393",
@@ -4856,7 +5790,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA394",
@@ -4870,7 +5804,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -4880,24 +5814,144 @@
      "sort": 4,
      "items": [
       {
+       "fcode": "CO0146",
+       "name": "末日嚼起可樂無骨霸XL全明星餐",
+       "price": 226,
+       "listPrice": null,
+       "originalPrice": 226,
+       "checkoutPrice": 264,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1548",
+       "name": "末日嚼起可樂無骨霸A經典餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1048",
+       "name": "末日嚼起可樂無骨霸B雞汁飯餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0548",
+       "name": "末日嚼起可樂無骨霸C雙享餐",
+       "price": 190,
+       "listPrice": null,
+       "originalPrice": 190,
+       "checkoutPrice": 228,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2516",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
        "fcode": "CO2516",
        "name": "末日嚼起可樂無骨霸2塊",
        "price": 146,
+       "listPrice": 146,
+       "originalPrice": 146,
        "checkoutPrice": 146,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0148",
+       "name": "末日嚼起煙燻綠醬無骨霸XL全明星餐",
+       "price": 226,
+       "listPrice": null,
+       "originalPrice": 226,
+       "checkoutPrice": 264,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1549",
+       "name": "末日嚼起煙燻綠醬無骨霸A經典餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1049",
+       "name": "末日嚼起煙燻綠醬無骨霸B雞汁飯餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0549",
+       "name": "末日嚼起煙燻綠醬無骨霸C雙享餐",
+       "price": 190,
+       "listPrice": null,
+       "originalPrice": 190,
+       "checkoutPrice": 228,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2517",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2517",
        "name": "末日嚼起煙燻綠醬無骨霸兩塊",
        "price": 146,
+       "listPrice": 146,
+       "originalPrice": 146,
        "checkoutPrice": 146,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0144",
@@ -4911,7 +5965,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1547",
@@ -4925,7 +5979,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1047",
@@ -4939,7 +5993,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0547",
@@ -4953,7 +6007,7 @@
        "limitShop": false,
        "variantOf": "CO2515",
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2515",
@@ -4967,37 +6021,217 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0138",
+       "name": "爆脆無骨雞腿霸2塊+沾醬 XL全明星餐",
+       "price": 221,
+       "listPrice": null,
+       "originalPrice": 221,
+       "checkoutPrice": 259,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2514",
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1544",
+       "name": "爆脆無骨雞腿霸2塊+沾醬 A經典餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2514",
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1044",
+       "name": "爆脆無骨雞腿霸2塊+沾醬 B雞汁飯餐",
+       "price": 159,
+       "listPrice": null,
+       "originalPrice": 159,
+       "checkoutPrice": 197,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2514",
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0544",
+       "name": "爆脆無骨雞腿霸2塊+沾醬 C雙享餐",
+       "price": 185,
+       "listPrice": null,
+       "originalPrice": 185,
+       "checkoutPrice": 223,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2514",
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2514",
        "name": "爆脆無骨雞腿霸2塊+沾醬",
        "price": 141,
+       "listPrice": 141,
+       "originalPrice": 141,
        "checkoutPrice": 141,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/09/02",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0105",
+       "name": "爆脆無骨雞腿霸 XL全明星餐",
+       "price": 209,
+       "listPrice": null,
+       "originalPrice": 209,
+       "checkoutPrice": 247,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1528",
+       "name": "爆脆無骨雞腿霸 A經典餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1028",
+       "name": "爆脆無骨雞腿霸 B雞汁飯餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0528",
+       "name": "爆脆無骨雞腿霸 C雙享餐",
+       "price": 173,
+       "listPrice": null,
+       "originalPrice": 173,
+       "checkoutPrice": 211,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2507",
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2507",
        "name": "爆脆無骨雞腿霸 2塊",
        "price": 129,
+       "listPrice": 129,
+       "originalPrice": 129,
        "checkoutPrice": 129,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/04/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0050",
+       "name": "吮指雙雞XL全明星餐",
+       "price": 209,
+       "listPrice": null,
+       "originalPrice": 209,
+       "checkoutPrice": 247,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2500",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1500",
+       "name": "吮指雙雞A經典餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2500",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1000",
+       "name": "吮指雙雞B雞汁飯餐",
+       "price": 147,
+       "listPrice": null,
+       "originalPrice": 147,
+       "checkoutPrice": 185,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2500",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0500",
+       "name": "吮指雙雞C雙享餐",
+       "price": 173,
+       "listPrice": null,
+       "originalPrice": 173,
+       "checkoutPrice": 211,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO2500",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2500",
        "name": "咔啦脆雞2塊",
        "price": 129,
+       "listPrice": 129,
+       "originalPrice": 129,
        "checkoutPrice": 129,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0102",
@@ -5011,7 +6245,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1526",
@@ -5025,7 +6259,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1026",
@@ -5039,7 +6273,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0526",
@@ -5053,7 +6287,7 @@
        "limitShop": false,
        "variantOf": "CO2506",
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2506",
@@ -5067,7 +6301,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0053",
@@ -5081,7 +6315,7 @@
        "limitShop": false,
        "variantOf": "CO2503",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1503",
@@ -5095,7 +6329,7 @@
        "limitShop": false,
        "variantOf": "CO2503",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1003",
@@ -5109,7 +6343,7 @@
        "limitShop": false,
        "variantOf": "CO2503",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0503",
@@ -5123,7 +6357,7 @@
        "limitShop": false,
        "variantOf": "CO2503",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2503",
@@ -5137,7 +6371,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0054",
@@ -5151,7 +6385,7 @@
        "limitShop": false,
        "variantOf": "CO2004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1504",
@@ -5165,7 +6399,7 @@
        "limitShop": false,
        "variantOf": "CO2004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1004",
@@ -5179,7 +6413,7 @@
        "limitShop": false,
        "variantOf": "CO2004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0504",
@@ -5193,7 +6427,7 @@
        "limitShop": false,
        "variantOf": "CO2004",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2004",
@@ -5207,7 +6441,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -5217,24 +6451,144 @@
      "sort": 5,
      "items": [
       {
+       "fcode": "CO0142",
+       "name": "末日漢堡XL全明星餐",
+       "price": 200,
+       "listPrice": null,
+       "originalPrice": 200,
+       "checkoutPrice": 238,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1546",
+       "name": "末日漢堡A經典餐",
+       "price": 138,
+       "listPrice": null,
+       "originalPrice": 138,
+       "checkoutPrice": 176,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1046",
+       "name": "末日漢堡B雞汁飯餐",
+       "price": 138,
+       "listPrice": null,
+       "originalPrice": 138,
+       "checkoutPrice": 176,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0546",
+       "name": "末日漢堡C雙享餐",
+       "price": 164,
+       "listPrice": null,
+       "originalPrice": 164,
+       "checkoutPrice": 202,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3027",
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
        "fcode": "CO3027",
        "name": "末日漢堡",
        "price": 120,
+       "listPrice": 120,
+       "originalPrice": 120,
        "checkoutPrice": 120,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0056",
+       "name": "咔啦雞腿堡XL全明星餐",
+       "price": 180,
+       "listPrice": null,
+       "originalPrice": 180,
+       "checkoutPrice": 218,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3000",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1506",
+       "name": "咔啦雞腿堡A經典餐",
+       "price": 118,
+       "listPrice": null,
+       "originalPrice": 118,
+       "checkoutPrice": 156,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3000",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1006",
+       "name": "咔啦雞腿堡B雞汁飯餐",
+       "price": 118,
+       "listPrice": null,
+       "originalPrice": 118,
+       "checkoutPrice": 156,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3000",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0506",
+       "name": "咔啦雞腿堡C雙享餐",
+       "price": 144,
+       "listPrice": null,
+       "originalPrice": 144,
+       "checkoutPrice": 182,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3000",
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3000",
        "name": "咔啦雞腿堡",
        "price": 100,
+       "listPrice": 100,
+       "originalPrice": 100,
        "checkoutPrice": 100,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2025/02/19",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3002",
@@ -5248,17 +6602,77 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0057",
+       "name": "花生熔岩咔啦雞腿堡XL全明星餐",
+       "price": 212,
+       "listPrice": null,
+       "originalPrice": 212,
+       "checkoutPrice": 250,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3001",
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1507",
+       "name": "花生熔岩咔啦雞腿堡A經典餐",
+       "price": 150,
+       "listPrice": null,
+       "originalPrice": 150,
+       "checkoutPrice": 188,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3001",
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1007",
+       "name": "花生熔岩咔啦雞腿堡B雞汁飯餐",
+       "price": 150,
+       "listPrice": null,
+       "originalPrice": 150,
+       "checkoutPrice": 188,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3001",
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0507",
+       "name": "花生熔岩咔啦雞腿堡C雙享餐",
+       "price": 176,
+       "listPrice": null,
+       "originalPrice": 176,
+       "checkoutPrice": 214,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3001",
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3001",
        "name": "花生熔岩咔啦雞腿堡",
        "price": 132,
+       "listPrice": 132,
+       "originalPrice": 132,
        "checkoutPrice": 132,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0062",
@@ -5272,7 +6686,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1512",
@@ -5286,7 +6700,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1012",
@@ -5300,7 +6714,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0512",
@@ -5314,7 +6728,7 @@
        "limitShop": false,
        "variantOf": "CO3006",
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3006",
@@ -5328,7 +6742,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0067",
@@ -5342,7 +6756,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1517",
@@ -5356,7 +6770,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1017",
@@ -5370,7 +6784,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0517",
@@ -5384,7 +6798,7 @@
        "limitShop": false,
        "variantOf": "CO3011",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3011",
@@ -5398,7 +6812,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0066",
@@ -5412,7 +6826,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1516",
@@ -5426,7 +6840,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1016",
@@ -5440,7 +6854,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0516",
@@ -5454,7 +6868,7 @@
        "limitShop": false,
        "variantOf": "CO3010",
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3010",
@@ -5468,17 +6882,77 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/13",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0122",
+       "name": "青花椒醬脆雞飯XL全明星餐",
+       "price": 184,
+       "listPrice": null,
+       "originalPrice": 184,
+       "checkoutPrice": 222,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3021",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1536",
+       "name": "青花椒醬脆雞飯 A經典餐",
+       "price": 122,
+       "listPrice": null,
+       "originalPrice": 122,
+       "checkoutPrice": 160,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3021",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO1036",
+       "name": "青花椒醬脆雞飯B雞汁飯餐",
+       "price": 122,
+       "listPrice": null,
+       "originalPrice": 122,
+       "checkoutPrice": 160,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3021",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
+      },
+      {
+       "fcode": "CO0536",
+       "name": "青花椒醬脆雞飯 C雙享餐",
+       "price": 148,
+       "listPrice": null,
+       "originalPrice": 148,
+       "checkoutPrice": 186,
+       "mandatoryExtra": 38,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": "CO3021",
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3021",
        "name": "青花椒醬脆雞飯",
        "price": 104,
+       "listPrice": 104,
+       "originalPrice": 104,
        "checkoutPrice": 104,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/06/08",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0124",
@@ -5492,7 +6966,7 @@
        "limitShop": false,
        "variantOf": "CO3022",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1537",
@@ -5506,7 +6980,7 @@
        "limitShop": false,
        "variantOf": "CO3022",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO1037",
@@ -5520,7 +6994,7 @@
        "limitShop": false,
        "variantOf": "CO3022",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO0537",
@@ -5534,7 +7008,7 @@
        "limitShop": false,
        "variantOf": "CO3022",
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO3022",
@@ -5548,7 +7022,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/06/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -5623,11 +7097,15 @@
        "fcode": "OA657",
        "name": "北海道特濃牛奶好時光",
        "price": 117,
+       "listPrice": 117,
+       "originalPrice": 117,
        "checkoutPrice": 117,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/04",
+       "endDate": "2027/01/11"
       },
       {
        "fcode": "JA164",
@@ -5641,7 +7119,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA259",
@@ -5655,7 +7133,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA165",
@@ -5669,7 +7147,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA001",
@@ -5683,7 +7161,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/01/28",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA001",
@@ -5697,7 +7175,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -5718,7 +7196,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA262",
@@ -5732,7 +7210,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA263",
@@ -5746,21 +7224,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
-      },
-      {
-       "fcode": "FA248",
-       "name": "鱈魚圈圈第二件半價",
-       "price": 89,
-       "listPrice": 89,
-       "originalPrice": 89,
-       "checkoutPrice": 89,
-       "mandatoryExtra": 0,
-       "soldOut": false,
-       "limitShop": false,
-       "variantOf": null,
-       "startDate": "2026/09/02",
-       "endDate": "2026/12/28"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA168",
@@ -5774,7 +7238,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/03",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA228",
@@ -5788,7 +7252,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA229",
@@ -5802,7 +7266,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA221",
@@ -5816,7 +7280,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/03/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA220",
@@ -5830,7 +7294,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/02/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA191",
@@ -5844,7 +7308,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/04/14",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA033",
@@ -5857,8 +7321,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA032",
@@ -5871,8 +7335,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA013",
@@ -5885,8 +7349,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "DA062",
@@ -5900,17 +7364,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA250",
        "name": "雞汁風味飯(加量不加價)",
        "price": 50,
+       "listPrice": 50,
+       "originalPrice": 50,
        "checkoutPrice": 50,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/10/06",
+       "endDate": "2027/01/04"
       },
       {
        "fcode": "FA235",
@@ -5924,7 +7392,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA236",
@@ -5938,7 +7406,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA125",
@@ -5952,17 +7420,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA173",
        "name": "黃金超蝦塊3塊",
        "price": 59,
+       "listPrice": 59,
+       "originalPrice": 59,
        "checkoutPrice": 59,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2024/10/18",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA177",
@@ -5976,7 +7448,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA088",
@@ -5990,7 +7462,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/09/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2010",
@@ -6004,7 +7476,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2000",
@@ -6018,7 +7490,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2009",
@@ -6032,7 +7504,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/08",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CO2003",
@@ -6046,7 +7518,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/02/19",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA050",
@@ -6060,7 +7532,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/01/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA174",
@@ -6074,7 +7546,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "FA071",
@@ -6087,8 +7559,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "JA065",
@@ -6101,8 +7573,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA548",
@@ -6116,7 +7588,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/07/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "OA536",
@@ -6130,7 +7602,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/18",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA393",
@@ -6144,7 +7616,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA394",
@@ -6158,7 +7630,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA391",
@@ -6172,7 +7644,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/08/05",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA389",
@@ -6186,7 +7658,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA390",
@@ -6200,7 +7672,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/04/21",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "CA383",
@@ -6214,7 +7686,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/05/12",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA072",
@@ -6227,8 +7699,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA022",
@@ -6241,8 +7713,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA158",
@@ -6270,7 +7742,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/07/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA003",
@@ -6283,8 +7755,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA059",
@@ -6297,8 +7769,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA009",
@@ -6311,8 +7783,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA006",
@@ -6325,8 +7797,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA074",
@@ -6339,8 +7811,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA152",
@@ -6354,7 +7826,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2025/10/29",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA076",
@@ -6367,8 +7839,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA018",
@@ -6381,8 +7853,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "EA071",
@@ -6395,8 +7867,8 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null,
-       "startDate": "2026/12/28",
-       "endDate": "2027/01/11"
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -6417,7 +7889,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA784",
@@ -6431,17 +7903,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA654",
        "name": "5塊雞桶",
        "price": 314,
+       "listPrice": 314,
+       "originalPrice": 314,
        "checkoutPrice": 314,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/12/30",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA775",
@@ -6455,7 +7931,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA778",
@@ -6469,7 +7945,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA779",
@@ -6483,7 +7959,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -6504,17 +7980,21 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/11/17",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA782",
        "name": "末日嚼起無骨雞腿霸沾沾樂分享盒",
        "price": 524,
+       "listPrice": 524,
+       "originalPrice": 524,
        "checkoutPrice": 524,
        "mandatoryExtra": 0,
        "soldOut": false,
+       "limitShop": false,
        "variantOf": null,
-       "detailMissing": true
+       "startDate": "2026/11/17",
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA773",
@@ -6528,7 +8008,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA776",
@@ -6542,7 +8022,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA774",
@@ -6556,7 +8036,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA777",
@@ -6570,7 +8050,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       },
       {
        "fcode": "AA780",
@@ -6584,7 +8064,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2026/09/02",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/04"
       }
      ]
     },
@@ -6605,7 +8085,7 @@
        "limitShop": false,
        "variantOf": null,
        "startDate": "2024/10/01",
-       "endDate": "2027/01/11"
+       "endDate": "2027/01/13"
       }
      ]
     },
@@ -6614,6 +8094,30 @@
      "title": "揪團超優惠",
      "sort": 999,
      "items": [
+      {
+       "fcode": "CO0143",
+       "name": "末日漢堡XL全明星餐",
+       "price": 200,
+       "listPrice": 238,
+       "originalPrice": 200,
+       "checkoutPrice": 238,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": null
+      },
+      {
+       "fcode": "CO0147",
+       "name": "末日嚼起可樂無骨霸XL全明星餐",
+       "price": 226,
+       "listPrice": 264,
+       "originalPrice": 226,
+       "checkoutPrice": 264,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": null
+      },
       {
        "fcode": "CO0145",
        "name": "末日嚼起無骨雞腿霸XL全明星餐",
@@ -6633,6 +8137,30 @@
        "listPrice": 264,
        "originalPrice": 226,
        "checkoutPrice": 264,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": null
+      },
+      {
+       "fcode": "CO0123",
+       "name": "青花椒醬脆雞飯 XL全明星餐",
+       "price": 184,
+       "listPrice": 222,
+       "originalPrice": 184,
+       "checkoutPrice": 222,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": null
+      },
+      {
+       "fcode": "CO0125",
+       "name": "蒜香白醬脆雞飯 XL全明星餐",
+       "price": 184,
+       "listPrice": 222,
+       "originalPrice": 184,
+       "checkoutPrice": 222,
        "mandatoryExtra": 0,
        "soldOut": false,
        "limitShop": false,
@@ -6733,14 +8261,26 @@
        "soldOut": false,
        "limitShop": false,
        "variantOf": null
+      },
+      {
+       "fcode": "CO0076",
+       "name": "青花椒香麻咔啦雞腿堡XL全明星餐",
+       "price": 190,
+       "listPrice": 228,
+       "originalPrice": 190,
+       "checkoutPrice": 228,
+       "mandatoryExtra": 0,
+       "soldOut": false,
+       "limitShop": false,
+       "variantOf": null
       }
      ]
     }
    ],
    "categoryCount": 10,
    "listedCategoryCount": 12,
-   "itemRows": 176,
-   "uniqueItems": 141
+   "itemRows": 227,
+   "uniqueItems": 176
   }
  ]
 }
