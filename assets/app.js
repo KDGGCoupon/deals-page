@@ -59,7 +59,7 @@ function render(){
 }
 fetch("data/deals.json").then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`查證日 ${d.updatedAt}・共 ${d.items.length} 條`;
- const cats=["今日精選","全部",...d.categories];
+ const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":ICONS[c]+" "+c}</button>`).join("");
  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;
   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));render()});
