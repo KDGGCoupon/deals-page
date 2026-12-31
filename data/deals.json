@@ -20,7 +20,7 @@
       "deadlineText": "12/29・100推",
       "condition": "PChome威克士電動起子機26件組588元，作者稱平台史低（平均約799元）",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
-      "verified": "2026-12-30",
+      "verified": "2026-12-31",
       "pushes": 100
     },
     {
@@ -29,11 +29,11 @@
       "title": "[情報] 淘寶部分家具免運費",
       "code": "",
       "deadline": "",
-      "deadlineText": "12/29・68推",
+      "deadlineText": "12/29・71推",
       "condition": "淘寶部分家具官方直郵免運（海快）、部分商家配合，另有尊榮包稅免費活動；聯優、ENOVA、沃時、歌德利有免運",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798540613.A.29A.html",
-      "verified": "2026-12-30",
-      "pushes": 68
+      "verified": "2026-12-31",
+      "pushes": 71
     },
     {
       "cat": "PTT熱門",
@@ -44,8 +44,20 @@
       "deadlineText": "至12/31・66推",
       "condition": "LINE禮物優惠券滑到最底，送好友指定商品滿32元折15元，限量88000張",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
-      "verified": "2026-12-30",
+      "verified": "2026-12-31",
       "pushes": 66
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "Re: [討論] 年底一些平台點數到期提醒",
+      "code": "",
+      "deadline": "2026-12-31",
+      "deadlineText": "至12/31・36推",
+      "condition": "多平台點數12/31到期提醒：OPENPOINT、環保集點、MOS金點、Hami Point、Happy Go等記得兌換；推文補充Google Play點數、全支付、運動幣等",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798591747.A.982.html",
+      "verified": "2026-12-31",
+      "pushes": 36
     },
     {
       "cat": "PTT熱門",
@@ -56,20 +68,8 @@
       "deadlineText": "12/30・35推",
       "condition": "酷澎酪梨油價格比台灣常見售價低，作者稱煮菜、拌沙拉都適合；推文提醒最低結帳金額NT$490，下單前確認容量與等級",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798598180.A.3D1.html",
-      "verified": "2026-12-30",
+      "verified": "2026-12-31",
       "pushes": 35
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "Re: [討論] 年底一些平台點數到期提醒",
-      "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31・33推",
-      "condition": "多平台點數12/31到期提醒：OPENPOINT、環保集點、MOS金點、Hami Point、Happy Go等記得兌換；推文補充Google Play點數、全支付、運動幣等",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798591747.A.982.html",
-      "verified": "2026-12-30",
-      "pushes": 33
     },
     {
       "cat": "超商",
@@ -181,7 +181,7 @@
       "deadlineText": "12/21–2027/1/27",
       "condition": "單點限外帶/內用，西湖店不適用",
       "source": "https://www.0800076666.com.tw/Info/InfoNewsDetail/195711d3a9bf443ca91f299e40f7e61c",
-      "verified": "2026-12-27"
+      "verified": "2026-12-31"
     },
     {
       "cat": "餐飲",
@@ -326,7 +326,7 @@
       "deadlineText": "至12/31",
       "condition": "註冊55688會員綁卡；加碼碼M2026，每會員限1次",
       "source": "https://www.msig-mingtai.com.tw/MobileWeb/blog/bonus/55688dd-01/",
-      "verified": "2026-12-27",
+      "verified": "2026-12-31",
       "pick": true,
       "pickOrder": 5
     },
