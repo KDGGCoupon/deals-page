@@ -91,7 +91,10 @@
       "deadlineText": "12月每週五",
       "condition": "出示HAPPY GO條碼累兌點，每週五累點/兌點各限贈一次，不含菸品",
       "source": "https://www.happygocard.com.tw/official/merchantevent/eventDetail.do?sn=20261119140956588413",
-      "verified": "2026-12-27"
+      "verified": "2026-12-27",
+      "usableWeekdays": [
+        5
+      ]
     },
     {
       "cat": "超商",
@@ -124,7 +127,11 @@
       "deadlineText": "12/12–2027/1/3 每週六日10:00–14:00",
       "condition": "門市現購，限指定時段品項",
       "source": "https://www.ettoday.net/news/20261209/3285504.htm",
-      "verified": "2026-12-27"
+      "verified": "2026-12-27",
+      "usableWeekdays": [
+        6,
+        0
+      ]
     },
     {
       "cat": "超商",
@@ -148,7 +155,11 @@
       "deadlineText": "至12/31 每週六日",
       "condition": "環保集點會員，指定環保商品",
       "source": "https://www.OKmart.com.tw/newsDetail?ID=678",
-      "verified": "2026-12-27"
+      "verified": "2026-12-27",
+      "usableWeekdays": [
+        6,
+        0
+      ]
     },
     {
       "cat": "餐飲",
@@ -475,7 +486,10 @@
       "deadlineText": "至12/31",
       "condition": "週五APP下單刷兆豐萬事達卡，每週50份",
       "source": "https://www.eztravel.com.tw/activity/events/member/?p=member2",
-      "verified": "2026-12-27"
+      "verified": "2026-12-27",
+      "usableWeekdays": [
+        5
+      ]
     },
     {
       "cat": "各大速食價目表",

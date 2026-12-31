@@ -2,11 +2,26 @@ const ICONS={"今日精選":"⭐","PTT熱門":"🔥","各大速食價目表":"�
 let DATA=null,cat="全部";
 const $=s=>document.querySelector(s);
 function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
-function badge(it){const n=daysLeft(it.deadline);if(n===null)return `<span class="badge">⏰ ${it.deadlineText}</span>`;
- if(n<0)return `<span class="badge exp">已過期 ${it.deadlineText}</span>`;
- if(n===0)return `<span class="badge today">🔥 今天最後一天</span>`;
- if(n<=3)return `<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
- return `<span class="badge">⏰ ${it.deadlineText}</span>`}
+const WD=["週日","週一","週二","週三","週四","週五","週六"];
+function badge(it){const n=daysLeft(it.deadline);let main;
+ if(n===null)main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
+ else if(n<0)main=`<span class="badge exp">已過期 ${it.deadlineText}</span>`;
+ else if(n===0)main=`<span class="badge today">🔥 活動今日結束</span>`;
+ else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
+ else main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
+ if(it.usableWeekdays&&!(n!==null&&n<0)){
+  const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
+  const days=it.usableWeekdays.map(d=>WD[d]).join("、");
+  main+=ok?` <span class="badge">✅ 今日可用（${days}限定）</span>`
+          :` <span class="badge exp">⚠️ 今日不適用（${days}限定）</span>`;
+ }
+ return main}
+function srcLabel(it){const s=it.source||"";
+ if(it.cat==="PTT熱門")return "PTT原文 ↗";
+ if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com/.test(s))return "媒體來源 ↗";
+ if(/facebook\.com/.test(s))return "品牌社群來源 ↗";
+ if(s.startsWith("/go/")||/aff(clkr|tck|ckr)/.test(s))return "官方來源（含分潤連結）↗";
+ return "官方來源 ↗"}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function card(it){
  return `<article class="card"><div class="brand">${esc(it.brand)}</div>
@@ -15,7 +30,7 @@ function card(it){
    <div class="row">${badge(it)}</div>
    <p class="small">條件：${esc(it.condition)}</p>
    ${it.link?`<div class="row"><a class="copy" style="text-decoration:none" href="${it.link}">看完整價目表 →</a></div>`:""}
-   <p class="small">查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${it.cat==="PTT熱門"?"PTT原文 ↗":"官方來源 ↗"}</a></p>
+   <p class="small">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p>
   </article>`}
 function render(){
  const q=$("#q").value.trim().toLowerCase(),only=$("#onlyCode").checked,hide=$("#hideExpired").checked;
@@ -52,13 +67,22 @@ function render(){
  for(const it of items){
   if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]} ${it.cat}</h2>`}
   html+=card(it)}
- $("#list").innerHTML=html;$("#empty").hidden=html.length>0;
+ $("#list").innerHTML=html;
+ const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
+ if(!html.length){
+  const elsewhere=q?DATA.items.filter(it=>(it.brand+it.title+it.code+it.cat).toLowerCase().includes(q)).length:0;
+  emptyEl.innerHTML=(cat!=="全部"||q)
+   ?`目前分類「${cat}」${q?`＋搜尋「${esc(q)}」`:""}沒有符合的優惠${elsewhere?`，但全部資料中有 ${elsewhere} 條符合搜尋`:""}。<br><button class="copy" id="clearFilter" style="margin-top:10px">清除分類／搜尋全部</button>`
+   :"沒有符合的優惠，換個關鍵字試試。";
+  const cf=$("#clearFilter");if(cf)cf.onclick=()=>{cat="全部";$("#q").value="";
+   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.cat==="全部"));render()};
+ }
  document.querySelectorAll(".copy").forEach(b=>b.onclick=async()=>{
   try{await navigator.clipboard.writeText(b.dataset.code)}catch(e){}
   b.textContent="已複製 ✓";setTimeout(()=>b.textContent="複製代碼",1500)});
 }
 fetch("data/deals.json").then(r=>r.json()).then(d=>{DATA=d;
- $("#updated").textContent=`查證日 ${d.updatedAt}・共 ${d.items.length} 條`;
+ $("#updated").textContent=`資料更新日 ${d.updatedAt}・共 ${d.items.length} 條（每張卡另標最後查證日）`;
  const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":ICONS[c]+" "+c}</button>`).join("");
  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;
