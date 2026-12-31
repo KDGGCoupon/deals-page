@@ -1,4 +1,4 @@
-const ICONS={"今日精選":"⭐","PTT熱門":"🔥","各大速食價目表":"📋","超商":"🏪","餐飲":"🍔","外送":"🛵","交通":"🚕","購物":"🛒","旅遊":"✈️"};
+const ICONS={"今日精選":"⭐","PTT熱門":"🔥","各大速食價目表":"📋","超商":"🏪","餐飲":"🍔","外送":"🛵","交通":"🚕","購物":"🛒","旅遊":"✈️","政府補助":"🏠"};
 let DATA=null,cat="全部";
 const $=s=>document.querySelector(s);
 function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
@@ -89,7 +89,7 @@ function render(){
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`資料更新日 ${d.updatedAt}・共 ${d.items.length} 條（每張卡另標最後查證日）`;
  const cats=["全部","今日精選",...d.categories];
- $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":ICONS[c]+" "+c}</button>`).join("");
+ $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":(ICONS[c]||"🎁")+" "+c}</button>`).join("");
  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;
   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));render()});
  ["q","onlyCode","hideExpired"].forEach(id=>$("#"+id).addEventListener("input",render));
