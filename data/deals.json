@@ -208,6 +208,17 @@
       "verified": "2026-12-30"
     },
     {
+      "cat": "餐飲",
+      "brand": "爭鮮",
+      "title": "每人前7份原價、第8份起半價（限定門市）",
+      "code": "",
+      "deadline": "2027-01-14",
+      "deadlineText": "1/4–1/14",
+      "condition": "限定門市才有，鶯歌店不在名單；附近有土城、三峽北大，詳見官網公告",
+      "source": "https://www.sushiexpress.com.tw/news_article/0/4076",
+      "verified": "2027-01-01"
+    },
+    {
       "cat": "外送",
       "brand": "Uber Eats",
       "title": "新戶首2次美食外送3折，滿99最高折200",
