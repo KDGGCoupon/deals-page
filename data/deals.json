@@ -434,15 +434,19 @@
     {
       "cat": "旅遊",
       "brand": "Klook",
-      "title": "週週檔：週日全球5折、週一門票買1送1、週三日韓5折",
+      "title": "週週檔：週一門票買1送1、週三日韓5折、週五國旅優惠、週日全球5折",
       "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "12月週週檔",
+      "deadline": "",
+      "deadlineText": "每週一、三、五、日",
       "condition": "數量有限，以結帳顯示為準",
       "source": "https://afftck.site/track/clicks/3731/c627c2bc9b0622d8fd8dec23d62e9e44246b4bcd63b2a0f90467b10471401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.klook.com%252Fzh-TW%252Fblog%252Fklook-discount-collection%252F",
-      "verified": "2026-12-27",
-      "pick": true,
-      "pickOrder": 3
+      "verified": "2026-12-31",
+      "usableWeekdays": [
+        1,
+        3,
+        5,
+        0
+      ]
     },
     {
       "cat": "旅遊",
