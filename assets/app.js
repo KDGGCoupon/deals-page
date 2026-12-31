@@ -3,17 +3,22 @@ let DATA=null,cat="全部";
 const $=s=>document.querySelector(s);
 function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
 const WD=["週日","週一","週二","週三","週四","週五","週六"];
-function badge(it){const n=daysLeft(it.deadline);let main;
+function badge(it){const n=daysLeft(it.deadline);
+ // 今日不適用優先且獨占一排，避免與「活動今日結束」並列被誤讀成今天可用
+ if(it.usableWeekdays&&!(n!==null&&n<0)){
+  const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
+  const days=it.usableWeekdays.map(d=>WD[d]).join("、");
+  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">活動期限 ${it.deadlineText}</span>`;
+ }
+ let main;
  if(n===null)main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
  else if(n<0)main=`<span class="badge exp">已過期 ${it.deadlineText}</span>`;
  else if(n===0)main=`<span class="badge today">🔥 活動今日結束</span>`;
  else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
  else main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
  if(it.usableWeekdays&&!(n!==null&&n<0)){
-  const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  main+=ok?` <span class="badge">✅ 今日可用（${days}限定）</span>`
-          :` <span class="badge exp">⚠️ 今日不適用（${days}限定）</span>`;
+  main+=` <span class="badge">✅ 今日可用（${days}限定）</span>`;
  }
  return main}
 function srcLabel(it){const s=it.source||"";
