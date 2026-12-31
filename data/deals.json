@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "categories": [
     "PTT熱門",
     "超商",
@@ -98,23 +98,25 @@
     },
     {
       "cat": "超商",
+      "brand": "全家",
+      "title": "大杯特濃咖啡買30送30：美式60杯1,650元（每杯27.5元）、拿鐵60杯1,950元（每杯32.5元）",
+      "code": "",
+      "deadline": "2027-01-01",
+      "deadlineText": "1/1 10:00開賣",
+      "condition": "限全盈+PAY購買，數量及兌換期限依全家APP公告",
+      "source": "https://www.instagram.com/p/DhmquE5E_5B/",
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 1
+    },
+    {
+      "cat": "超商",
       "brand": "萊爾富",
       "title": "Hi Café：大杯卡布奇諾買一送一、特濃美式/拿鐵第2杯5元",
       "code": "",
       "deadline": "2027-01-05",
       "deadlineText": "12/9–2027/1/5",
       "condition": "門市現購當場領取，不寄杯",
-      "source": "https://hievent.hilife.com.tw/HiShare/Menu/",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "超商",
-      "brand": "萊爾富",
-      "title": "整買零取：大杯美式買30送30、拿鐵買30送25",
-      "code": "",
-      "deadline": "2027-01-05",
-      "deadlineText": "購買至2027/1/5，兌換至2027/11/5",
-      "condition": "Hi-Life VIP APP整買零取，可跨店分次取",
       "source": "https://hievent.hilife.com.tw/HiShare/Menu/",
       "verified": "2026-12-27"
     },
