@@ -86,7 +86,7 @@ function render(){
   try{await navigator.clipboard.writeText(b.dataset.code)}catch(e){}
   b.textContent="已複製 ✓";setTimeout(()=>b.textContent="複製代碼",1500)});
 }
-fetch("data/deals.json").then(r=>r.json()).then(d=>{DATA=d;
+fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`資料更新日 ${d.updatedAt}・共 ${d.items.length} 條（每張卡另標最後查證日）`;
  const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":ICONS[c]+" "+c}</button>`).join("");
