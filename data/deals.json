@@ -8,6 +8,7 @@
     "交通",
     "購物",
     "旅遊",
+    "政府補助",
     "各大速食價目表"
   ],
   "items": [
@@ -507,6 +508,19 @@
       "usableWeekdays": [
         5
       ]
+    },
+    {
+      "cat": "政府補助",
+      "brand": "租金補貼",
+      "title": "2027租金補貼1/1上午9時開放，計畫74萬戶",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "1/1 09:00起受理",
+      "condition": "同一地址每6.88平方公尺限核1戶，超額又協議不成同批全數駁回；資格與期限依官方公告",
+      "source": "https://www.thenewslens.com/article/272025",
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 2
     },
     {
       "cat": "各大速食價目表",
