@@ -1,0 +1,19 @@
+{
+  "name": "Deals 蒂爾絲優惠總整理",
+  "short_name": "Deals蒂爾絲",
+  "description": "超商、餐飲、外送、交通、購物、旅遊優惠總整理，只列官方公開優惠，標期限與查證日。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#c8102e",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

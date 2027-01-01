@@ -6,11 +6,30 @@
 <title>Deals 蒂爾絲優惠總整理｜超商咖啡・麥當勞・Uber Eats・蝦皮・旅遊優惠碼</title>
 <meta name="description" content="超商、餐飲、外送、交通、購物、旅遊優惠總整理：7-ELEVEN與全家咖啡寄杯、麥當勞優惠、Uber Eats與foodpanda優惠碼、蝦皮優惠碼、KKday與Klook旅遊優惠，只列官方公開優惠，標期限與查證日，代碼一鍵複製。">
 <meta name="keywords" content="優惠總整理,Deals蒂爾絲,超商咖啡寄杯,麥當勞優惠,Uber Eats優惠碼,foodpanda優惠碼,蝦皮優惠碼,KKday優惠碼,Klook優惠碼,PTT省錢版熱門">
-<meta property="og:title" content="Deals 蒂爾絲｜優惠總整理">
-<meta property="og:description" content="超商・餐飲・外送・交通・購物・旅遊優惠總整理，只列官方公開優惠。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Deals 蒂爾絲">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="💰 買一送一・折扣碼・咖啡寄杯｜Deals 蒂爾絲優惠總整理">
+<meta property="og:description" content="💰 先看價格再下手：超商咖啡寄杯、餐飲買一送一、外送折扣碼、蝦皮與旅遊優惠、PTT省錢版熱門一次查，只列官方公開優惠，標期限與查證日，代碼一鍵複製。">
+<meta property="og:url" content="https://deals.kdggcoupon.com/">
 <meta property="og:image" content="https://deals.kdggcoupon.com/assets/logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Deals 蒂爾絲吉祥物">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="💰 買一送一・折扣碼・咖啡寄杯｜Deals 蒂爾絲優惠總整理">
+<meta name="twitter:description" content="💰 先看價格再下手：超商咖啡寄杯、餐飲買一送一、外送折扣碼、蝦皮與旅遊優惠、PTT省錢版熱門一次查，只列官方公開優惠，標期限與查證日，代碼一鍵複製。">
+<meta name="twitter:image" content="https://deals.kdggcoupon.com/assets/logo.png">
+<meta name="twitter:image:alt" content="Deals 蒂爾絲吉祥物">
+<meta name="theme-color" content="#c8102e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/logo.png">
+<meta name="apple-mobile-web-app-title" content="Deals蒂爾絲">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="canonical" href="https://deals.kdggcoupon.com/">
 <link rel="icon" href="/assets/logo.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=581db94280">
+<link rel="stylesheet" href="assets/style.css?v=718b544a99">
 <!-- Google tag (gtag.js) - 共用 KDGG 評估 ID，以 hostname 區分站別 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X91MT5QYYF"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-X91MT5QYYF');</script>
@@ -20,7 +39,8 @@
   <div class="brand"><img class="brand-logo" src="assets/logo.gif" alt="Deals 蒂爾絲吉祥物"><span class="brand-name"><span class="brand-en">Deals</span><span class="brand-zh">蒂爾絲</span></span></div>
   <h1>優惠總整理</h1>
   <p class="subtitle">來找Deals，一起省荷包</p>
-  <p class="sister"><a href="https://kdggcoupon.com/">🍗 肯德基優惠碼看這裡 →</a><a href="https://psk.kdggcoupon.com/">🍕 必勝客優惠碼看這裡 →</a></p>
+  <p class="cross-prompt">🍗🍕 炸雞、披薩優惠碼在姐妹站，點了直接查：</p>
+  <p class="sister"><a href="https://kdggcoupon.com/">🍗 肯德基優惠碼 KDGG →</a><a href="https://psk.kdggcoupon.com/">🍕 必勝客優惠碼 PSK →</a></p>
 
 <p class="fav-wrap" style="margin:8px 0 2px;text-align:center"><button type="button" id="favBtn" style="background:#ffd400;color:#5b4300;border:2px solid #e6b800;border-radius:999px;padding:8px 20px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25)">❤️ 加入我的最愛</button></p>
 <script>
@@ -77,7 +97,7 @@ function copyUrl(done){
 }
 overlay.querySelector('#favCopy').addEventListener('click',function(){trackFav('add_favorite_copy');copyUrl(function(ok){showToast(ok?'✅ 網址複製成功！貼到 Safari／Chrome／Edge 開啟後就能加入我的最愛':'複製失敗，請長按下方網址手動複製');});});
 overlay.querySelector('#favShare').addEventListener('click',function(){trackFav('add_favorite_share');
- var data={title:document.title,text:document.title,url:url};
+ var data={title:document.title,text:'💰 買一送一、折扣碼、咖啡寄杯、PTT熱門優惠一次查｜Deals 蒂爾絲優惠總整理',url:url};
  if(navigator.share){navigator.share(data).catch(function(){});}
  else{copyUrl(function(ok){showToast(ok?'✅ 網址已複製，可以貼給朋友了':'複製失敗，請長按下方網址手動複製');});}
 });
@@ -95,11 +115,19 @@ overlay.querySelector('#favShare').addEventListener('click',function(){trackFav(
 </div>
 <main id="list" aria-live="polite"></main>
 <p id="empty" hidden>沒有符合的優惠，換個關鍵字試試。</p>
+<section class="cross-promo" aria-label="姐妹站優惠碼">
+  <h2>🍗🍕 炸雞披薩也要省？</h2>
+  <p>肯德基、必勝客優惠代碼在姐妹站，搜餐點、看價格折數、一鍵複製代碼：</p>
+  <div class="cross-cards">
+    <a href="https://kdggcoupon.com/">🍗 肯德基優惠碼<strong>KDGG 肯德雞雞 →</strong></a>
+    <a href="https://psk.kdggcoupon.com/">🍕 必勝客優惠碼<strong>PSK 必省客 →</strong></a>
+  </div>
+</section>
 <footer>
   <p>優惠內容、期限與名額以官方頁及結帳顯示為準；限量優惠可能提前額滿。帳號專屬優惠不在此列。</p>
   <p>PTT熱門・各大速食價目表・超商・餐飲・外送・交通・購物・旅遊｜官方優惠＋PTT情報；每張卡另標最後查證日。</p>
 </footer>
-<script src="assets/app.js?v=29ebf771b2"></script>
+<script src="assets/app.js?v=d50f80c2e5"></script>
 <button id="backTop" type="button" aria-label="回到最上方" title="回到最上方">⬆ 回到最上方</button>
 <script>(function(){var b=document.getElementById('backTop'),timer=null,lastY=window.scrollY;function hide(){b.classList.remove('show');clearTimeout(timer);}window.addEventListener('scroll',function(){var y=window.scrollY,dy=y-lastY;lastY=y;if(y>600&&dy<-6){b.classList.add('show');clearTimeout(timer);timer=setTimeout(hide,1600);}else if(dy>6||y<=600){hide();}},{passive:true});b.addEventListener('click',function(){hide();var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});});})();</script>
 </body>

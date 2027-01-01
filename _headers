@@ -11,3 +11,5 @@
   Cache-Control: no-cache, must-revalidate
 /data/*.json
   Cache-Control: no-cache, must-revalidate
+/*.webmanifest
+  Cache-Control: no-cache, must-revalidate

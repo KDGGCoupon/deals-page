@@ -78,7 +78,12 @@ function shareText(it){
   if(!u)return u;if(/^https?:\/\//.test(u))return u;
   return "https://deals.kdggcoupon.com"+(u.startsWith("/")?u:"/"+u)}};
  const point=(it.condition||"").length>140?(it.condition||"").slice(0,140)+"…":(it.condition||"");
- const lines=[`【${it.brand}】${cleanTitle(it)}`];
+ // 分享第一行先講價格優惠：從標題／條件抽最有感的價格詞（只用原文數字，不推算）
+ const priceHook=(()=>{const t=`${cleanTitle(it)} ${it.condition||""}`;
+  const pats=[/買\s*\d+\s*送\s*\d+/,/買一送一/,/第\s*\d+\s*(?:份|件|杯)[^，。；\s]{0,6}半價/,/最高折\s*[\d,]+\s*元?/,/省\s*[\d,]+\s*元/,/[\d.]+\s*折/,/折\s*[\d,]+\s*元/,/[\d,]+\s*元起/,/免費[^，。；\s]{0,8}/,/[\d,]+\s*元/];
+  for(const re of pats){const m=t.match(re);if(m)return m[0].replace(/\s+/g,"")}
+  return ""})();
+ const lines=[`💰 ${priceHook?priceHook+"｜":""}【${it.brand}】${cleanTitle(it)}`];
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`重點：${point}`);
@@ -86,6 +91,7 @@ function shareText(it){
  lines.push(`期限：${it.deadlineText||"見來源"}${it.deadline&&!(it.deadlineText||"").includes(it.deadline.slice(0,4))?`（至 ${it.deadline.split("-").map(Number).join("/")}）`:""}`);
  lines.push(`來源：${abs(it.link||it.source)}`);
  lines.push("Deals 蒂爾絲優惠總整理：https://deals.kdggcoupon.com/");
+ lines.push("🍗 肯德基優惠碼：https://kdggcoupon.com/｜🍕 必勝客優惠碼：https://psk.kdggcoupon.com/");
  return lines.join("\n");
 }
 async function copyText(text){
