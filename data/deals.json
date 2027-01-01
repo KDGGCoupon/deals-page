@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "categories": [
     "PTT熱門",
     "超商",
@@ -356,6 +356,21 @@
       "condition": "基本0.88%＋餐飲/購物/娛樂加碼3%（每期上限888點）；自動扣繳任務再加1%（上限200點）；購物類依指定MCC認定、另含蝦皮消費，限直接刷卡",
       "source": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/live-plus/cashback-cash-points-method.pdf",
       "verified": "2027-01-01"
+    },
+    {
+      "cat": "購物",
+      "brand": "icash Pay",
+      "title": "週日最好Pay：全通路單筆滿200元回饋7% OPENPOINT（週日限定）",
+      "code": "",
+      "deadline": "2027-03-31",
+      "deadlineText": "2027/1/1–3/31 每週日",
+      "condition": "週日限定：限icash Pay帳戶餘額或連結銀行帳戶付款，全通路單筆滿200元(含)享7% OPENPOINT回饋；每戶每月回饋上限150點，每月總贈點上限100萬點，額滿為止",
+      "source": "https://www.icashpay.com.tw/Activity/Detail/2598",
+      "verified": "2027-01-02",
+      "usableWeekdays": [
+        0
+      ],
+      "id": "icash-pay-sunday-7pct"
     },
     {
       "cat": "購物",
