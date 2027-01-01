@@ -94,3 +94,13 @@ main{padding-bottom:88px}
 .site-header #favBtn{padding:0 20px!important;font-size:15px!important}
 .site-header .meta{margin-top:6px;font-size:12.5px;line-height:18px;min-height:18px}
 }
+
+/* R6：PTT疑額滿／早場限定徽章、每卡分享鈕 */
+.badge.warn{background:#fff4e5;color:#b54708;border:1.5px solid #f79009}
+.badge.early{background:#e6f4ff;color:#175cd3;border:1.5px solid #84caff}
+.card-suspect{border-style:dashed;border-color:#f79009;background:#fffdf8}
+.card-suspect .title{color:#666}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.card-foot .verified{margin:0}
+.share-btn{flex:none;min-height:44px;padding:8px 16px;border:2px solid #e8590c;border-radius:999px;background:#fff;color:#b35400;font-size:15px;font-weight:800;cursor:pointer}
+.share-btn:active{transform:scale(.97);background:#fff3e6}
