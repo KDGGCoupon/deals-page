@@ -31,8 +31,11 @@ function srcLabel(it){const s=it.source||"";
 function cleanTitle(it){return it.cat==="PTT熱門"?it.title.replace(/^\s*[\[【][^\]】]+[\]】]\s*/,""):it.title}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function card(it){
+ const title=cleanTitle(it);
+ // PTT 標題在來源端被截斷時（長度達上限且結尾是未完的助詞／標點），顯示層補 … 與原文連結，不改資料內容
+ const truncated=it.cat==="PTT熱門"&&it.title.length>=27&&/[的了是在與和及：，、]$/.test(title)&&!/(…|\.\.\.)$/.test(title);
  return `<article class="card"><div class="brand">${esc(it.brand)}${it.pick?' <span class="badge pick">⭐ 今日精選</span>':""}</div>
-   <div class="title">${esc(cleanTitle(it))}</div>
+   <div class="title">${esc(title)}${truncated?`… <a class="src" href="${esc(it.source)}" target="_blank" rel="noopener">看原文 ↗</a>`:""}</div>
    ${it.code?`<div class="row"><span class="code">${esc(it.code)}</span><button class="copy" data-code="${esc(it.code)}">複製代碼</button></div>`:""}
    <div class="row">${badge(it)}</div>
    <p class="small">條件：${esc(it.condition)}</p>

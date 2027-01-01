@@ -18,7 +18,9 @@
 .name{font-size:16px;font-weight:600}.sub{font-size:13px;color:#888}
 .price{font-size:22px;font-weight:900;color:#c8102e;white-space:nowrap}
 .price small{font-size:13px;font-weight:700}
+.code-link{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;color:#c8102e;font-size:14px;font-weight:800;text-decoration:none}
 .back{display:inline-flex;align-items:center;min-height:44px;margin:12px 0 0;color:#fff;background:rgba(255,255,255,.18);padding:8px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700}
+.sister{flex-direction:row;gap:8px;max-width:560px;margin:10px auto 0}.sister a{flex:1 1 0;justify-content:center;padding:8px 4px;font-size:13px;white-space:nowrap}
 </style>
 <!-- Google tag (gtag.js) - 共用 KDGG 評估 ID，以 hostname 區分站別 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X91MT5QYYF"></script>
@@ -79,7 +81,7 @@ function render(){
    }
    if(!rows.length)continue;
    shown+=rows.length;
-   html+=`<h2>${esc(catName(c.title))}（${rows.length}）</h2>`+rows.map(it=>`<div class="item"><div><div class="name">${esc(it.name)}</div>${it.endDate?`<div class="sub">供應至 ${esc(it.endDate)}</div>`:""}</div><div class="price"><small>NT$</small>${it.checkoutPrice}</div></div>`).join("");
+   html+=`<h2>${esc(catName(c.title))}（${rows.length}）</h2>`+rows.map(it=>{const m=it.name.match(/^(\d{5})[-－]/);return `<div class="item"><div><div class="name">${esc(it.name)}</div>${m?`<a class="code-link" href="https://kdggcoupon.com/?q=${m[1]}">優惠代碼 ${m[1]}・看優惠券 →</a>`:""}${it.endDate?`<div class="sub">供應至 ${esc(it.endDate)}</div>`:""}</div><div class="price"><small>NT$</small>${it.checkoutPrice}</div></div>`}).join("");
  }
  $("main").innerHTML=html;
  $("empty").hidden=shown>0;
@@ -91,7 +93,7 @@ fetch("data/menu-kfc.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d
 }).catch(()=>{$("main").innerHTML="<p>資料載入失敗，請重新整理。</p>";});
 </script>
 <button id="backTop" type="button" aria-label="回到最上方" title="回到最上方">⬆ 回到最上方</button>
-<script>(function(){var b=document.getElementById('backTop'),timer=null;function show(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',function(){b.classList.remove('show');clearTimeout(timer);timer=setTimeout(show,350)},{passive:true});show();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>
+<script>(function(){var b=document.getElementById('backTop'),timer=null,lastY=window.scrollY;function hide(){b.classList.remove('show');clearTimeout(timer);}window.addEventListener('scroll',function(){var y=window.scrollY,dy=y-lastY;lastY=y;if(y>600&&dy<-6){b.classList.add('show');clearTimeout(timer);timer=setTimeout(hide,1600);}else if(dy>6||y<=600){hide();}},{passive:true});b.addEventListener('click',function(){hide();var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});});})();</script>
 <script>
 fetch("data/menu-kfc.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="kfc"]').forEach(el=>el.textContent="官網菜單・每日更新・"+(d.updatedAt||"")+" 更新")}).catch(()=>{});
 fetch("data/menu-mcdonalds.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="mcd"]').forEach(el=>el.textContent="門市參考價・人工核對・"+(d.updatedAt||d.verified||"")+" 更新")}).catch(()=>{});
