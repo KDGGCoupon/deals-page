@@ -12,3 +12,9 @@
 - 分類/搜尋網址還原：`?cat=餐飲&q=拿鐵`（另支援 `code=1` 只看有代碼、`expired=show` 顯示已過期）；使用者改分類/搜尋時網址自動同步，複製網址就是同一個結果。
 - 分享鈕複製文案含名稱/狀態/條件/代碼/期限，連結帶 `utm_source=share&utm_medium=community&utm_campaign=2027jan_deals_<代號>`；GA 事件 `share_click`（參數 site/content_type/deal_id/cat/status，不含個資）。
 - 狀態標籤依日期判斷：尚未開始（只寫開始日、不寫剩幾天）/目前可用/已結束。開始日優先讀資料 `"startDate": "2027-01-04"`（或 start/beginDate）；沒有時從 deadlineText 的「M/D–M/D」「M/D 起/開賣/活動日」推定，PTT（發文日）與價目表不推定。**新優惠若開始日在未來，請加 startDate 或把期限文字寫成「M/D–M/D」**，才不會被誤標目前可用。
+
+## SEO 初始 HTML 與主題頁（2027-01-02）
+- 首頁與主題頁由 `worker.js` 在伺服器回應時依 `data/deals.json` 即時把未過期優惠摘要（名稱／價格或未提供／期限／查證日）寫進 `<!--SEO-SUMMARY:START-->…<!--SEO-SUMMARY:END-->`，不等 JS；PTT 熱門等資料更新自動反映。首頁 JS 渲染整段取代 `#list`，不會與摘要重複。靜態檔裡烘好的摘要是 Worker 未介入時的備援，改版面後可用 `SEO_DEALS_JSON=<正式站deals.json快照> node scripts/seo_bake.mjs` 重新烘焙（避免烘進本機未推送資料）。
+- 常青主題頁：`/coffee-deals`（超商咖啡）、`/delivery-deals`（外送優惠碼）、`/travel-deals`（旅遊優惠碼），各自獨立 title/h1/說明/自我 canonical，首頁與主題頁互相內連；`.html` 舊路徑 301 到無副檔名。
+- `?deal=` 等一般參數 canonical 合併首頁（分享仍可用）；主題頁自我 canonical，不指向首頁。
+- `sitemap.xml` 由 Worker 動態產生：lastmod＝各頁主要內容實質更新日（首頁＝deals.json 更新日、主題頁＝該主題最新查證日、價目表＝各自資料更新日），不輸出 priority/changefreq；靜態 sitemap.xml 為備援。

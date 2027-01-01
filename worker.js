@@ -3202,6 +3202,9 @@ const IMAGES = {
 const REDIRECTS = {
   "/menu-kfc.html": "/menu-kfc",
   "/menu-mcdonalds.html": "/menu-mcdonalds",
+  "/coffee-deals.html": "/coffee-deals",
+  "/delivery-deals.html": "/delivery-deals",
+  "/travel-deals.html": "/travel-deals",
   "/index.html": "/"
 };
 function pngResponse(b64) {
@@ -3215,6 +3218,133 @@ function pngResponse(b64) {
     }
   });
 }
+
+// SEO 初始 HTML：首頁與主題頁在伺服器回應時就把目前優惠摘要（名稱／價格或
+// 未提供／期限／查證日）寫進 HTML，不等 JavaScript 執行；資料直接讀
+// data/deals.json，PTT 熱門等每日更新會自動反映，不會顯示過期摘要。
+// 首頁 JS 渲染時整段取代 #list，不會與摘要重複。
+const SEO_TOPICS = {
+  "/coffee-deals": { heading: "目前超商咖啡優惠", test: it => it.cat === "超商" && /咖啡|拿鐵|美式|卡布奇諾|四季春|紅玉/.test(String(it.title || "") + String(it.brand || "")) },
+  "/delivery-deals": { heading: "目前外送優惠", test: it => it.cat === "外送" },
+  "/travel-deals": { heading: "目前旅遊優惠", test: it => it.cat === "旅遊" }
+};
+const SEO_ICONS = { "PTT熱門": "🔥", "超商": "🏪", "餐飲": "🍔", "外送": "🛵", "交通": "🚕", "購物": "🛒", "旅遊": "✈️", "政府補助": "🏠", "各大速食價目表": "📋" };
+const SEO_CAT_SLUG = { "PTT熱門": "ptt", "超商": "store", "餐飲": "food", "外送": "delivery", "交通": "transport", "購物": "shopping", "旅遊": "travel", "政府補助": "subsidy", "各大速食價目表": "menu" };
+function seoEsc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+// 與 assets/app.js 相同的固定連結代號算法，摘要卡的固定連結與 JS 版一致。
+function seoDealId(it) {
+  const given = String(it.id || it.slug || "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+  if (given) return given;
+  const base = (String(it.brand || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 24).replace(/-+$/, "")) || SEO_CAT_SLUG[it.cat] || "deal";
+  const str = [it.cat, it.brand, it.title, it.code, it.source].join("|");
+  let h1 = 0x811c9dc5, h2 = 5381;
+  for (let i = 0; i < str.length; i++) { const c = str.charCodeAt(i); h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0; h2 = ((h2 * 33) ^ c) >>> 0; }
+  return base + "-" + h1.toString(16).padStart(8, "0").slice(0, 4) + h2.toString(16).padStart(8, "0").slice(0, 4);
+}
+// 價格／優惠只摘錄標題與條件原文的數字說法，不推算；找不到就明標未提供。
+function seoPrice(it) {
+  const t = String(it.title || "") + " " + String(it.condition || "");
+  const pats = [/買\s*\d+\s*送\s*\d+/, /買一送一/, /第\s*\d+\s*(?:份|件|杯)[^，。；\s]{0,8}半價/, /最高折\s*[\d,]+\s*元?/, /滿\s*[\d,]+\s*(?:元)?\s*(?:領券)?折\s*[\d,]+/, /滿\s*[\d,]+\s*元?折抵/, /折\s*[\d,]+\s*元/, /省\s*[\d,]+\s*元/, /[\d.]+\s*折(?![抵])/, /[\d,]+\s*元起/, /單杯\s*[\d,]+\s*元/, /[\d,]+\s*元/];
+  for (const re of pats) { const m = t.match(re); if (m) return m[0].replace(/\s+/g, ""); }
+  return "未提供（依官方頁／結帳顯示為準）";
+}
+function seoToday() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+function seoCard(it) {
+  const title = it.cat === "PTT熱門" ? String(it.title || "").replace(/^\s*[\[【][^\]】]+[\]】]\s*/, "") : String(it.title || "");
+  const deadline = it.deadlineText
+    ? "期限：" + it.deadlineText + (it.deadline ? "（截止 " + it.deadline + "）" : "")
+    : (it.deadline ? "期限：至 " + it.deadline : "期限：未提供（依官方頁說明為準）");
+  const srcLabel = it.cat === "PTT熱門" ? "PTT原文 ↗" : "官方來源 ↗";
+  const inner = it.link
+    ? '<a class="src" href="/' + seoEsc(it.link) + '">看完整價目表 →</a>'
+    : '<a class="src" href="/?deal=' + seoEsc(seoDealId(it)) + '">這則優惠的固定連結</a>';
+  return '<article class="card"><div class="brand">' + seoEsc(it.brand) + (it.pick ? ' <span class="badge pick">⭐ 今日精選</span>' : "") + "</div>"
+    + '<h3 class="title">' + seoEsc(title) + "</h3>"
+    + '<p class="small">價格／優惠：' + seoEsc(seoPrice(it)) + (it.code ? "｜優惠代碼：" + seoEsc(it.code) : "") + "</p>"
+    + '<p class="small">' + seoEsc(deadline) + "</p>"
+    + (it.condition ? '<p class="small">條件：' + seoEsc(it.condition) + "</p>" : "")
+    + '<p class="verified">最後查證日：' + seoEsc(it.verified || "未提供") + '　<a class="src" href="' + seoEsc(it.source || "/") + '" target="_blank" rel="noopener">' + srcLabel + "</a>　" + inner + "</p></article>";
+}
+function seoSummary(data, pathname) {
+  const today = seoToday();
+  const active = (data.items || []).filter(it => !it.deadline || it.deadline >= today);
+  const note = '<p class="small">資料更新日：' + seoEsc(data.updatedAt || "未提供") + "；以下為目前未過期優惠，價格、期限與查證日逐則標示，實際以官方頁及結帳顯示為準。部分連結含分潤，價格不會因此變貴。</p>";
+  const topic = SEO_TOPICS[pathname];
+  if (topic) {
+    const items = active.filter(topic.test);
+    return "<h2>" + topic.heading + "（" + items.length + " 則）</h2>" + note
+      + (items.length ? items.map(seoCard).join("") : '<p class="small">目前沒有未過期的此類優惠，請回<a href="/">優惠總整理首頁</a>看其他分類。</p>');
+  }
+  const picks = active.filter(it => it.pick).sort((a, b) => (a.pickOrder || 99) - (b.pickOrder || 99));
+  let html = "";
+  if (picks.length) html += "<h2>⭐ 今日精選（" + picks.length + " 則）</h2>" + note + picks.map(seoCard).join("");
+  else html += "<h2>目前優惠</h2>" + note;
+  for (const cat of data.categories || []) {
+    let items = active.filter(it => it.cat === cat && !it.pick);
+    if (cat === "PTT熱門") items = items.slice().sort((a, b) => (b.pushes || 0) - (a.pushes || 0));
+    if (items.length) html += "<h2>" + (SEO_ICONS[cat] || "🎁") + " " + seoEsc(cat) + "</h2>" + items.map(seoCard).join("");
+  }
+  return html;
+}
+async function seoPage(request, env, url) {
+  try {
+    const pageRes = await env.ASSETS.fetch(request);
+    if (!pageRes.ok || request.method === "HEAD") return pageRes;
+    const dataRes = await env.ASSETS.fetch(new URL("/data/deals.json", url));
+    if (!dataRes.ok) return pageRes;
+    const data = await dataRes.json();
+    const html = await pageRes.text();
+    if (!html.includes("<!--SEO-SUMMARY:START-->")) return new Response(html, pageRes);
+    const summary = seoSummary(data, url.pathname);
+    const out = html.replace(/<!--SEO-SUMMARY:START-->[\s\S]*?<!--SEO-SUMMARY:END-->/,
+      () => "<!--SEO-SUMMARY:START-->" + summary + "<!--SEO-SUMMARY:END-->");
+    const headers = new Headers(pageRes.headers);
+    headers.delete("content-length");
+    headers.delete("etag");
+    headers.set("Cache-Control", "no-cache, must-revalidate");
+    return new Response(out, { status: pageRes.status, headers });
+  } catch (e) {
+    return env.ASSETS.fetch(request);
+  }
+}
+// sitemap 動態產生：lastmod 反映各頁主要內容的實質更新日（首頁＝優惠資料
+// 更新日、主題頁＝該主題優惠最新查證日、價目表＝各自資料更新日），
+// 不輸出 priority／changefreq。
+async function seoSitemap(request, env, url) {
+  try {
+    const getJson = async path => {
+      const r = await env.ASSETS.fetch(new URL(path, url));
+      return r.ok ? r.json() : null;
+    };
+    const [deals, kfc, mcd] = await Promise.all([
+      getJson("/data/deals.json"), getJson("/data/menu-kfc.json"), getJson("/data/menu-mcdonalds.json")]);
+    if (!deals) return env.ASSETS.fetch(request);
+    const dateOk = d => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ""));
+    const topicMod = topic => {
+      const ds = (deals.items || []).filter(topic.test).map(it => it.verified).filter(dateOk).sort();
+      return ds.length ? ds[ds.length - 1] : deals.updatedAt;
+    };
+    const entries = [
+      ["https://deals.kdggcoupon.com/", deals.updatedAt],
+      ["https://deals.kdggcoupon.com/coffee-deals", topicMod(SEO_TOPICS["/coffee-deals"])],
+      ["https://deals.kdggcoupon.com/delivery-deals", topicMod(SEO_TOPICS["/delivery-deals"])],
+      ["https://deals.kdggcoupon.com/travel-deals", topicMod(SEO_TOPICS["/travel-deals"])],
+      ["https://deals.kdggcoupon.com/menu-kfc", kfc && kfc.updatedAt],
+      ["https://deals.kdggcoupon.com/menu-mcdonalds", mcd && mcd.updatedAt]
+    ];
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+      + entries.map(([loc, mod]) => "  <url><loc>" + loc + "</loc>" + (dateOk(mod) ? "<lastmod>" + mod + "</lastmod>" : "") + "</url>").join("\n")
+      + "\n</urlset>\n";
+    return new Response(request.method === "HEAD" ? null : xml, {
+      headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "no-cache, must-revalidate" }
+    });
+  } catch (e) {
+    return env.ASSETS.fetch(request);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -3225,6 +3355,10 @@ export default {
     }
     const img = IMAGES[url.pathname];
     if (img) return pngResponse(img);
+    if ((request.method === "GET" || request.method === "HEAD") && url.pathname === "/sitemap.xml")
+      return seoSitemap(request, env, url);
+    if ((request.method === "GET" || request.method === "HEAD") && (url.pathname === "/" || SEO_TOPICS[url.pathname]))
+      return seoPage(request, env, url);
     return env.ASSETS.fetch(request);
   }
 };
