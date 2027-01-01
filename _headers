@@ -13,3 +13,7 @@
   Cache-Control: no-cache, must-revalidate
 /*.webmanifest
   Cache-Control: no-cache, must-revalidate
+/menu-kfc
+  Cache-Control: no-cache, must-revalidate
+/menu-mcdonalds
+  Cache-Control: no-cache, must-revalidate

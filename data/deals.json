@@ -498,7 +498,7 @@
       "condition": "官網菜單價格，正餐／早餐、自取／外送分開看，可搜尋品項；實際以官網選門市後為準",
       "source": "https://www.kfcclub.com.tw/",
       "verified": "2027-01-01",
-      "link": "menu-kfc.html"
+      "link": "menu-kfc"
     },
     {
       "cat": "各大速食價目表",
@@ -510,7 +510,7 @@
       "condition": "門市參考價，可搜尋品項；特殊門市／外送可能不同，以門市與APP為準",
       "source": "https://www.mcdonalds.com/tw/zh-tw/full-menu.html",
       "verified": "2026-12-29",
-      "link": "menu-mcdonalds.html"
+      "link": "menu-mcdonalds"
     }
   ]
 }
