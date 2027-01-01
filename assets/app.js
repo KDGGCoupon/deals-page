@@ -80,7 +80,7 @@ function render(){
  for(const it of items){
   if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`}
   html+=card(it)}
- $("#updated").textContent=`資料更新日 ${DATA.updatedAt}・共 ${DATA.items.length} 條${shown!==DATA.items.length?`・目前顯示 ${shown} 條`:""}（每張卡另標最後查證日）`;
+ $("#updated").textContent=`共 ${DATA.items.length} 條優惠${shown!==DATA.items.length?`・顯示 ${shown} 條`:""}・更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}`;
  $("#list").innerHTML=html;
  const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
  if(!html.length){
@@ -96,7 +96,7 @@ function render(){
   b.textContent="已複製 ✓";setTimeout(()=>b.textContent="複製代碼",1500)});
 }
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
- $("#updated").textContent=`資料更新日 ${d.updatedAt}・共 ${d.items.length} 條（每張卡另標最後查證日）`;
+ $("#updated").textContent=`共 ${d.items.length} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}`;
  const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":(ICONS[c]||"🎁")+" "+c}</button>`).join("");
  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;
