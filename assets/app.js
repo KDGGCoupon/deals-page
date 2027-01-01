@@ -27,10 +27,11 @@ function srcLabel(it){const s=it.source||"";
  if(/facebook\.com/.test(s))return "品牌社群來源 ↗";
  if(s.startsWith("/go/")||/aff(clkr|tck|ckr)/.test(s))return "官方來源（含分潤連結）↗";
  return "官方來源 ↗"}
+function cleanTitle(it){return it.cat==="PTT熱門"?it.title.replace(/^\s*[\[【][^\]】]+[\]】]\s*/,""):it.title}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function card(it){
- return `<article class="card"><div class="brand">${esc(it.brand)}</div>
-   <div class="title">${esc(it.title)}</div>
+ return `<article class="card"><div class="brand">${esc(it.brand)}${it.pick?' <span class="badge pick">⭐ 今日精選</span>':""}</div>
+   <div class="title">${esc(cleanTitle(it))}</div>
    ${it.code?`<div class="row"><span class="code">${esc(it.code)}</span><button class="copy" data-code="${esc(it.code)}">複製代碼</button></div>`:""}
    <div class="row">${badge(it)}</div>
    <p class="small">條件：${esc(it.condition)}</p>
@@ -59,19 +60,23 @@ function render(){
   const ba=brandKey(a.brand),bb=brandKey(b.brand);
   if(ba!==bb)return ba<bb?-1:1;
   return (a.deadline||"9999")<(b.deadline||"9999")?-1:1});
- let html="",last="";
+ let html="",last="",pickCount=0;
  if(cat==="全部"||cat==="今日精選"){
   const picks=items.filter(it=>it.pick).sort((a,b)=>(a.pickOrder||99)-(b.pickOrder||99));
   if(picks.length){
    const now=new Date();
    html+=`<h2>⭐ 今日精選 ${now.getMonth()+1}/${now.getDate()}・${picks.length} 則</h2><p class="small">部分連結含分潤，價格不會因此變貴。</p>`;
+   pickCount=picks.length;
    html+=picks.map(card).join("");
   }
   if(cat==="今日精選")items=[];
+  else if(cat==="全部")items=items.filter(it=>!it.pick);
  }
+ const shown=pickCount+items.length;
  for(const it of items){
-  if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]} ${it.cat}</h2>`}
+  if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`}
   html+=card(it)}
+ $("#updated").textContent=`資料更新日 ${DATA.updatedAt}・共 ${DATA.items.length} 條${shown!==DATA.items.length?`・目前顯示 ${shown} 條`:""}（每張卡另標最後查證日）`;
  $("#list").innerHTML=html;
  const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
  if(!html.length){

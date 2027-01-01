@@ -10,7 +10,7 @@
 <meta property="og:description" content="超商・餐飲・外送・交通・購物・旅遊優惠總整理，只列官方公開優惠。">
 <meta property="og:image" content="https://deals.kdggcoupon.com/assets/logo.png">
 <link rel="icon" href="/assets/logo.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=c63c9bb1c1">
+<link rel="stylesheet" href="assets/style.css?v=784d0fd7c8">
 <!-- Google tag (gtag.js) - 共用 KDGG 評估 ID，以 hostname 區分站別 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X91MT5QYYF"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-X91MT5QYYF');</script>
@@ -24,7 +24,7 @@
   <p class="meta" id="updated">資料更新日</p>
   <nav class="sister"><a href="https://kdggcoupon.com">🍗 肯德基優惠看這裡 →</a><a href="https://psk.kdggcoupon.com">🍕 必勝客優惠看這裡 →</a></nav>
 
-<p class="fav-wrap" style="margin:8px 0 2px;text-align:center"><button type="button" id="favBtn" style="background:#ffd400;color:#5b4300;border:2px solid #e6b800;border-radius:999px;padding:8px 20px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25)">❤️ 加入我的最愛</button></p>
+<p class="fav-wrap" style="margin:8px 0 2px;text-align:center"><button type="button" id="favBtn" style="background:#ffd400;color:#5b4300;border:2px solid #e6b800;border-radius:999px;padding:10px 20px;min-height:44px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25)">❤️ 加入我的最愛</button></p>
 <script>
 (function(){
 var deferred=null;
@@ -87,18 +87,20 @@ overlay.querySelector('#favShare').addEventListener('click',function(){trackFav(
 </script>
 </header>
 <div class="toolbar">
-  <input id="q" type="search" placeholder="搜尋品牌或優惠，例如：蝦皮、咖啡、機票" aria-label="搜尋優惠">
-  <div class="tabs-wrap"><div class="tabs" id="tabs" role="tablist"></div><p class="tabs-hint">← 左右滑動看更多分類 →</p></div>
-  <label class="check"><input type="checkbox" id="onlyCode"> 只看有代碼</label>
-  <label class="check"><input type="checkbox" id="hideExpired" checked> 隱藏已過期</label>
+  <div class="toolbar-row">
+    <input id="q" type="search" placeholder="搜尋優惠" title="搜尋品牌或優惠" aria-label="搜尋優惠">
+    <label class="check"><input type="checkbox" id="onlyCode">只看有代碼</label>
+    <label class="check"><input type="checkbox" id="hideExpired" checked>隱藏已過期</label>
+  </div>
+  <div class="tabs-wrap"><div class="tabs" id="tabs" role="tablist"></div></div>
 </div>
 <main id="list" aria-live="polite"></main>
 <p id="empty" hidden>沒有符合的優惠，換個關鍵字試試。</p>
 <footer>
   <p>優惠內容、期限與名額以官方頁及結帳顯示為準；限量優惠可能提前額滿。帳號專屬優惠不在此列。</p>
 </footer>
-<script src="assets/app.js?v=ca29e353ce"></script>
-<button id="backTop" type="button" aria-label="回到最上方" title="回到最上方" style="display:none;position:fixed;right:16px;bottom:88px;z-index:9998;width:52px;height:52px;border:2px solid #fff;border-radius:50%;background:#c8102e;color:#fff;font-size:26px;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer">⬆</button>
-<script>(function(){var b=document.getElementById('backTop');function t(){b.style.display=window.scrollY>600?'block':'none'}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>
+<script src="assets/app.js?v=5f849fc070"></script>
+<button id="backTop" type="button" aria-label="回到最上方" title="回到最上方">⬆</button>
+<script>(function(){var b=document.getElementById('backTop'),timer=null;function show(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',function(){b.classList.remove('show');clearTimeout(timer);timer=setTimeout(show,350)},{passive:true});show();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>
 </body>
 </html>

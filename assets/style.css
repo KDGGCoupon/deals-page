@@ -27,7 +27,23 @@ footer{max-width:760px;margin:0 auto;padding:16px;font-size:13px;color:#777}
 @media(min-width:641px){.sister{display:inline-flex;flex-direction:row;flex-wrap:wrap;justify-content:center;vertical-align:middle}.fav-wrap{display:inline-block;vertical-align:middle;margin:6px 0 0 8px!important}}
 
 .tabs-wrap{position:relative}.tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
-.tabs-hint{display:none;margin:2px 0 0;text-align:center;font-size:13px;font-weight:800;color:#b35400;background:#fff3e6;border:1px dashed #f0a35e;border-radius:999px;padding:3px 10px}
-@media(max-width:900px){.tabs-hint{display:block!important}}
 .badge.not-today{display:block;width:100%;box-sizing:border-box;text-align:center;background:#c92a2a;color:#fff;font-size:16px;font-weight:900;border-radius:10px;padding:8px 10px;margin-bottom:6px}
 .badge.muted{background:#f1f3f5;color:#868e96;font-weight:600}
+
+/* 2027-01-01 改版：手機 sticky 工具列壓至 110px 以下、觸控目標 ≥44px、回頂鈕不遮卡片 */
+.toolbar{padding:6px 12px 4px}
+.toolbar-row{display:flex;align-items:center;gap:6px}
+#q{flex:1 1 auto;min-width:0;min-height:44px;font-size:16px;line-height:1.2;padding:8px 12px}
+.tabs{padding:6px 28px 0 0}
+.tab{min-height:44px;padding:6px 16px}
+.tabs-wrap::after{content:"";position:absolute;top:0;right:0;bottom:0;width:36px;pointer-events:none;background:linear-gradient(to right,rgba(255,248,240,0),#fff8f0)}
+.check{display:inline-flex;align-items:center;gap:4px;flex:none;min-height:44px;margin:0;padding:6px 8px;font-size:13px;color:#444;background:#fff;border:1px solid #e8c39a;border-radius:999px;cursor:pointer}
+.check input{width:18px;height:18px;margin:0;flex:none;accent-color:#e8590c}
+.check:has(input:checked){background:#fff3e6;border-color:#e8590c;color:#b35400;font-weight:700}
+.sister a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px}
+.copy{min-height:44px}
+.src{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;white-space:nowrap;vertical-align:middle}
+.badge.pick{background:#fff3bf;color:#8a6d00}
+main{padding-bottom:72px}
+#backTop{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9998;width:44px;height:44px;border:2px solid #fff;border-radius:50%;background:#c8102e;color:#fff;font-size:22px;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
+#backTop.show{opacity:1;pointer-events:auto}
