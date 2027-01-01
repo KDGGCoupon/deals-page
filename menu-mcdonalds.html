@@ -30,7 +30,7 @@
 <link rel="canonical" href="https://deals.kdggcoupon.com/menu-mcdonalds">
 <link rel="icon" sizes="192x192" href="/assets/icon-192.png" type="image/png">
 <link rel="icon" sizes="512x512" href="/assets/logo.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=bdb1029140">
+<link rel="stylesheet" href="assets/style.css?v=7b56d5d697">
 <style>
 .item{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #f0ddc8;border-radius:12px;padding:12px 14px;margin:0 0 8px}
 .name{font-size:16px;font-weight:600}
@@ -84,14 +84,14 @@
 </script>
 </head>
 <body>
-<header class="site-header">
+<header class="site-header menu-header">
   <div class="brand"><img class="brand-logo" src="assets/logo.gif" alt="Deals 蒂爾絲吉祥物"><span class="brand-name"><span class="brand-en">Deals</span><span class="brand-zh">蒂爾絲</span></span></div>
   <h1>🍔 麥當勞完整餐點價目表</h1>
-  <p class="subtitle" data-update-month>2026年12月核對更新・門市參考價</p>
-  <p class="subtitle">各大速食價目表・來找Deals，一起省荷包</p>
+  <p class="subtitle menu-extra" data-update-month>2026年12月核對更新・門市參考價</p>
+  <p class="subtitle menu-extra">各大速食價目表・來找Deals，一起省荷包</p>
   <p class="meta" id="meta">載入中…</p>
-  <p>門市參考價，點分類或搜尋品名快速查價</p>
-  <nav class="sister"><a href="https://kdggcoupon.com">🍗 肯德基優惠看這裡 →</a><a href="https://psk.kdggcoupon.com">🍕 必勝客優惠看這裡 →</a></nav>
+  <p class="menu-extra">門市參考價，點分類或搜尋品名快速查價</p>
+  <nav class="sister"><a href="https://kdggcoupon.com/">🍗 肯德基優惠看這裡 →</a><a href="https://psk.kdggcoupon.com/">🍕 必勝客優惠看這裡 →</a></nav>
   <nav class="menu-nav" aria-label="價目表切換"><a class="back" href="./">← 回優惠總整理<small>Deals 蒂爾絲</small></a><a class="back" href="menu-kfc">🍗 肯德基價目表 →<small data-menu-meta="kfc">官網菜單・每日更新</small></a></nav>
 </header>
 <div class="toolbar">
@@ -100,6 +100,22 @@
 </div>
 <main id="main" aria-live="polite"></main>
 <p id="empty" hidden>找不到符合的品項，換個關鍵字試試。</p>
+<section class="top10" aria-label="麥當勞熱門餐點原價">
+  <h2>麥當勞熱門餐點原價（門市參考價，2026/12/29 人工核對）</h2>
+  <ul>
+    <li><span>大麥克</span><b>NT$78</b></li>
+    <li><span>麥香鷄</span><b>NT$48</b></li>
+    <li><span>勁辣鷄腿堡</span><b>NT$78</b></li>
+    <li><span>麥香魚</span><b>NT$52</b></li>
+    <li><span>麥克鷄塊（6塊）</span><b>NT$68</b></li>
+    <li><span>原味麥脆鷄腿（2塊）</span><b>NT$126</b></li>
+    <li><span>豬肉滿福堡加蛋</span><b>NT$60</b></li>
+    <li><span>薯條（中）</span><b>NT$50</b></li>
+    <li><span>OREO冰炫風</span><b>NT$59</b></li>
+    <li><span>可口可樂（中）</span><b>NT$38</b></li>
+  </ul>
+  <p>以上為單點門市參考價，特殊門市與外送價格可能不同，完整菜單以上方搜尋結果為準，實際價格以門市公告與官方 APP 為準。</p>
+</section>
 <section aria-label="麥當勞價目表說明" style="max-width:760px;margin:0 auto;padding:12px 16px;font-size:14px;line-height:1.7;color:#444">
   <h2 style="font-size:17px;color:#222">常見問題</h2>
   <h3 style="font-size:15px;color:#222;margin:12px 0 2px">麥當勞價目表多久更新一次？</h3>
@@ -137,7 +153,7 @@ function render(){
 $("q").addEventListener("input",render);
 fetch("data/menu-mcdonalds.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  const total=d.categories.reduce((n,c)=>n+c.items.length,0);
- document.querySelectorAll("[data-update-month]").forEach(el=>{const m=(d.updatedAt||d.verified||"").match(/^(\d{4})-(\d{2})/);if(m)el.textContent=`${m[1]}年${Number(m[2])}月核對更新・門市參考價`});
+ document.querySelectorAll("[data-update-month]").forEach(el=>{const m=(d.updatedAt||d.verified||"").match(/^(\d{4})-(\d{2})/);if(m){el.textContent=`${m[1]}年${Number(m[2])}月核對更新・門市參考價`;document.title=document.title.replace(/\d{4}年\d{1,2}月/,`${m[1]}年${Number(m[2])}月`)}});
  $("meta").textContent=`資料更新：${d.updatedAt||d.verified||""}・共 ${total} 項（門市參考價）`;
  render();
 }).catch(()=>{$("main").innerHTML="<p>資料載入失敗，請重新整理。</p>";});
@@ -145,8 +161,9 @@ fetch("data/menu-mcdonalds.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
 <button id="backTop" type="button" aria-label="回到最上方" title="回到最上方">⬆ 回到最上方</button>
 <script>(function(){var b=document.getElementById('backTop'),timer=null,lastY=window.scrollY;function hide(){b.classList.remove('show');clearTimeout(timer);}window.addEventListener('scroll',function(){var y=window.scrollY,dy=y-lastY;lastY=y;if(y>600&&dy<-6){b.classList.add('show');clearTimeout(timer);timer=setTimeout(hide,1600);}else if(dy>6||y<=600){hide();}},{passive:true});b.addEventListener('click',function(){hide();var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});});})();</script>
 <script>
-fetch("data/menu-kfc.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="kfc"]').forEach(el=>el.textContent="官網菜單・每日更新・"+(d.updatedAt||"")+" 更新")}).catch(()=>{});
-fetch("data/menu-mcdonalds.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="mcd"]').forEach(el=>el.textContent="門市參考價・人工核對・"+(d.updatedAt||d.verified||"")+" 更新")}).catch(()=>{});
+const md=v=>{const m=String(v||"").match(/^(\d{4})-(\d{2})-(\d{2})/);return m?`${Number(m[2])}/${Number(m[3])}`:""};
+fetch("data/menu-kfc.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="kfc"]').forEach(el=>el.textContent="官網菜單・每日更新 "+md(d.updatedAt))}).catch(()=>{});
+fetch("data/menu-mcdonalds.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{document.querySelectorAll('[data-menu-meta="mcd"]').forEach(el=>el.textContent="門市參考價・人工核對 "+md(d.updatedAt||d.verified))}).catch(()=>{});
 </script>
 </body>
 </html>

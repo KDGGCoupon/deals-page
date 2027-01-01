@@ -33,7 +33,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Deals 蒂爾絲優惠總整理","alternateName":"Deals蒂爾絲","url":"https://deals.kdggcoupon.com/","description":"超商、餐飲、外送、交通、購物、旅遊優惠總整理，只列官方公開優惠，標期限與查證日。","inLanguage":"zh-Hant","publisher":{"@type":"Organization","name":"Deals 蒂爾絲","url":"https://deals.kdggcoupon.com/","logo":"https://deals.kdggcoupon.com/assets/logo.png"}}
 </script>
-<link rel="stylesheet" href="assets/style.css?v=bdb1029140">
+<link rel="stylesheet" href="assets/style.css?v=7b56d5d697">
 <!-- Google tag (gtag.js) - 共用 KDGG 評估 ID，以 hostname 區分站別 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X91MT5QYYF"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-X91MT5QYYF');</script>
@@ -119,6 +119,12 @@ overlay.querySelector('#favShare').addEventListener('click',function(){trackFav(
 </div>
 <main id="list" aria-live="polite"></main>
 <p id="empty" hidden>沒有符合的優惠，換個關鍵字試試。</p>
+<section class="static-intro" aria-label="今日精選與分類說明">
+  <h2>⭐ 今日精選怎麼挑？優惠分類怎麼看？</h2>
+  <p>Deals 蒂爾絲每天從官方公開優惠中挑出「今日精選」：優先選今天就能用、折扣有感、不用湊高門檻的優惠，例如超商咖啡寄杯與買一送一、餐飲第二件優惠、外送平台折扣碼、蝦皮與旅遊平台的限時檔期。每張卡片都標明活動期限、適用星期與時段、使用條件與最後查證日，並附官方來源連結；有優惠代碼的可以直接一鍵複製，點「固定連結」或「分享」就能把單則優惠傳給朋友。</p>
+  <p>分類包含 PTT 熱門（PTT 省錢版與速食版情報，每日 08:00、11:00、15:00、19:00、23:00 更新）、超商、餐飲、外送、交通、購物、旅遊、政府補助，以及「各大速食價目表」：<a href="/menu-kfc">肯德基價目表</a>每日約 01:05 自動更新官網菜單，<a href="/menu-mcdonalds">麥當勞價目表</a>為人工核對的門市參考價。先查原價、再找優惠碼，比較不會被原價灌水的折扣騙到。肯德基與必勝客的優惠代碼在姐妹站 <a href="https://kdggcoupon.com/">KDGG 肯德雞雞</a> 與 <a href="https://psk.kdggcoupon.com/">PSK 必省客</a>，可以搜餐點、看價格折數再複製代碼點餐。</p>
+  <p>本站只列官方或銀行公開優惠，不放帳號專屬碼與個人推薦碼；限量優惠可能提前額滿，實際價格、名額與適用門市以官方頁及結帳顯示為準。</p>
+</section>
 <section class="cross-promo" aria-label="姐妹站優惠碼">
   <h2>🍗🍕 炸雞披薩也要省？</h2>
   <p>肯德基、必勝客優惠代碼在姐妹站，搜餐點、看價格折數、一鍵複製代碼：</p>
@@ -131,7 +137,7 @@ overlay.querySelector('#favShare').addEventListener('click',function(){trackFav(
   <p>優惠內容、期限與名額以官方頁及結帳顯示為準；限量優惠可能提前額滿。帳號專屬優惠不在此列。</p>
   <p>PTT熱門・各大速食價目表・超商・餐飲・外送・交通・購物・旅遊｜官方優惠＋PTT情報；每張卡另標最後查證日。</p>
 </footer>
-<script src="assets/app.js?v=6ed0deb79d"></script>
+<script src="assets/app.js?v=c2e4c6c2e8"></script>
 <button id="backTop" type="button" aria-label="回到最上方" title="回到最上方">⬆ 回到最上方</button>
 <script>(function(){var b=document.getElementById('backTop'),timer=null,lastY=window.scrollY;function hide(){b.classList.remove('show');clearTimeout(timer);}window.addEventListener('scroll',function(){var y=window.scrollY,dy=y-lastY;lastY=y;if(y>600&&dy<-6){b.classList.add('show');clearTimeout(timer);timer=setTimeout(hide,1600);}else if(dy>6||y<=600){hide();}},{passive:true});b.addEventListener('click',function(){hide();var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});});})();</script>
 </body>

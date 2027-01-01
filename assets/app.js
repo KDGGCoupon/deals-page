@@ -80,36 +80,58 @@ function r6Badges(it){
  if(pttEarly(it))h+=`<span class="badge early">🌅 早場限定${new Date().getHours()>=11?"・現在可能已過早場時段":""}</span>`;
  return h;
 }
+// R10 P1-4：限時段優惠（deadlineText 含 HH:MM–HH:MM，如萊爾富週六日 10:00–14:00）
+function timeWindow(it){
+ const m=String(it.deadlineText||"").match(/(\d{1,2}):(\d{2})\s*[–—~～-]\s*(\d{1,2}):(\d{2})/);
+ if(!m)return null;
+ const pad=n=>String(n).padStart(2,"0");
+ return{start:+m[1]*60+ +m[2],end:+m[3]*60+ +m[4],
+  startLabel:`${pad(+m[1])}:${m[2]}`,label:`${pad(+m[1])}:${m[2]}–${pad(+m[3])}:${m[4]}`};
+}
+// R10 P2-5：已結束且期限只寫開賣時間（如「1/1 10:00開賣」、截止日同日）時補上截止時間
+function endedDeadlineText(it){
+ const text=String(it.deadlineText||"");
+ if(!it.deadline||/23:59/.test(text))return text;
+ const dl=new Date(it.deadline+"T00:00:00");
+ const m=text.match(/(\d{1,2})\/(\d{1,2})\s+(\d{1,2}:\d{2})\s*(?:開賣|起|開始)/);
+ if(m&&+m[1]===dl.getMonth()+1&&+m[2]===dl.getDate())
+  return text.replace(m[0],`${m[1]}/${m[2]} ${m[3]}–23:59`);
+ return text;
+}
 function badge(it){const st=statusOf(it),n=st.n;
- // 狀態標籤（尚未開始／目前可用／已結束）永遠置前，未開始只寫開始日、不寫剩幾天
- const statusBadge=st.key==="upcoming"
-  ?`<span class="badge status-upcoming">🕐 尚未開始・${fmtMD(st.start)} 開始</span>`
-  :st.key==="ended"?`<span class="badge status-ended">⛔ 已結束</span>`
-  :`<span class="badge status-active">✅ 目前可用</span>`;
  if(st.key==="upcoming")
-  return `${statusBadge} <span class="badge muted">活動期限 ${it.deadlineText}</span>`;
+  return `<span class="badge status-upcoming">🕐 尚未開始・${fmtMD(st.start)} 開始</span> <span class="badge muted">活動期限 ${it.deadlineText}</span>`;
  if(st.key==="ended")
-  return `${statusBadge} <span class="badge exp">期限 ${it.deadlineText}</span>`;
- // 今日不適用優先且獨占一排，避免與「活動今日結束」並列被誤讀成今天可用
- if(it.usableWeekdays){
-  const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
+  return `<span class="badge status-ended">⛔ 已結束</span> <span class="badge exp">期限 ${endedDeadlineText(it)}</span>`;
+ const tw=timeWindow(it);
+ // R10 P1-2：今日不適用時不再掛綠色「目前可用」，改中性灰底「檔期進行中」，避免紅綠矛盾
+ if(it.usableWeekdays&&!it.usableWeekdays.includes(new Date().getDay())){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span>${statusBadge} <span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
+  return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">檔期進行中</span> <span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
  }
+ // R10 P1-4：「今日可用／目前可用」合併為單一狀態徽章；限時段依系統時間提示開賣／結束
+ let statusBadge;
+ if(tw){
+  const now=new Date(),mins=now.getHours()*60+now.getMinutes();
+  statusBadge=mins<tw.start?`<span class="badge soon">⏰ 今日 ${tw.startLabel} 開賣</span>`
+   :mins>=tw.end?`<span class="badge exp">今日時段已結束・${tw.label}</span>`
+   :`<span class="badge status-active">✅ 目前可用・今日 ${tw.label}</span>`;
+ }else if(it.usableWeekdays){
+  const days=it.usableWeekdays.map(d=>WD[d]).join("、");
+  statusBadge=`<span class="badge status-active">✅ 目前可用・今日可用（${days}限定）</span>`;
+ }else statusBadge=`<span class="badge status-active">✅ 目前可用</span>`;
+ // 期限徽章去掉已在狀態徽章講過的時段，避免同一時段重複出現
+ const dlText=tw?String(it.deadlineText).replace(/\s*\d{1,2}:\d{2}\s*[–—~～-]\s*\d{1,2}:\d{2}/,""):it.deadlineText;
  let main;
- if(n===null)main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
+ if(n===null)main=`<span class="badge">⏰ ${dlText}</span>`;
  else if(n===0){const now=new Date();
   // R6：當日截止、18:00 後改標今晚倒數，提醒今晚就要用掉
   if(now.getHours()>=18){const mins=Math.max(0,Math.round((new Date(now.getFullYear(),now.getMonth(),now.getDate(),23,59)-now)/6e4));
    main=`<span class="badge today">🔥 今晚23:59截止（剩約${Math.max(1,Math.ceil(mins/60))}小時）</span>`;}
   else main=`<span class="badge today">🔥 活動今日結束</span>`;}
- else if(n===1)main=`<span class="badge soon">⏰ 明天結束・剩 1 天・${it.deadlineText}</span>`;
- else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
- else main=`<span class="badge">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
- if(it.usableWeekdays){
-  const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  main+=` <span class="badge">今日可用（${days}限定）</span>`;
- }
+ else if(n===1)main=`<span class="badge soon">⏰ 明天結束・剩 1 天・${dlText}</span>`;
+ else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${dlText}</span>`;
+ else main=`<span class="badge">⏰ 剩 ${n} 天・${dlText}</span>`;
  return `${statusBadge} ${main}`}
 function srcLabel(it){const s=it.source||"";
  if(it.cat==="PTT熱門")return "PTT原文 ↗";
@@ -131,7 +153,7 @@ function card(it){
    <div class="row">${badge(it)}${r6?" "+r6:""}</div>
    <p class="small">條件：${esc(it.condition)}</p>
    ${it.link?`<div class="row"><a class="copy" style="text-decoration:none" href="${it.link}">看完整價目表 →</a></div>`:""}
-   <div class="card-foot"><p class="verified">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p><span class="card-actions"><a class="permalink" href="/?deal=${id}" aria-label="這則優惠的固定連結：${esc(title)}">固定連結</a><button type="button" class="share-btn" data-share="${id}" aria-label="分享：${esc(title)}">🔗 分享</button></span></div>
+   <div class="card-foot"><p class="verified"><span>最後查證日：${it.verified}</span><a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p><span class="card-actions"><a class="permalink" href="/?deal=${id}" aria-label="這則優惠的固定連結：${esc(title)}">固定連結</a><button type="button" class="share-btn" data-share="${id}" aria-label="分享：${esc(title)}">🔗 分享</button></span></div>
   </article>`}
 // R6：每卡分享文字＝標題＋重點（條件）＋期限＋來源，複製後可直接貼給朋友
 function shareText(it){
@@ -148,7 +170,10 @@ function shareText(it){
  const lines=[`💰 ${priceHook?priceHook+"｜":""}【${it.brand}】${cleanTitle(it)}`];
  if(st.key==="upcoming")lines.push(`🕐 尚未開始，${fmtMD(st.start)} 才開始，先不要白跑`);
  else if(st.key==="ended")lines.push("⛔ 這則優惠已結束");
- else lines.push("✅ 目前可用");
+ else if(it.usableWeekdays&&!it.usableWeekdays.includes(new Date().getDay()))
+  lines.push(`🚫 今日不適用，只有${it.usableWeekdays.map(d=>WD[d]).join("、")}能用（檔期進行中）`);
+ else{const tw=timeWindow(it),now=new Date(),mins=now.getHours()*60+now.getMinutes();
+  lines.push(tw?(mins<tw.start?`⏰ 今日 ${tw.startLabel} 開賣`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 目前可用・今日 ${tw.label}`):"✅ 目前可用");}
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`條件：${point}`);
@@ -219,12 +244,14 @@ function bindCards(){
   else{b.textContent="複製失敗";setTimeout(()=>b.textContent="🔗 分享",1800);
    window.prompt("複製失敗，請手動複製這則優惠的連結：",shareUrl(it));}});
 }
+// R10 P3-4：更新日期旁註明更新週期，深夜未到更新點不誤會資料停更
+function updatedNote(){return `更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`}
 function render(){
  // 固定網址直達：只顯示該卡（含已結束的，讓收到連結的人看到狀態而不是空白）
  if(dealSlug){
   const it=findDeal(dealSlug);
   if(it){
-   $("#updated").textContent=`共 ${DATA.items.length} 條優惠・更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}`;
+   $("#updated").textContent=`共 ${DATA.items.length} 條優惠・${updatedNote()}`;
    $("#list").innerHTML=dealBanner(it)+`<h2>${ICONS[it.cat]||"🎁"} ${esc(it.cat)}</h2>`+card(it);
    $("#empty").hidden=true;
    bindCards();
@@ -274,7 +301,7 @@ function render(){
  for(const it of items){
   if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`}
   html+=card(it)}
- $("#updated").textContent=`共 ${DATA.items.length} 條優惠${shown!==DATA.items.length?`・顯示 ${shown} 條`:""}・更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}`;
+ $("#updated").textContent=`共 ${DATA.items.length} 條優惠${shown!==DATA.items.length?`・顯示 ${shown} 條`:""}・${updatedNote()}`;
  $("#list").innerHTML=(dealMissing?missingBanner():"")+html;
  const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
  if(!html.length){
@@ -291,7 +318,7 @@ let lastHour=new Date().getHours();
 setInterval(()=>{const h=new Date().getHours();
  if(DATA&&h!==lastHour){lastHour=h;render()}},30000);
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
- $("#updated").textContent=`共 ${d.items.length} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}`;
+ $("#updated").textContent=`共 ${d.items.length} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`;
  readUrlState(); // 先還原 ?deal=／?cat=&q=，分類膠囊才會亮在正確位置
  const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":(ICONS[c]||"🎁")+" "+c}</button>`).join("");

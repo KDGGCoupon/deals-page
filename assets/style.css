@@ -128,3 +128,41 @@ main{padding-bottom:88px}
 .deal-banner-btns{display:flex;gap:10px;flex-wrap:wrap}
 .deal-banner-btns .copy{flex:1 1 150px}
 .copy-ghost{background:#fff;color:#b35400;border:2px solid #e8590c}
+
+/* R10：卡片頁尾直排（無孤立間隔號）、固定連結次要膠囊、菜單頁壓縮紅頭、靜態精選/熱門原價 */
+.card-foot{flex-wrap:wrap;align-items:flex-end}
+.card-foot .verified{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.4}
+.card-foot .verified .src{min-height:44px;padding:2px 0}
+.card-actions{gap:12px;margin-left:auto}
+.permalink{border:1px solid #ced4da;border-radius:999px;padding:4px 12px;background:#f8f9fa;color:#495057}
+.menu-nav .back small{white-space:nowrap}
+.menu-nav .back{white-space:nowrap}
+.static-intro{max-width:760px;margin:18px auto 0;padding:16px;background:#fff;border:1px solid #f0ddc8;border-radius:16px}
+.static-intro h2{margin:0 0 8px;font-size:19px}
+.static-intro p{margin:0 0 10px;font-size:15px;line-height:1.75;color:#444}
+.static-intro a{color:#c8102e;font-weight:700}
+.top10{max-width:760px;margin:0 auto;padding:12px 16px}
+.top10 h2{font-size:17px;margin:10px 0 8px}
+.top10 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
+.top10 li{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid #f0ddc8;border-radius:10px;padding:8px 12px;font-size:15px}
+.top10 li b{color:#c8102e;white-space:nowrap}
+.top10 p{font-size:13px;color:#777;line-height:1.6}
+@media(max-width:560px){.top10 ul{grid-template-columns:1fr}}
+/* 菜單頁紅頭壓縮：品牌與標題並排，次要說明收起，目標手機約 180px */
+.site-header.menu-header{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;text-align:left;padding:6px 10px 8px}
+.site-header.menu-header .brand{width:auto;height:48px;padding:3px 10px 3px 4px;margin:0}
+.site-header.menu-header .brand-logo{width:36px;height:36px}
+.site-header.menu-header .brand-en{font-size:16px}
+.site-header.menu-header .brand-zh{font-size:13px;letter-spacing:1px}
+.site-header.menu-header h1{font-size:clamp(17px,5vw,20px);line-height:26px;margin:0;white-space:nowrap}
+.site-header.menu-header .subtitle{font-size:13px;line-height:18px;margin:0}
+.site-header.menu-header .meta{grid-column:1/-1;text-align:center;font-size:12px;line-height:17px;margin:2px 0 0;min-height:17px}
+.site-header.menu-header .menu-extra{display:none}
+.site-header.menu-header .sister{grid-column:1/-1;margin-top:6px}
+.site-header.menu-header .menu-nav{grid-column:1/-1;margin-top:6px;width:100%}
+.site-header.menu-header .menu-nav .back{min-height:44px;flex-direction:column;gap:0;padding:4px 6px;line-height:1.25}
+@media(min-width:768px){
+.site-header.menu-header{padding:12px 16px}
+.site-header.menu-header h1{font-size:26px;line-height:32px}
+.site-header.menu-header .brand{height:56px}
+}
