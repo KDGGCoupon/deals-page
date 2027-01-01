@@ -395,6 +395,21 @@
       "verified": "2027-01-01"
     },
     {
+      "cat": "購物",
+      "brand": "康是美 × 玉山銀行",
+      "title": "週五玉山日：刷玉山卡單筆滿988元贈100元現金折價券（週五限定）",
+      "code": "",
+      "deadline": "2027-06-30",
+      "deadlineText": "2027/1/1–6/30 每週五",
+      "condition": "週五限定、實體門市限定：每週五持玉山信用卡至康是美實體門市，折扣後單筆滿988元(含)以上贈康是美100元現金折價券1張；限實體卡或感應支付，每卡每日限1次、正附卡分開計算，結帳前先告知收銀人員",
+      "source": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4003",
+      "verified": "2027-01-02",
+      "usableWeekdays": [
+        5
+      ],
+      "id": "cosmed-esun-friday-988"
+    },
+    {
       "cat": "旅遊",
       "brand": "KKday",
       "title": "日本春櫻早鳥：日本商品滿5,000折600",
