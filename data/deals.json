@@ -15,50 +15,38 @@
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] 萊爾富限時/7-11超值/全家康康 12/30~1/5",
-      "code": "",
-      "deadline": "2027-01-05",
-      "deadlineText": "至1/5・30推",
-      "condition": "萊爾富限時殺至1/3、7-11超值五六日1/1–1/3、全家康康五1/1–1/5，品項見原文圖片；推文提7-11冷凍食品4件75折回歸",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798689509.A.650.html",
-      "verified": "2027-01-01",
-      "pushes": 30
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "[情報] 速邁樂 2027第一季加油優惠",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "12/31・25推",
-      "condition": "2027第一季加油優惠，週三每公升降2.5元限現金支付（開心卡等同現金推文說法不一）；麥當勞得來速合作券25L折50元，詳見原文圖片",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798698411.A.940.html",
-      "verified": "2027-01-01",
-      "pushes": 25
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
       "title": "[情報] PChome 100P",
       "code": "",
       "deadline": "2027-01-07",
-      "deadlineText": "至1/7・21推",
+      "deadlineText": "至1/7・18推",
       "condition": "PChome迎新禮遇指定會員禮專屬100P購物金，期限1/1–1/7；推文多數回報拿到0P，少數50–200P，是否入帳以帳戶為準",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
       "verified": "2027-01-01",
-      "pushes": 21
+      "pushes": 18
     },
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] icash Pay週日最好Pay全通路滿額7%",
+      "title": "[情報] food熊貓會員 免費大冰奶",
       "code": "",
-      "deadline": "2027-03-31",
-      "deadlineText": "至3/31・8推",
-      "condition": "2027/1/1–3/31每週日用icash Pay全通路單筆滿200元享7% OPENPOINT回饋，每月每戶上限150點，限帳戶餘額或連結銀行帳戶付款",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798699363.A.760.html",
+      "deadline": "",
+      "deadlineText": "1/1・16推",
+      "condition": "foodpanda pro會員輸入優惠碼「請你吃早餐」，早餐店外帶自取折45元；推文有人回報無法使用、一度消失，以APP結帳顯示為準",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
       "verified": "2027-01-01",
-      "pushes": 8
+      "pushes": 16
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] line禮物 12-8新年小確幸",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "1/1・11推",
+      "condition": "LINE禮物新年小確幸活動在頁面最上方，僅能送好友；推文提OK布丁4元、茶葉蛋互送，部分帳號顯示指定好友專屬，詳見原文圖片",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
+      "verified": "2027-01-01",
+      "pushes": 11
     },
     {
       "cat": "PTT熱門",
@@ -66,9 +54,21 @@
       "title": "[情報] 台北捷運go-萬事達跨年",
       "code": "",
       "deadline": "",
-      "deadlineText": "12/31・7推",
+      "deadlineText": "12/31・9推",
       "condition": "台北捷運Go萬事達跨年活動，看影片得2點捷運點，活動細節與期限見原文圖片",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798731503.A.410.html",
+      "verified": "2027-01-01",
+      "pushes": 9
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] MOMO 9元電子書 一切都會好轉的：查理的",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "1/1・7推",
+      "condition": "momo電子書《一切都會好轉的：查理的百歲人生教會我的事》領折價券折後9元，搭配點數折抵可得1元發票，詳見原文連結",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
       "verified": "2027-01-01",
       "pushes": 7
     },
@@ -82,20 +82,6 @@
       "condition": "須登錄全家APP抽獎",
       "source": "https://www.family.com.tw/Marketing/ja/Event",
       "verified": "2026-12-27"
-    },
-    {
-      "cat": "超商",
-      "brand": "全家",
-      "title": "週五會員日（HAPPY GO）：滿200抽10點、兌點滿100抽15點",
-      "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "12月每週五",
-      "condition": "出示HAPPY GO條碼累兌點，每週五累點/兌點各限贈一次，不含菸品",
-      "source": "https://www.happygocard.com.tw/official/merchantevent/eventDetail.do?sn=20261119140956588413",
-      "verified": "2026-12-27",
-      "usableWeekdays": [
-        5
-      ]
     },
     {
       "cat": "超商",
@@ -130,34 +116,6 @@
       "deadlineText": "12/12–2027/1/3 每週六日10:00–14:00",
       "condition": "門市現購，限指定時段品項",
       "source": "https://www.ettoday.net/news/20261209/3285504.htm",
-      "verified": "2026-12-27",
-      "usableWeekdays": [
-        6,
-        0
-      ]
-    },
-    {
-      "cat": "超商",
-      "brand": "OKmart",
-      "title": "指定莊園咖啡寄杯買10送10",
-      "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "依門市/雲端商城活動辦法",
-      "source": "https://supertaste.tvbs.com.tw/pack/363118",
-      "verified": "2026-12-27",
-      "pick": true,
-      "pickOrder": 4
-    },
-    {
-      "cat": "超商",
-      "brand": "OKmart",
-      "title": "環保集點會員日：週六日消費綠點10倍送",
-      "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31 每週六日",
-      "condition": "環保集點會員，指定環保商品",
-      "source": "https://www.OKmart.com.tw/newsDetail?ID=678",
       "verified": "2026-12-27",
       "usableWeekdays": [
         6,
@@ -221,49 +179,16 @@
     },
     {
       "cat": "外送",
-      "brand": "Uber Eats",
-      "title": "新戶首2次美食外送3折，滿99最高折200",
-      "code": "年終驚喜",
-      "deadline": "2026-12-31",
-      "deadlineText": "輸碼至12/31，輸碼後14天有效",
-      "condition": "限新戶、LINE Pay付款、指定店家",
-      "source": "/go/ubereats?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh%2Fblog%2F2026partnership-lpq2%2F",
-      "verified": "2026-12-27",
-      "pick": true,
-      "pickOrder": 1
-    },
-    {
-      "cat": "外送",
-      "brand": "Uber Eats",
-      "title": "指定美食外送/外帶滿額最高4折",
-      "code": "歲末好食",
-      "deadline": "2026-12-31",
-      "deadlineText": "12/1–12/31",
-      "condition": "限LINE Pay、指定店家，生鮮不適用",
-      "source": "/go/ubereats?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh%2Fblog%2F2026partnership-lpq2%2F",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "外送",
-      "brand": "Uber Eats",
-      "title": "外帶自取滿179享7折，最高折60，可用5次",
-      "code": "十二來外帶",
-      "deadline": "2026-12-31",
-      "deadlineText": "12/1–12/31",
-      "condition": "限Uber One會員、指定自取商家",
-      "source": "/go/ubereats?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh-tw%2Fblog%2F2026-dec-perk%2F",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "外送",
       "brand": "Uber Eats × 第一銀行",
-      "title": "八大城市滿額隨機優惠，最高折100",
-      "code": "FCBUE12",
-      "deadline": "2026-12-31",
-      "deadlineText": "輸碼至12/31，後14天有效",
-      "condition": "限第一銀行信用卡、指定八城市",
-      "source": "https://www.firstbank.com.tw/sites/fcb/files/1565712402678",
-      "verified": "2026-12-27"
+      "title": "第一銀行卡友新戶2次5折，單次最高折200",
+      "code": "FCBUE",
+      "deadline": "2027-12-31",
+      "deadlineText": "至2027/12/31，輸碼後14天有效",
+      "condition": "限Uber Eats新用戶、單筆商品小計滿80元、指定美食外送/外帶商家，生鮮雜貨不適用；限量100,000組",
+      "source": "/go/ubereats?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh-tw%2Fblog%2F2025-partnership-firstbank%2F",
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 5
     },
     {
       "cat": "外送",
@@ -278,25 +203,25 @@
     },
     {
       "cat": "外送",
-      "brand": "foodpanda × 中信LINE Pay卡",
-      "title": "新用戶首購滿99三折最高折200",
-      "code": "psctbclp26",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限指定新用戶、綁中信LINE Pay卡",
-      "source": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
-      "verified": "2026-12-27"
+      "brand": "玉山Unicard",
+      "title": "百大指定消費含Uber Eats/foodpanda，最高4.5% e point",
+      "code": "",
+      "deadline": "2027-06-30",
+      "deadlineText": "2027/1/1–6/30",
+      "condition": "簡單選最高3%、任意選最高3.5%、UP選最高4.5%（UP選每月199點訂閱或達成任務）；加碼上限依方案",
+      "source": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+      "verified": "2027-01-01"
     },
     {
-      "cat": "交通",
-      "brand": "Uber",
-      "title": "新戶首趟最高折200，整組最高價值930",
-      "code": "930回家",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "上下車須在營運區域",
-      "source": "/go/uber?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh%2Fblog%2Fimc-launch-2026%2F",
-      "verified": "2026-12-27"
+      "cat": "外送",
+      "brand": "星展傳說對決聯名卡",
+      "title": "Uber Eats/foodpanda最高10%現金積點",
+      "code": "",
+      "deadline": "2027-06-30",
+      "deadlineText": "即日起至2027/6/30",
+      "condition": "須以指定星展帳戶設定自動轉帳付款；1%無上限＋加碼9%，加碼每人上限500點/月",
+      "source": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html",
+      "verified": "2027-01-01"
     },
     {
       "cat": "交通",
@@ -322,14 +247,25 @@
     },
     {
       "cat": "交通",
-      "brand": "LINE GO",
-      "title": "專車機場接送85折，最高折150",
-      "code": "BYE2026",
-      "deadline": "2026-12-31",
-      "deadlineText": "12/1–12/31",
-      "condition": "限預約機場接送專車",
-      "source": "https://www.linego.me/news/7279",
-      "verified": "2026-12-27"
+      "brand": "LINE GO × JCB",
+      "title": "JCB晶緻/極緻卡每月登記享2次TAXI車資現折50，再贈乘車券",
+      "code": "",
+      "deadline": "2027-12-31",
+      "deadlineText": "2027/1/1–12/31，每月須分別登記",
+      "condition": "台灣發行JCB晶緻等級以上卡、綁定實體卡結帳（第三方支付不適用）；每月限2次、限量2,000組",
+      "source": "https://www.linego.me/news/7340",
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "交通",
+      "brand": "LINE GO × JCB",
+      "title": "JCB晶緻/極緻卡機場接送指定優惠價",
+      "code": "",
+      "deadline": "2027-12-31",
+      "deadlineText": "2027/1/1–12/31",
+      "condition": "綁定JCB晶緻等級以上實體卡支付；每帳號每月限預約1趟、每月限量800趟，優惠價依預約頁顯示",
+      "source": "https://www.linego.me/news/7340",
+      "verified": "2027-01-01"
     },
     {
       "cat": "交通",
@@ -344,106 +280,139 @@
     },
     {
       "cat": "交通",
-      "brand": "55688代駕 × 明台產險",
-      "title": "首次代駕折440，再送200折扣",
-      "code": "M440",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "註冊55688會員綁卡；加碼碼M2026，每會員限1次",
-      "source": "https://www.msig-mingtai.com.tw/MobileWeb/blog/bonus/55688dd-01/",
-      "verified": "2026-12-31",
+      "brand": "yoxi",
+      "title": "1月搭1趟送屈臣氏100元購物金（滿600折抵）",
+      "code": "",
+      "deadline": "2027-01-31",
+      "deadlineText": "搭乘2027/1/1–1/31，購物金使用至2/10",
+      "condition": "yoxi APP完成至少1趟有效搭乘，於APP好康任務領取；每位屈臣氏會員限用1次、部分商品排除",
+      "source": "https://www.yoxi.app/promotion/1161",
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "購物",
+      "brand": "蝦皮購物",
+      "title": "1.11購物節活動日限定滿千折100",
+      "code": "",
+      "deadline": "2027-01-11",
+      "deadlineText": "1/11活動日",
+      "condition": "滿千折100；另有1/10 20–23點每小時搶全站50%蝦幣回饋、加碼全站80，優惠券需於活動頁領取/使用",
+      "source": "https://shopee.tw/m/shopping-festival",
+      "verified": "2027-01-01",
       "pick": true,
-      "pickOrder": 5
+      "pickOrder": 4
     },
     {
       "cat": "購物",
-      "brand": "蝦皮 × 玉山銀行",
-      "title": "蝦皮商城滿3,000現折220",
-      "code": "ESUNAP2612",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷玉山信用卡，限量200名",
-      "source": "https://help.shopee.tw/portal/4/article/79752",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "購物",
-      "brand": "蝦皮 × 玉山銀行",
-      "title": "蝦皮直營滿999現折100（免領券）",
+      "brand": "星展傳說對決聯名卡",
+      "title": "蝦皮、淘寶精選通路最高10%現金積點",
       "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "全額刷玉山卡，每歸戶1次",
-      "source": "https://help.shopee.tw/portal/4/article/79752",
-      "verified": "2026-12-27"
+      "deadline": "2027-06-30",
+      "deadlineText": "即日起至2027/6/30",
+      "condition": "以指定星展帳戶設定自動轉帳付款；1%無上限＋加碼9%，加碼每人上限500點/月，正附卡合併計算",
+      "source": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html",
+      "verified": "2027-01-01"
     },
     {
       "cat": "購物",
-      "brand": "蝦皮 × 中國信託",
-      "title": "蝦皮商城滿3,000現折220",
-      "code": "CTBCSPA20264",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷中信卡，限量600名",
-      "source": "https://help.shopee.tw/portal/4/article/79753",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "購物",
-      "brand": "PChome × 中國信託",
-      "title": "滿2,000現折100",
-      "code": "CTBC1212SSR",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷中信卡，限量1,000份",
-      "source": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/index.html",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "購物",
-      "brand": "momo × 玉山銀行",
-      "title": "12月筆筆6% mo幣加碼，最高回饋5,875",
+      "brand": "滙豐Live+現金回饋卡",
+      "title": "購物類加碼3%，加自動扣繳最高4.88%",
       "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷玉山卡，需登錄限量",
-      "source": "https://event.esunbank.com.tw/credit/credit-card-activity/index.html",
-      "verified": "2026-12-27"
+      "deadline": "2027-03-31",
+      "deadlineText": "2027/1/1–3/31",
+      "condition": "基本0.88%＋餐飲/購物/娛樂加碼3%（每期上限888點）；自動扣繳任務再加1%（上限200點）；購物類依指定MCC認定、另含蝦皮消費，限直接刷卡",
+      "source": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/live-plus/cashback-cash-points-method.pdf",
+      "verified": "2027-01-01"
     },
     {
       "cat": "購物",
-      "brand": "Yahoo購物 × 星展銀行",
-      "title": "分期滿6,000送500刷卡金，最高送2,500",
+      "brand": "博客來",
+      "title": "MUJI指定家具收納滿5,000領券折500",
       "code": "",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限星展卡分期並登錄，限量",
-      "source": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html",
-      "verified": "2026-12-27"
+      "deadline": "2027-01-27",
+      "deadlineText": "2026/12/31–2027/1/27",
+      "condition": "指定家具收納結帳滿5,000，須先領券，指定品適用",
+      "source": "https://activity.books.com.tw/coupondraw/coupon/?loc=P_0149_002",
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "購物",
+      "brand": "博客來",
+      "title": "指定戶外/運動服飾配件滿999領券折100（滿1,999折300、滿2,999折400）",
+      "code": "",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027/1/1–1/31",
+      "condition": "須先領券，指定品適用；同頁另有滿6,000折800、滿10,000折1,000",
+      "source": "https://activity.books.com.tw/coupondraw/coupon/?loc=P_0149_002",
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "旅遊",
+      "brand": "KKday",
+      "title": "日本春櫻早鳥：日本商品滿5,000折600",
+      "code": "JP27SAKURA",
+      "deadline": "2027-01-31",
+      "deadlineText": "即日起至2027/1/31，適用1/10–5/31出發",
+      "condition": "每人限用2次；東京迪士尼、環球影城、JR PASS、機票不適用",
+      "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
+      "verified": "2027-01-01"
     },
     {
       "cat": "旅遊",
       "brand": "KKday × 國泰CUBE卡",
       "title": "全球商品滿6,000折600",
-      "code": "CUBE26DEC600",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷CUBE卡，每會員限2次",
+      "code": "CUBE27JAN600",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027/1/1–1/31",
+      "condition": "須刷國泰世華CUBE卡，全球商品（部分除外），每月限量500組",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2026-12-27"
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 3
+    },
+    {
+      "cat": "旅遊",
+      "brand": "KKday × JCB",
+      "title": "台日韓港澳泰越票券/體驗/指定交通滿2,500折250",
+      "code": "27JCB01",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027/1/1–1/31",
+      "condition": "限JCB晶緻卡/極緻卡，每帳號每月限用1次；日本環球影城、JR PASS等不適用",
+      "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
+      "verified": "2027-01-01"
     },
     {
       "cat": "旅遊",
       "brand": "KKday × 玉山國旅卡",
-      "title": "高鐵假期滿8,000折1,600",
-      "code": "ESUNHS2612",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷玉山國旅卡，每會員限3次",
+      "title": "全球商品、行程體驗滿3,500折570",
+      "code": "TR570TWJAN27",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027/1/1–1/31",
+      "condition": "須刷玉山國旅卡；日本環球影城、香港迪士尼、JR PASS等不適用",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2026-12-27",
-      "pick": true,
-      "pickOrder": 2
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "旅遊",
+      "brand": "KKday × 玉山信用卡",
+      "title": "日韓門票、交通滿6,400折660",
+      "code": "ESUN2701660",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027/1/1–1/31，出發至2027/6/30",
+      "condition": "須刷玉山信用卡（全卡適用），每帳號限用2次",
+      "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
+      "verified": "2027-01-01"
+    },
+    {
+      "cat": "旅遊",
+      "brand": "KKday × 中信uniopen卡",
+      "title": "全球行程體驗滿2,000享88折，最高折420",
+      "code": "UO2788",
+      "deadline": "2027-06-30",
+      "deadlineText": "2027/1/1–6/30",
+      "condition": "限中信uniopen卡；每月限量650組，活動期間每人限用6次",
+      "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
+      "verified": "2027-01-01"
     },
     {
       "cat": "旅遊",
@@ -464,17 +433,6 @@
     },
     {
       "cat": "旅遊",
-      "brand": "Klook × 國泰世華",
-      "title": "海外全商品95折，最高折1,000",
-      "code": "CUBE269512",
-      "deadline": "2026-12-31",
-      "deadlineText": "12月檔",
-      "condition": "限刷國泰卡，先點活動連結，每月限1次",
-      "source": "https://afftck.site/track/clicks/3731/c627c2bc9b0622d8fd8dec23d62e9e44246b4bcd63b2a0f90467b10471401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.klook.com%252Fzh-TW%252Fblog%252Fklook-discount-collection%252F",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "旅遊",
       "brand": "Trip.com",
       "title": "台灣景點票券、體驗95折",
       "code": "TWHOT5",
@@ -483,31 +441,6 @@
       "condition": "指定票券/體驗適用",
       "source": "https://tw.trip.com/blog/tw-promo-code",
       "verified": "2026-12-27"
-    },
-    {
-      "cat": "旅遊",
-      "brand": "Trip.com × 玉山Unicard",
-      "title": "國際機票最高折1,000",
-      "code": "ESUNUNICARD26F",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "限刷玉山Unicard，門檻依活動頁",
-      "source": "https://tw.trip.com/blog/tw-promo-code",
-      "verified": "2026-12-27"
-    },
-    {
-      "cat": "旅遊",
-      "brand": "易遊網 × 兆豐萬事達卡",
-      "title": "全球訂房滿6,000折600",
-      "code": "mega2ht600",
-      "deadline": "2026-12-31",
-      "deadlineText": "至12/31",
-      "condition": "週五APP下單刷兆豐萬事達卡，每週50份",
-      "source": "https://www.eztravel.com.tw/activity/events/member/?p=member2",
-      "verified": "2026-12-27",
-      "usableWeekdays": [
-        5
-      ]
     },
     {
       "cat": "政府補助",
