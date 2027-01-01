@@ -15,12 +15,12 @@
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] PChome 100P",
+      "title": "[情報] line禮物 12-8新年小確幸",
       "code": "",
-      "deadline": "2027-01-07",
-      "deadlineText": "至1/7・18推",
-      "condition": "PChome迎新禮遇指定會員禮專屬100P購物金，期限1/1–1/7；推文多數回報拿到0P，少數50–200P，是否入帳以帳戶為準",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
+      "deadline": "",
+      "deadlineText": "1/1・18推",
+      "condition": "LINE禮物新年小確幸活動在頁面最上方，僅能送好友；推文提OK布丁4元、茶葉蛋互送，部分帳號顯示指定好友專屬，詳見原文圖片",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
       "verified": "2027-01-01",
       "pushes": 18
     },
@@ -30,35 +30,23 @@
       "title": "[情報] food熊貓會員 免費大冰奶",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・16推",
-      "condition": "foodpanda pro會員輸入優惠碼「請你吃早餐」，早餐店外帶自取折45元；推文有人回報無法使用、一度消失，以APP結帳顯示為準",
+      "deadlineText": "1/1・18推",
+      "condition": "foodpanda pro會員輸入優惠碼「請你吃早餐」，早餐店外帶自取折45元；推文有人回報無法使用、11點後優惠券變灰，以APP結帳顯示為準",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
       "verified": "2027-01-01",
-      "pushes": 16
+      "pushes": 18
     },
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] line禮物 12-8新年小確幸",
+      "title": "[情報] line購物35元紅包",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・11推",
-      "condition": "LINE禮物新年小確幸活動在頁面最上方，僅能送好友；推文提OK布丁4元、茶葉蛋互送，部分帳號顯示指定好友專屬，詳見原文圖片",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
+      "deadlineText": "1/1・8推",
+      "condition": "LINE購物35元紅包，滿35元回饋35點；原文11:04稱已領80幾%，推文14:03回報沒了，是否還有以LINE購物頁面為準",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798772693.A.870.html",
       "verified": "2027-01-01",
-      "pushes": 11
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "[情報] 台北捷運go-萬事達跨年",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "12/31・9推",
-      "condition": "台北捷運Go萬事達跨年活動，看影片得2點捷運點，活動細節與期限見原文圖片",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798731503.A.410.html",
-      "verified": "2027-01-01",
-      "pushes": 9
+      "pushes": 8
     },
     {
       "cat": "PTT熱門",
@@ -66,11 +54,23 @@
       "title": "[情報] MOMO 9元電子書 一切都會好轉的：查理的",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・7推",
+      "deadlineText": "1/1・8推",
       "condition": "momo電子書《一切都會好轉的：查理的百歲人生教會我的事》領折價券折後9元，搭配點數折抵可得1元發票，詳見原文連結",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
       "verified": "2027-01-01",
-      "pushes": 7
+      "pushes": 8
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] 關西美妝sugi的Line好友-500jpy",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "1/1・0推",
+      "condition": "關西美妝sugi台灣站LINE好友折扣碼ST500省500日圓（另有sugi488省488），原文稱達門檻免運、每週四五好像有488券，期限未明以官網結帳為準",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798785708.A.A85.html",
+      "verified": "2027-01-01",
+      "pushes": 0
     },
     {
       "cat": "超商",
