@@ -15,14 +15,26 @@
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] 蝦皮7-11商品卡",
+      "title": "[情報] line禮物 12-8新年小確幸",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・16推",
-      "condition": "蝦皮7-ELEVEN商品卡20張500元（面額1萬元）售價8,526元、約85折，價格依帳號顯示可能不同；推文提另有10張500元約4,350元，實體卡不能存APP、條碼要保存好",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
+      "deadlineText": "1/1・18推",
+      "condition": "LINE禮物新年小確幸活動在頁面最上方，僅能送好友；推文提OK布丁4元、茶葉蛋互送，部分帳號顯示指定好友專屬，詳見原文圖片",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
       "verified": "2027-01-01",
-      "pushes": 16
+      "pushes": 18
+    },
+    {
+      "cat": "PTT熱門",
+      "brand": "PTT省錢版",
+      "title": "[情報] food熊貓會員 免費大冰奶",
+      "code": "",
+      "deadline": "",
+      "deadlineText": "1/1・18推",
+      "condition": "foodpanda pro會員輸入優惠碼「請你吃早餐」，早餐店外帶自取折45元；推文有人回報無法使用、11點後優惠券變灰，以APP結帳顯示為準",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
+      "verified": "2027-01-01",
+      "pushes": 18
     },
     {
       "cat": "PTT熱門",
@@ -30,35 +42,23 @@
       "title": "[情報] line購物35元紅包",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・13推",
-      "condition": "LINE購物35元紅包，滿35元回饋35點；原文11:04稱已領80幾%，推文14:03起多次回報沒了，是否還有以LINE購物頁面為準",
+      "deadlineText": "1/1・8推",
+      "condition": "LINE購物35元紅包，滿35元回饋35點；原文11:04稱已領80幾%，推文14:03回報沒了，是否還有以LINE購物頁面為準",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798772693.A.870.html",
       "verified": "2027-01-01",
-      "pushes": 13
+      "pushes": 8
     },
     {
       "cat": "PTT熱門",
       "brand": "PTT省錢版",
-      "title": "[情報] 家樂福 LP 8%",
+      "title": "[情報] MOMO 9元電子書 一切都會好轉的：查理的",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・4推",
-      "condition": "原文附圖分享家樂福 LP 8%；推文提每月剩2次、沒有券，去年曾有信用卡10% combo、今年是否有以活動頁為準",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789921.A.09D.html",
+      "deadlineText": "1/1・8推",
+      "condition": "momo電子書《一切都會好轉的：查理的百歲人生教會我的事》領折價券折後9元，搭配點數折抵可得1元發票，詳見原文連結",
+      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
       "verified": "2027-01-01",
-      "pushes": 4
-    },
-    {
-      "cat": "PTT熱門",
-      "brand": "PTT省錢版",
-      "title": "[情報] Uber Eats 1月週三自取五折",
-      "code": "",
-      "deadline": "",
-      "deadlineText": "1/1・3推",
-      "condition": "Uber Eats 1月週三自取五折今年還有；原文稱第一週能領的帳號整個月都能領、太晚領可能額滿，以APP顯示為準",
-      "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798796605.A.43A.html",
-      "verified": "2027-01-01",
-      "pushes": 3
+      "pushes": 8
     },
     {
       "cat": "PTT熱門",
@@ -66,11 +66,11 @@
       "title": "[情報] 關西美妝sugi的Line好友-500jpy",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・1推",
+      "deadlineText": "1/1・0推",
       "condition": "關西美妝sugi台灣站LINE好友折扣碼ST500省500日圓（另有sugi488省488），原文稱達門檻免運、每週四五好像有488券，期限未明以官網結帳為準",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798785708.A.A85.html",
       "verified": "2027-01-01",
-      "pushes": 1
+      "pushes": 0
     },
     {
       "cat": "超商",
@@ -81,7 +81,9 @@
       "deadlineText": "購買1/1–1/5；兌換至2027/3/31",
       "condition": "購買截止2027/1/5，兌換期限至2027/3/31，兩者分開；特選美式買8送8省520元、特選拿鐵買8送8省640元，依OPENPOINT行動隨時取公告",
       "source": "https://www.instagram.com/p/DhodvI2iR0i/",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 2
     },
     {
       "cat": "超商",
@@ -103,9 +105,7 @@
       "deadlineText": "1/1 10:00開賣",
       "condition": "限全盈+PAY購買，數量及兌換期限依全家APP公告",
       "source": "https://www.instagram.com/p/DhmquE5E_5B/",
-      "verified": "2027-01-01",
-      "pick": true,
-      "pickOrder": 1
+      "verified": "2027-01-01"
     },
     {
       "cat": "超商",
@@ -164,7 +164,9 @@
       "deadlineText": "會員券1/1–1/31；六碼優惠碼1/1–1/8",
       "condition": "會員專屬、每人不同：依2026年消費習慣隨機發送四種組合之一（79元起），以自己帳號收到為準。另1/1–1/8可用MOS Order APP或門市自助點餐機輸入202701早餐79元、202702漢堡餐139元起、202703雞塊2份79元、202704大杯冰紅茶2杯59元",
       "source": "https://www.facebook.com/mosburger.tw/posts/pfbid0enyoNEhpGbgKxvEh17U9U5LZMSBuBAKE33yNFuUHd7VR1RctJDe22GW2Dde6J98kl",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "pick": true,
+      "pickOrder": 3
     },
     {
       "cat": "餐飲",
@@ -331,9 +333,7 @@
       "deadlineText": "1/11活動日",
       "condition": "滿千折100；另有1/10 20–23點每小時搶全站50%蝦幣回饋、加碼全站80，優惠券需於活動頁領取/使用",
       "source": "https://shopee.tw/m/shopping-festival",
-      "verified": "2027-01-01",
-      "pick": true,
-      "pickOrder": 4
+      "verified": "2027-01-01"
     },
     {
       "cat": "購物",
@@ -401,7 +401,7 @@
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
       "verified": "2027-01-01",
       "pick": true,
-      "pickOrder": 3
+      "pickOrder": 4
     },
     {
       "cat": "旅遊",
@@ -480,13 +480,13 @@
       "brand": "租金補貼",
       "title": "2027租金補貼1/1上午9時開放，計畫74萬戶",
       "code": "",
-      "deadline": "",
-      "deadlineText": "1/1 09:00起受理",
-      "condition": "同一地址每6.88平方公尺限核1戶，超額又協議不成同批全數駁回；資格與期限依官方公告",
-      "source": "https://www.thenewslens.com/article/272025",
+      "deadline": "2027-12-31",
+      "deadlineText": "1/1 09:00起受理，至2027/12/31 17:00",
+      "condition": "同一地址每6.88平方公尺限核1戶，超額又協議不成同批全數駁回；資格與期限依國土管理署官方公告",
+      "source": "https://www.nlma.gov.tw/ch/legislation/law&regunu/7312",
       "verified": "2027-01-01",
       "pick": true,
-      "pickOrder": 2
+      "pickOrder": 1
     },
     {
       "cat": "各大速食價目表",
