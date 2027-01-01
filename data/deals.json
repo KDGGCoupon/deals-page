@@ -100,17 +100,6 @@
     },
     {
       "cat": "超商",
-      "brand": "全家",
-      "title": "大杯特濃咖啡買30送30：美式60杯1,650元（每杯27.5元）、拿鐵60杯1,950元（每杯32.5元）",
-      "code": "",
-      "deadline": "2027-01-01",
-      "deadlineText": "1/1 10:00開賣",
-      "condition": "限全盈+PAY購買，數量及兌換期限依全家APP公告",
-      "source": "https://www.instagram.com/p/DhmquE5E_5B/",
-      "verified": "2027-01-01"
-    },
-    {
-      "cat": "超商",
       "brand": "萊爾富",
       "title": "Hi Café：大杯卡布奇諾買一送一、特濃美式/拿鐵第2杯5元",
       "code": "",
@@ -523,13 +512,13 @@
     {
       "cat": "各大速食價目表",
       "brand": "肯德基 KFC",
-      "title": "肯德基完整餐點價目表：炸雞、漢堡、蛋撻、早餐（正餐自取167項）",
+      "title": "肯德基完整餐點價目表：炸雞、漢堡、蛋撻、早餐（正餐自取185項）",
       "code": "",
       "deadline": "",
       "deadlineText": "每日更新",
       "condition": "官網菜單價格，正餐／早餐、自取／外送分開看，可搜尋品項；實際以官網選門市後為準",
       "source": "https://www.kfcclub.com.tw/",
-      "verified": "2027-01-01",
+      "verified": "2027-01-02",
       "link": "menu-kfc"
     },
     {
