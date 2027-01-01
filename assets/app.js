@@ -1,7 +1,59 @@
 const ICONS={"今日精選":"⭐","PTT熱門":"🔥","各大速食價目表":"📋","超商":"🏪","餐飲":"🍔","外送":"🛵","交通":"🚕","購物":"🛒","旅遊":"✈️","政府補助":"🏠"};
-let DATA=null,cat="全部";
+let DATA=null,cat="全部",dealSlug=null,dealMissing=false,scrollToDeal=false;
 const $=s=>document.querySelector(s);
 function daysLeft(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+"T00:00:00")-t)/864e5)}
+// 每則優惠的固定網址代號：?deal=<品牌 slug>-<內容雜湊>。不靠排序位置，
+// 分類/搜尋/精選順序改變都不影響；資料若有 id/slug 欄位優先採用。
+const CAT_SLUG={"PTT熱門":"ptt","超商":"store","餐飲":"food","外送":"delivery","交通":"transport","購物":"shopping","旅遊":"travel","政府補助":"subsidy","各大速食價目表":"menu"};
+function dealId(it){
+ if(it._dealId)return it._dealId;
+ const given=String(it.id||it.slug||"").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"");
+ if(given)return it._dealId=given;
+ const base=(String(it.brand||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24).replace(/-+$/,""))||CAT_SLUG[it.cat]||"deal";
+ const s=[it.cat,it.brand,it.title,it.code,it.source].join("|");
+ let h1=0x811c9dc5,h2=5381;
+ for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,0x01000193)>>>0;h2=((h2*33)^c)>>>0}
+ return it._dealId=`${base}-${h1.toString(16).padStart(8,"0").slice(0,4)}${h2.toString(16).padStart(8,"0").slice(0,4)}`;
+}
+function findDeal(slug){return DATA?DATA.items.find(it=>dealId(it)===slug):null}
+function dealUrl(it){return `https://deals.kdggcoupon.com/?deal=${encodeURIComponent(dealId(it))}`}
+function shareUrl(it){return `${dealUrl(it)}&utm_source=share&utm_medium=community&utm_campaign=2027jan_deals_${encodeURIComponent(dealId(it))}`}
+// 活動開始日：優先讀資料的 startDate/start 欄位；沒有時才從期限文字的
+// 「M/D–M/D」「M/D 起/開賣/活動日」保守推定。PTT 的日期是發文日、價目表
+// 無活動期間，兩者不推定；「至 M/D」是截止日、不是開始日。
+function parseStart(it){
+ if(it._start!==undefined)return it._start;
+ let start=null;
+ const raw=it.startDate||it.start||it.beginDate||"";
+ if(/^\d{4}-\d{2}-\d{2}/.test(raw))start=new Date(raw.slice(0,10)+"T00:00:00");
+ else if(it.cat!=="PTT熱門"&&it.cat!=="各大速食價目表"){
+  const text=String(it.deadlineText||"");
+  if(!/即日起/.test(text)){
+   const m=text.match(/(?:(\d{4})\/)?(\d{1,2})\/(\d{1,2})/);
+   if(m){
+    const before=text.slice(Math.max(0,m.index-3),m.index);
+    const after=text.slice(m.index+m[0].length,m.index+m[0].length+14);
+    const isStart=/^\s*(?:[–—~～-]\s*(?:\d{4}\/)?\d{1,2}\/\d{1,2}|起|開賣|活動日|受理|開始)/.test(after)
+      ||/^\s*(?:\d{1,2}:\d{2}\s*)?(?:起|開賣|受理|開始)/.test(after);
+    if(isStart&&!/至\s*$/.test(before)){
+     const dl=it.deadline?new Date(it.deadline+"T00:00:00"):null;
+     let y=m[1]?Number(m[1]):(dl?dl.getFullYear():new Date().getFullYear());
+     start=new Date(y,Number(m[2])-1,Number(m[3]));
+     if(!m[1]&&dl&&start>dl)start=new Date(y-1,Number(m[2])-1,Number(m[3])); // 如 12/23–2027/3/2
+    }
+   }
+  }
+ }
+ return it._start=start;
+}
+function fmtMD(d){return `${d.getMonth()+1}/${d.getDate()}`}
+// 狀態只依日期判斷：未開始不寫「剩 X 天」，避免誤認已可用。
+function statusOf(it){
+ const n=daysLeft(it.deadline),start=parseStart(it),today=new Date();today.setHours(0,0,0,0);
+ if(n!==null&&n<0)return{key:"ended",label:"已結束",start,n};
+ if(start&&start>today)return{key:"upcoming",label:"尚未開始",start,n};
+ return{key:"active",label:"目前可用",start,n};
+}
 const WD=["週日","週一","週二","週三","週四","週五","週六"];
 // R6：PTT 推文回報疑額滿偵測（沒了／額滿／已結束／搶光等），命中者加警示並往後排
 function pttSuspect(it){
@@ -28,16 +80,24 @@ function r6Badges(it){
  if(pttEarly(it))h+=`<span class="badge early">🌅 早場限定${new Date().getHours()>=11?"・現在可能已過早場時段":""}</span>`;
  return h;
 }
-function badge(it){const n=daysLeft(it.deadline);
+function badge(it){const st=statusOf(it),n=st.n;
+ // 狀態標籤（尚未開始／目前可用／已結束）永遠置前，未開始只寫開始日、不寫剩幾天
+ const statusBadge=st.key==="upcoming"
+  ?`<span class="badge status-upcoming">🕐 尚未開始・${fmtMD(st.start)} 開始</span>`
+  :st.key==="ended"?`<span class="badge status-ended">⛔ 已結束</span>`
+  :`<span class="badge status-active">✅ 目前可用</span>`;
+ if(st.key==="upcoming")
+  return `${statusBadge} <span class="badge muted">活動期限 ${it.deadlineText}</span>`;
+ if(st.key==="ended")
+  return `${statusBadge} <span class="badge exp">期限 ${it.deadlineText}</span>`;
  // 今日不適用優先且獨占一排，避免與「活動今日結束」並列被誤讀成今天可用
- if(it.usableWeekdays&&!(n!==null&&n<0)){
+ if(it.usableWeekdays){
   const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
+  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span>${statusBadge} <span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
  }
  let main;
  if(n===null)main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
- else if(n<0)main=`<span class="badge exp">已過期 ${it.deadlineText}</span>`;
  else if(n===0){const now=new Date();
   // R6：當日截止、18:00 後改標今晚倒數，提醒今晚就要用掉
   if(now.getHours()>=18){const mins=Math.max(0,Math.round((new Date(now.getFullYear(),now.getMonth(),now.getDate(),23,59)-now)/6e4));
@@ -46,11 +106,11 @@ function badge(it){const n=daysLeft(it.deadline);
  else if(n===1)main=`<span class="badge soon">⏰ 明天結束・剩 1 天・${it.deadlineText}</span>`;
  else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
  else main=`<span class="badge">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
- if(it.usableWeekdays&&!(n!==null&&n<0)){
+ if(it.usableWeekdays){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  main+=` <span class="badge">✅ 今日可用（${days}限定）</span>`;
+  main+=` <span class="badge">今日可用（${days}限定）</span>`;
  }
- return main}
+ return `${statusBadge} ${main}`}
 function srcLabel(it){const s=it.source||"";
  if(it.cat==="PTT熱門")return "PTT原文 ↗";
  if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com/.test(s))return "媒體來源 ↗";
@@ -64,13 +124,14 @@ function card(it){
  // PTT 標題在來源端被截斷時（長度達上限且結尾是未完的助詞／標點），顯示層補 … 與原文連結，不改資料內容
  const truncated=it.cat==="PTT熱門"&&it.title.length>=27&&/[的了是在與和及：，、]$/.test(title)&&!/(…|\.\.\.)$/.test(title);
  const r6=r6Badges(it);
- return `<article class="card${pttSuspect(it)?" card-suspect":""}"><div class="brand">${esc(it.brand)}${it.pick?' <span class="badge pick">⭐ 今日精選</span>':""}</div>
+ const id=dealId(it);
+ return `<article class="card${pttSuspect(it)?" card-suspect":""}${dealSlug===id?" card-target":""}" id="deal-${id}" data-deal="${id}"><div class="brand">${esc(it.brand)}${it.pick?' <span class="badge pick">⭐ 今日精選</span>':""}</div>
    <div class="title">${esc(title)}${truncated?`… <a class="src" href="${esc(it.source)}" target="_blank" rel="noopener">看原文 ↗</a>`:""}</div>
    ${it.code?`<div class="row"><span class="code">${esc(it.code)}</span><button class="copy" data-code="${esc(it.code)}">複製代碼</button></div>`:""}
    <div class="row">${badge(it)}${r6?" "+r6:""}</div>
    <p class="small">條件：${esc(it.condition)}</p>
    ${it.link?`<div class="row"><a class="copy" style="text-decoration:none" href="${it.link}">看完整價目表 →</a></div>`:""}
-   <div class="card-foot"><p class="verified">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p><button type="button" class="share-btn" data-share="${DATA.items.indexOf(it)}" aria-label="分享：${esc(title)}">🔗 分享</button></div>
+   <div class="card-foot"><p class="verified">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p><span class="card-actions"><a class="permalink" href="/?deal=${id}" aria-label="這則優惠的固定連結：${esc(title)}">固定連結</a><button type="button" class="share-btn" data-share="${id}" aria-label="分享：${esc(title)}">🔗 分享</button></span></div>
   </article>`}
 // R6：每卡分享文字＝標題＋重點（條件）＋期限＋來源，複製後可直接貼給朋友
 function shareText(it){
@@ -83,14 +144,18 @@ function shareText(it){
   const pats=[/買\s*\d+\s*送\s*\d+/,/買一送一/,/第\s*\d+\s*(?:份|件|杯)[^，。；\s]{0,6}半價/,/最高折\s*[\d,]+\s*元?/,/省\s*[\d,]+\s*元/,/[\d.]+\s*折/,/折\s*[\d,]+\s*元/,/[\d,]+\s*元起/,/免費[^，。；\s]{0,8}/,/[\d,]+\s*元/];
   for(const re of pats){const m=t.match(re);if(m)return m[0].replace(/\s+/g,"")}
   return ""})();
+ const st=statusOf(it);
  const lines=[`💰 ${priceHook?priceHook+"｜":""}【${it.brand}】${cleanTitle(it)}`];
+ if(st.key==="upcoming")lines.push(`🕐 尚未開始，${fmtMD(st.start)} 才開始，先不要白跑`);
+ else if(st.key==="ended")lines.push("⛔ 這則優惠已結束");
+ else lines.push("✅ 目前可用");
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
- if(point)lines.push(`重點：${point}`);
+ if(point)lines.push(`條件：${point}`);
  if(it.code)lines.push(`代碼：${it.code}`);
  lines.push(`期限：${it.deadlineText||"見來源"}${it.deadline&&!(it.deadlineText||"").includes(it.deadline.slice(0,4))?`（至 ${it.deadline.split("-").map(Number).join("/")}）`:""}`);
- lines.push(`來源：${abs(it.link||it.source)}`);
- lines.push("Deals 蒂爾絲優惠總整理：https://deals.kdggcoupon.com/");
+ lines.push(`這則優惠：${shareUrl(it)}`);
+ lines.push(`官方來源：${abs(it.link||it.source)}`);
  lines.push("🍗 肯德基優惠碼：https://kdggcoupon.com/｜🍕 必勝客優惠碼：https://psk.kdggcoupon.com/");
  return lines.join("\n");
 }
@@ -101,7 +166,75 @@ async function copyText(text){
  try{ok=document.execCommand("copy")}catch(e){}
  document.body.removeChild(ta);return ok;
 }
+// 網址狀態：?deal=<固定代號> 或 #deal-<固定代號> 直達單卡；
+// ?cat=<分類>&q=<搜尋> 還原分類與搜尋。使用者改分類/搜尋時同步回網址
+// （replaceState 不塞歷史紀錄），複製網址給朋友就是同一個結果。
+function readUrlState(){
+ const p=new URLSearchParams(location.search);
+ const hashDeal=(location.hash||"").match(/^#deal-([a-z0-9-]+)$/i);
+ dealSlug=p.get("deal")||(hashDeal?hashDeal[1]:null);
+ dealMissing=false;
+ const cats=["全部","今日精選",...(DATA?DATA.categories:[])];
+ cat=cats.includes(p.get("cat"))?p.get("cat"):"全部";
+ $("#q").value=p.get("q")||"";
+ if(p.has("code"))$("#onlyCode").checked=p.get("code")==="1";
+ if(p.has("expired"))$("#hideExpired").checked=p.get("expired")!=="show";
+ scrollToDeal=!!dealSlug;
+}
+function syncUrl(){
+ const p=new URLSearchParams();
+ if(dealSlug&&!dealMissing)p.set("deal",dealSlug);
+ else{
+  if(cat!=="全部")p.set("cat",cat);
+  const q=$("#q").value.trim();if(q)p.set("q",q);
+  if($("#onlyCode").checked)p.set("code","1");
+  if(!$("#hideExpired").checked)p.set("expired","show");
+ }
+ const qs=p.toString();
+ history.replaceState(null,"",location.pathname+(qs?"?"+qs:""));
+}
+function markTabs(){document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.cat===cat))}
+function navTo(c){dealSlug=null;dealMissing=false;cat=c;$("#q").value="";markTabs();syncUrl();render();window.scrollTo({top:0,behavior:"smooth"})}
+function dealBanner(it){
+ const st=statusOf(it);
+ const msg=st.key==="ended"?"⛔ 這則優惠已結束，下面是它的內容；回分類看看目前還能用的優惠。"
+  :st.key==="upcoming"?`🕐 這則優惠尚未開始，${fmtMD(st.start)} 才開始，先不要白跑。`
+  :"📌 這是這則優惠的固定連結，分享給朋友會直接看到這一張。";
+ return `<div class="deal-banner${st.key==="ended"?" deal-banner-ended":""}" role="status"><p>${msg}</p><div class="deal-banner-btns"><button type="button" class="copy" data-nav-cat="${esc(it.cat)}">回「${esc(it.cat)}」分類</button><button type="button" class="copy copy-ghost" data-nav-cat="全部">看全部優惠</button></div></div>`;
+}
+function missingBanner(){
+ return `<div class="deal-banner deal-banner-ended" role="alert"><p>⚠ 找不到這則優惠，可能已下架或連結失效。回分類看看目前還能用的優惠。</p><div class="deal-banner-btns">${cat!=="全部"?`<button type="button" class="copy" data-nav-cat="${esc(cat)}">回「${esc(cat)}」分類</button>`:""}<button type="button" class="copy copy-ghost" data-nav-cat="全部">看全部優惠</button></div></div>`;
+}
+function bindCards(){
+ document.querySelectorAll("button.copy[data-code]").forEach(b=>b.onclick=async()=>{
+  const ok=await copyText(b.dataset.code);
+  b.textContent=ok?"已複製 ✓":"複製失敗，請長按代碼";
+  setTimeout(()=>b.textContent="複製代碼",1500)});
+ document.querySelectorAll("[data-nav-cat]").forEach(b=>b.onclick=()=>navTo(b.dataset.navCat));
+ document.querySelectorAll(".share-btn").forEach(b=>b.onclick=async()=>{
+  const it=findDeal(b.dataset.share);if(!it)return;
+  if(typeof gtag==="function")gtag("event","share_click",{site:location.hostname,content_type:"deal",deal_id:dealId(it),cat:it.cat,status:statusOf(it).key});
+  const ok=await copyText(shareText(it));
+  if(ok){b.textContent="已複製 ✓ 貼給朋友吧";setTimeout(()=>b.textContent="🔗 分享",1800)}
+  else{b.textContent="複製失敗";setTimeout(()=>b.textContent="🔗 分享",1800);
+   window.prompt("複製失敗，請手動複製這則優惠的連結：",shareUrl(it));}});
+}
 function render(){
+ // 固定網址直達：只顯示該卡（含已結束的，讓收到連結的人看到狀態而不是空白）
+ if(dealSlug){
+  const it=findDeal(dealSlug);
+  if(it){
+   $("#updated").textContent=`共 ${DATA.items.length} 條優惠・更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}`;
+   $("#list").innerHTML=dealBanner(it)+`<h2>${ICONS[it.cat]||"🎁"} ${esc(it.cat)}</h2>`+card(it);
+   $("#empty").hidden=true;
+   bindCards();
+   if(scrollToDeal){scrollToDeal=false;
+    requestAnimationFrame(()=>{const el=document.getElementById("deal-"+dealId(it));
+     if(el)el.scrollIntoView({block:"start",behavior:"smooth"})});}
+   return;
+  }
+  dealMissing=true; // 失效連結：提示後照常顯示分類/搜尋結果，不給空白頁
+ }
  const q=$("#q").value.trim().toLowerCase(),only=$("#onlyCode").checked,hide=$("#hideExpired").checked;
  let items=DATA.items.filter(it=>{
   if(cat==="今日精選"&&!it.pick)return false;
@@ -142,26 +275,16 @@ function render(){
   if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`}
   html+=card(it)}
  $("#updated").textContent=`共 ${DATA.items.length} 條優惠${shown!==DATA.items.length?`・顯示 ${shown} 條`:""}・更新於 ${DATA.updatedAt.split("-").map(Number).join("/")}`;
- $("#list").innerHTML=html;
+ $("#list").innerHTML=(dealMissing?missingBanner():"")+html;
  const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
  if(!html.length){
   const elsewhere=q?DATA.items.filter(it=>(it.brand+it.title+it.code+it.cat).toLowerCase().includes(q)).length:0;
   emptyEl.innerHTML=(cat!=="全部"||q)
    ?`目前分類「${cat}」${q?`＋搜尋「${esc(q)}」`:""}沒有符合的優惠${elsewhere?`，但全部資料中有 ${elsewhere} 條符合搜尋`:""}。<br><button class="copy" id="clearFilter" style="margin-top:10px">清除分類／搜尋全部</button>`
    :"沒有符合的優惠，換個關鍵字試試。";
-  const cf=$("#clearFilter");if(cf)cf.onclick=()=>{cat="全部";$("#q").value="";
-   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.cat==="全部"));render()};
+  const cf=$("#clearFilter");if(cf)cf.onclick=()=>{dealSlug=null;dealMissing=false;cat="全部";$("#q").value="";markTabs();syncUrl();render()};
  }
- document.querySelectorAll("button.copy[data-code]").forEach(b=>b.onclick=async()=>{
-  const ok=await copyText(b.dataset.code);
-  b.textContent=ok?"已複製 ✓":"複製失敗，請長按代碼";
-  setTimeout(()=>b.textContent="複製代碼",1500)});
- document.querySelectorAll(".share-btn").forEach(b=>b.onclick=async()=>{
-  const it=DATA.items[Number(b.dataset.share)];if(!it)return;
-  const ok=await copyText(shareText(it));
-  if(typeof gtag==="function")gtag("event","card_share_click",{site:location.hostname,cat:it.cat});
-  b.textContent=ok?"已複製 ✓ 貼給朋友吧":"複製失敗，請再試一次";
-  setTimeout(()=>b.textContent="🔗 分享",1800)});
+ bindCards();
 }
 // R6：頁面開著跨過 11:00／18:00 或整點時自動重繪，讓早場／今晚倒數標籤跟上時間
 let lastHour=new Date().getHours();
@@ -169,10 +292,11 @@ setInterval(()=>{const h=new Date().getHours();
  if(DATA&&h!==lastHour){lastHour=h;render()}},30000);
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`共 ${d.items.length} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}`;
+ readUrlState(); // 先還原 ?deal=／?cat=&q=，分類膠囊才會亮在正確位置
  const cats=["全部","今日精選",...d.categories];
  $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":(ICONS[c]||"🎁")+" "+c}</button>`).join("");
- document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;
-  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));render()});
- ["q","onlyCode","hideExpired"].forEach(id=>$("#"+id).addEventListener("input",render));
+ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{dealSlug=null;dealMissing=false;cat=b.dataset.cat;markTabs();syncUrl();render()});
+ ["q","onlyCode","hideExpired"].forEach(id=>$("#"+id).addEventListener("input",()=>{dealSlug=null;dealMissing=false;syncUrl();render()}));
+ window.addEventListener("popstate",()=>{readUrlState();markTabs();render()});
  render();
 }).catch(()=>{$("#list").innerHTML="<p>資料載入失敗，請重新整理。</p>"});

@@ -113,3 +113,18 @@ main{padding-bottom:88px}
 .cross-cards a{flex:1 1 0;display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:64px;padding:10px 6px;border-radius:12px;background:#c8102e;color:#fff;text-decoration:none;font-size:15px;font-weight:700;line-height:1.35}
 .cross-cards a strong{font-size:16px}
 .cross-cards a:active{transform:scale(.98)}
+
+/* 固定連結單卡、狀態標籤、失效提示 */
+.badge.status-active{background:#e7f5e9;color:#1e7a34}
+.badge.status-upcoming{background:#e6f4ff;color:#175cd3;border:1.5px solid #84caff}
+.badge.status-ended{background:#f1f3f5;color:#868e96;border:1.5px solid #ced4da}
+.card{scroll-margin-top:128px}
+.card-target{border:2px solid #e8590c;box-shadow:0 4px 16px rgba(232,89,12,.18)}
+.card-actions{display:inline-flex;align-items:center;gap:8px;flex:none}
+.permalink{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;font-size:13px;font-weight:700;color:#1971c2;white-space:nowrap}
+.deal-banner{background:#fff;border:2px solid #f0a35e;border-radius:14px;padding:14px;margin:12px 0 4px}
+.deal-banner p{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.55}
+.deal-banner-ended{border-color:#ced4da;background:#f8f9fa}
+.deal-banner-btns{display:flex;gap:10px;flex-wrap:wrap}
+.deal-banner-btns .copy{flex:1 1 150px}
+.copy-ghost{background:#fff;color:#b35400;border:2px solid #e8590c}
