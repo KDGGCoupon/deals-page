@@ -47,6 +47,33 @@ function parseStart(it){
  return it._start=start;
 }
 function fmtMD(d){return `${d.getMonth()+1}/${d.getDate()}`}
+function todayISO(){const t=new Date();return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`}
+// 精選挑選日讀資料的 pickDate；沒有時退回精選卡最晚的查證日，
+// 不用 updatedAt（PTT 輪次會更新它，精選沒重挑不能跟著跳成今天）。
+function pickDateStr(){
+ if(!DATA)return "";
+ if(DATA.pickDate)return DATA.pickDate;
+ const vs=DATA.items.filter(it=>it.pick&&it.verified).map(it=>it.verified).sort();
+ return vs.length?vs[vs.length-1]:(DATA.updatedAt||"");
+}
+function pickIsToday(){return pickDateStr()===todayISO()}
+// 跨日未重挑就老實寫挑選日，不假裝是今天挑的
+function pickLabel(){
+ const pd=pickDateStr();if(!pd)return "今日精選";
+ const p=pd.split("-").map(Number);
+ return pickIsToday()?`今日精選 ${p[1]}/${p[2]}`:`精選（${p[1]}/${p[2]}挑選）`;
+}
+function pickShort(){return pickIsToday()?"今日精選":pickLabel()}
+// 頁首總數只計未過期，與預設清單顯示條數一致
+function activeCount(){return DATA?DATA.items.filter(it=>statusOf(it).key!=="ended").length:0}
+// PTT 最後更新輪次讀資料的 pttUpdatedAt（如 2027-01-01T23:00:00+08:00）；
+// 沒有這個欄位就不猜輪次，只寫更新時段。
+function pttRoundLabel(){
+ const raw=DATA&&DATA.pttUpdatedAt;
+ const m=raw&&String(raw).match(/(\d{4})-(\d{1,2})-(\d{1,2})[T ](\d{1,2}):(\d{2})/);
+ if(!m)return "";
+ return `${Number(m[2])}/${Number(m[3])} ${String(Number(m[4])).padStart(2,"0")}:${m[5]} 輪`;
+}
 // 狀態只依日期判斷：未開始不寫「剩 X 天」，避免誤認已可用。
 function statusOf(it){
  const n=daysLeft(it.deadline),start=parseStart(it),today=new Date();today.setHours(0,0,0,0);
@@ -123,7 +150,9 @@ function badge(it){const st=statusOf(it),n=st.n;
  // 期限徽章去掉已在狀態徽章講過的時段，避免同一時段重複出現
  const dlText=tw?String(it.deadlineText).replace(/\s*\d{1,2}:\d{2}\s*[–—~～-]\s*\d{1,2}:\d{2}/,""):it.deadlineText;
  let main;
- if(n===null)main=`<span class="badge">⏰ ${dlText}</span>`;
+ // PTT 沒給期限的卡：發文日/推數照顯示，另外明講期限未提供，不要讓人以為那是截止日
+ if(n===null&&it.cat==="PTT熱門")main=`<span class="badge">🔥 ${dlText}</span> <span class="badge no-deadline">期限未提供・以原文為準</span>`;
+ else if(n===null)main=`<span class="badge">⏰ ${dlText}</span>`;
  else if(n===0){const now=new Date();
   // R6：當日截止、18:00 後改標今晚倒數，提醒今晚就要用掉
   if(now.getHours()>=18){const mins=Math.max(0,Math.round((new Date(now.getFullYear(),now.getMonth(),now.getDate(),23,59)-now)/6e4));
@@ -147,7 +176,7 @@ function card(it){
  const truncated=it.cat==="PTT熱門"&&it.title.length>=27&&/[的了是在與和及：，、]$/.test(title)&&!/(…|\.\.\.)$/.test(title);
  const r6=r6Badges(it);
  const id=dealId(it);
- return `<article class="card${pttSuspect(it)?" card-suspect":""}${dealSlug===id?" card-target":""}" id="deal-${id}" data-deal="${id}"><div class="brand">${esc(it.brand)}${it.pick?' <span class="badge pick">⭐ 今日精選</span>':""}</div>
+ return `<article class="card${pttSuspect(it)?" card-suspect":""}${dealSlug===id?" card-target":""}" id="deal-${id}" data-deal="${id}"><div class="brand">${esc(it.brand)}${it.pick?` <span class="badge pick">⭐ ${pickShort()}</span>`:""}</div>
    <div class="title">${esc(title)}${truncated?`… <a class="src" href="${esc(it.source)}" target="_blank" rel="noopener">看原文 ↗</a>`:""}</div>
    ${it.code?`<div class="row"><span class="code">${esc(it.code)}</span><button class="copy" data-code="${esc(it.code)}">複製代碼</button></div>`:""}
    <div class="row">${badge(it)}${r6?" "+r6:""}</div>
@@ -251,7 +280,7 @@ function render(){
  if(dealSlug){
   const it=findDeal(dealSlug);
   if(it){
-   $("#updated").textContent=`共 ${DATA.items.length} 條優惠・${updatedNote()}`;
+   $("#updated").textContent=`共 ${activeCount()} 條優惠・${updatedNote()}`;
    $("#list").innerHTML=dealBanner(it)+`<h2>${ICONS[it.cat]||"🎁"} ${esc(it.cat)}</h2>`+card(it);
    $("#empty").hidden=true;
    bindCards();
@@ -289,19 +318,33 @@ function render(){
  if(cat==="全部"||cat==="今日精選"){
   const picks=items.filter(it=>it.pick).sort((a,b)=>((pttSuspect(a)?1:0)-(pttSuspect(b)?1:0))||((a.pickOrder||99)-(b.pickOrder||99)));
   if(picks.length){
-   const now=new Date();
-   html+=`<h2>⭐ 今日精選 ${now.getMonth()+1}/${now.getDate()}・${picks.length} 則</h2><p class="small">部分連結含分潤，價格不會因此變貴。</p>`;
+   html+=`<h2>⭐ ${pickLabel()}・${picks.length} 則</h2><p class="small">部分連結含分潤，價格不會因此變貴。</p>`;
    pickCount=picks.length;
    html+=picks.map(card).join("");
   }
   if(cat==="今日精選")items=[];
   else if(cat==="全部")items=items.filter(it=>!it.pick);
  }
- const shown=pickCount+items.length;
+ // 「全部」預設清單：還沒開始的收成最後的「即將開始」區塊，目前可用的在前。
+ // 搜尋/只看代碼時不收，讓人直接找到；分類篩選下照常留在該分類（卡上標尚未開始）。
+ let upcoming=[];
+ if(cat==="全部"&&!q&&!only){
+  upcoming=items.filter(it=>statusOf(it).key==="upcoming")
+   .sort((a,b)=>(statusOf(a).start-statusOf(b).start)||(catOrder[a.cat]-catOrder[b.cat]));
+  if(upcoming.length)items=items.filter(it=>statusOf(it).key!=="upcoming");
+ }
+ const shown=pickCount+items.length+upcoming.length;
  for(const it of items){
-  if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`}
+  if(it.cat!==last){last=it.cat;html+=`<h2>${ICONS[it.cat]||"🎁"} ${it.cat}</h2>`;
+   if(it.cat==="PTT熱門"){const r=pttRoundLabel();
+    html+=`<p class="small">${r?`最後更新：${r}・`:""}沒標期限的以原文為準，點「PTT原文」看最新推文。</p>`;}}
   html+=card(it)}
- $("#updated").textContent=`共 ${DATA.items.length} 條優惠${shown!==DATA.items.length?`・顯示 ${shown} 條`:""}・${updatedNote()}`;
+ if(upcoming.length){
+  html+=`<h2>🕐 即將開始・${upcoming.length} 則</h2><p class="small">還沒開始，先看好日期，開始那天再來用，不要白跑。</p>`;
+  html+=upcoming.map(card).join("");
+ }
+ const total=activeCount();
+ $("#updated").textContent=`共 ${total} 條優惠${shown!==total?`・顯示 ${shown} 條${!hide&&shown>total?"（含已過期）":""}`:""}・${updatedNote()}`;
  $("#list").innerHTML=(dealMissing?missingBanner():"")+html;
  const emptyEl=$("#empty");emptyEl.hidden=html.length>0;
  if(!html.length){
@@ -318,10 +361,10 @@ let lastHour=new Date().getHours();
 setInterval(()=>{const h=new Date().getHours();
  if(DATA&&h!==lastHour){lastHour=h;render()}},30000);
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
- $("#updated").textContent=`共 ${d.items.length} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`;
+ $("#updated").textContent=`共 ${activeCount()} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`;
  readUrlState(); // 先還原 ?deal=／?cat=&q=，分類膠囊才會亮在正確位置
  const cats=["全部","今日精選",...d.categories];
- $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":(ICONS[c]||"🎁")+" "+c}</button>`).join("");
+ $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":c==="今日精選"?"⭐ "+pickShort():(ICONS[c]||"🎁")+" "+c}</button>`).join("");
  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{dealSlug=null;dealMissing=false;cat=b.dataset.cat;markTabs();syncUrl();render()});
  ["q","onlyCode","hideExpired"].forEach(id=>$("#"+id).addEventListener("input",()=>{dealSlug=null;dealMissing=false;syncUrl();render()}));
  window.addEventListener("popstate",()=>{readUrlState();markTabs();render()});
