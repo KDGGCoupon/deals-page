@@ -464,7 +464,7 @@
       "deadlineText": "每日更新",
       "condition": "官網菜單價格，正餐／早餐、自取／外送分開看，可搜尋品項；實際以官網選門市後為準",
       "source": "https://www.kfcclub.com.tw/",
-      "verified": "2026-12-28",
+      "verified": "2027-01-01",
       "link": "menu-kfc.html"
     },
     {
@@ -473,7 +473,7 @@
       "title": "麥當勞完整餐點價目表：大麥克、麥香鷄、薯條、早餐（72項）",
       "code": "",
       "deadline": "",
-      "deadlineText": "半自動核對",
+      "deadlineText": "門市參考價・人工核對更新",
       "condition": "門市參考價，可搜尋品項；特殊門市／外送可能不同，以門市與APP為準",
       "source": "https://www.mcdonalds.com/tw/zh-tw/full-menu.html",
       "verified": "2026-12-29",

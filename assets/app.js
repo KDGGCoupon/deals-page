@@ -8,14 +8,15 @@ function badge(it){const n=daysLeft(it.deadline);
  if(it.usableWeekdays&&!(n!==null&&n<0)){
   const today=new Date().getDay(),ok=it.usableWeekdays.includes(today);
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
-  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">活動期限 ${it.deadlineText}</span>`;
+  if(!ok)return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
  }
  let main;
  if(n===null)main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
  else if(n<0)main=`<span class="badge exp">已過期 ${it.deadlineText}</span>`;
  else if(n===0)main=`<span class="badge today">🔥 活動今日結束</span>`;
+ else if(n===1)main=`<span class="badge soon">⏰ 明天結束・剩 1 天・${it.deadlineText}</span>`;
  else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
- else main=`<span class="badge">⏰ ${it.deadlineText}</span>`;
+ else main=`<span class="badge">⏰ 剩 ${n} 天・${it.deadlineText}</span>`;
  if(it.usableWeekdays&&!(n!==null&&n<0)){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
   main+=` <span class="badge">✅ 今日可用（${days}限定）</span>`;
@@ -36,7 +37,7 @@ function card(it){
    <div class="row">${badge(it)}</div>
    <p class="small">條件：${esc(it.condition)}</p>
    ${it.link?`<div class="row"><a class="copy" style="text-decoration:none" href="${it.link}">看完整價目表 →</a></div>`:""}
-   <p class="small">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p>
+   <p class="verified">最後查證日：${it.verified}・<a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p>
   </article>`}
 function render(){
  const q=$("#q").value.trim().toLowerCase(),only=$("#onlyCode").checked,hide=$("#hideExpired").checked;
