@@ -3244,9 +3244,9 @@ function seoDealId(it) {
 // 價格／優惠只摘錄標題與條件原文的數字說法，不推算；找不到就明標未提供。
 function seoPrice(it) {
   const t = String(it.title || "") + " " + String(it.condition || "");
-  const pats = [/買\s*\d+\s*送\s*\d+/, /買一送一/, /第\s*\d+\s*(?:份|件|杯)[^，。；\s]{0,8}半價/, /最高折\s*[\d,]+\s*元?/, /滿\s*[\d,]+\s*(?:元)?\s*(?:領券)?折\s*[\d,]+/, /滿\s*[\d,]+\s*元?折抵/, /折\s*[\d,]+\s*元/, /省\s*[\d,]+\s*元/, /[\d.]+\s*折(?![抵])/, /[\d,]+\s*元起/, /單杯\s*[\d,]+\s*元/, /[\d,]+\s*元/];
+  const pats = [/買\s*\d+\s*送\s*\d+/, /買一送一/, /第\s*\d+\s*(?:份|件|杯)[^，。；\s]{0,8}半價/, /最高折\s*[\d,]+\s*元?/, /滿\s*[\d,]+\s*(?:元)?\s*(?:領券)?折\s*[\d,]+/, /滿\s*[\d,]+\s*元?折抵/, /折\s*[\d,]+\s*元/, /省\s*[\d,]+\s*元/, /[\d.]+\s*折(?![抵])/, /[\d.]+\s*萬元/, /[\d,]+\s*元起/, /單杯\s*[\d,]+\s*元/, /[\d,]+\s*元/];
   for (const re of pats) { const m = t.match(re); if (m) return m[0].replace(/\s+/g, ""); }
-  return "未提供（依官方頁／結帳顯示為準）";
+  return "未提供（依來源頁／結帳顯示為準）";
 }
 function seoToday() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -3256,9 +3256,9 @@ function seoSrcLabel(it) {
   const s = String(it.source || "");
   if (it.sourceLabel) return it.sourceLabel;
   if (it.cat === "PTT熱門") return "PTT原文（使用者回報，非官方確認）↗";
-  if (/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews/.test(s)) return "媒體報導 ↗";
-  if (/facebook\.com|instagram\.com/.test(s)) return "品牌社群來源 ↗";
-  if (seoIsAffiliate(it)) return "官方活動頁 ↗";
+  if (/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews|womenshealthmag\.com/.test(s)) return "媒體報導 ↗";
+  if (/facebook\.com|instagram\.com/.test(s)) return "社群來源 ↗";
+  if (seoIsAffiliate(it)) return "活動頁 ↗";
   return "官方來源 ↗";
 }
 function seoTaipeiNow() {
@@ -3312,7 +3312,7 @@ function seoCard(it, today) {
 function seoSummary(data, pathname) {
   const today = seoToday();
   const active = (data.items || []).filter(it => !it.deadline || it.deadline >= today);
-  const note = '<p class="small">資料更新日：' + seoEsc(data.updatedAt || "未提供") + "；以下為目前未過期優惠（已過期不列入可用清單），價格、期限、來源種類與查證日逐則標示，實際以官方頁及結帳顯示為準。標「分潤連結」者為分潤連結。</p>";
+  const note = '<p class="small">資料更新日：' + seoEsc(data.updatedAt || "未提供") + "；以下為未過期優惠（已過期不列入，尚未開始者卡上標開始日），價格、期限、來源種類與查證日逐則標示，實際以來源頁及結帳顯示為準；標「分潤連結」者，點入可能產生分潤。</p>";
   const topic = SEO_TOPICS[pathname];
   if (pathname === "/coffee-deals") {
     const brands = ["7-ELEVEN", "全家", "萊爾富", "OKmart"];

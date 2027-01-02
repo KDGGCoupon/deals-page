@@ -179,9 +179,9 @@ function isAffiliate(it){const s=it.source||"";return !!it.affiliate||s.startsWi
 function srcLabel(it){const s=it.source||"";
  if(it.sourceLabel)return it.sourceLabel;
  if(it.cat==="PTT熱門")return "PTT原文（使用者回報，非官方確認）↗";
- if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews/.test(s))return "媒體報導 ↗";
- if(/facebook\.com|instagram\.com/.test(s))return "品牌社群來源 ↗";
- if(isAffiliate(it))return "官方活動頁 ↗";
+ if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews|womenshealthmag\.com/.test(s))return "媒體報導 ↗";
+ if(/facebook\.com|instagram\.com/.test(s))return "社群來源 ↗";
+ if(isAffiliate(it))return "活動頁 ↗";
  return "官方來源 ↗"}
 function cleanTitle(it){return it.cat==="PTT熱門"?it.title.replace(/^\s*[\[【][^\]】]+[\]】]\s*/,""):it.title}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
@@ -333,7 +333,7 @@ function render(){
  if(cat==="全部"||cat==="今日精選"){
   const picks=items.filter(it=>it.pick).sort((a,b)=>((pttSuspect(a)?1:0)-(pttSuspect(b)?1:0))||((a.pickOrder||99)-(b.pickOrder||99)));
   if(picks.length){
-   html+=`<h2>⭐ ${pickLabel()}・${picks.length} 則</h2><p class="small">部分連結含分潤，價格不會因此變貴。</p>`;
+   html+=`<h2>⭐ ${pickLabel()}・${picks.length} 則</h2>`+(picks.some(isAffiliate)?`<p class="small">部分連結含分潤，價格不會因此變貴。</p>`:"");
    pickCount=picks.length;
    html+=picks.map(card).join("");
   }

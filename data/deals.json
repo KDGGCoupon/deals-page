@@ -83,9 +83,9 @@
       "deadlineText": "購買1/1–1/5；兌換至2027/3/31",
       "condition": "購買截止2027/1/5，兌換期限至2027/3/31，兩者分開；特選美式買8送8省520元、特選拿鐵買8送8省640元，依7-ELEVEN官方公告與OPENPOINT行動隨時取說明",
       "source": "https://facebook.com/100064803307850/posts/pfbid02pDMiwS2K9dx4Z53qaNqWpQuHjLuSbgxFwatQL3ZMr3QScfst79f7VMG8mpqzAVVbl/",
-      "sourceLabel": "官方來源 ↗",
+      "sourceLabel": "官方社群來源 ↗",
       "source2": "https://www.instagram.com/p/DhodvI2iR0i/",
-      "source2Label": "品牌社群來源 ↗",
+      "source2Label": "社群來源 ↗",
       "verified": "2027-01-02",
       "id": "7-eleven-d2e832dd",
       "pick": true,
@@ -100,7 +100,7 @@
       "code": "",
       "deadline": "2027-03-02",
       "deadlineText": "12/23–2027/3/2",
-      "condition": "須登錄全家APP抽獎",
+      "condition": "須登錄全家APP抽獎；登錄期限與獎項細節見官方頁",
       "source": "https://www.family.com.tw/Marketing/ja/Event",
       "verified": "2026-12-27"
     },
@@ -214,7 +214,8 @@
       "deadlineText": "會員券1/1–1/31；六碼優惠碼1/1–1/8",
       "condition": "會員專屬、每人不同：依2026年消費習慣隨機發送四種組合之一（79元起），以自己帳號收到為準。另1/1–1/8可用MOS Order APP或門市自助點餐機輸入202701早餐79元、202702漢堡餐139元起、202703雞塊2份79元、202704大杯冰紅茶2杯59元",
       "source": "https://www.facebook.com/mosburger.tw/posts/pfbid0enyoNEhpGbgKxvEh17U9U5LZMSBuBAKE33yNFuUHd7VR1RctJDe22GW2Dde6J98kl",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "sourceLabel": "官方社群來源 ↗"
     },
     {
       "cat": "餐飲",
@@ -238,7 +239,8 @@
       "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0jx6uxEAcX9R5yt1ZsFwpYSyKW3aXGEWYmwx6MpekPECztaWAyURCwwQNvhpm1cQyl&id=61559901102489",
       "verified": "2026-12-30",
       "pick": true,
-      "pickOrder": 5
+      "pickOrder": 5,
+      "sourceLabel": "官方社群來源 ↗"
     },
     {
       "cat": "餐飲",
@@ -249,7 +251,8 @@
       "deadlineText": "1/4–1/14",
       "condition": "部分門市不適用，下單前請確認門市名單，詳見官網公告",
       "source": "https://www.sushiexpress.com.tw/news_article/0/4076",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "startDate": "2027-01-04"
     },
     {
       "cat": "餐飲",
@@ -260,7 +263,8 @@
       "deadlineText": "1/8–1/10三天",
       "condition": "皇家華堡＋小份點心＋中杯飲料179元（原價231元，配餐不得升等）；加1元加購雞薯條8入限臨櫃與官網訂餐，每套限加購1份；機場/科技廠/兒童樂園店除外",
       "source": "https://www.burgerking.com.tw/blog/75209",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "startDate": "2027-01-08"
     },
     {
       "cat": "外送",
@@ -381,7 +385,8 @@
       "deadlineText": "1/11活動日",
       "condition": "滿千折100；另有1/10 20–23點每小時搶全站50%蝦幣回饋、加碼全站80，優惠券需於活動頁領取/使用",
       "source": "https://shopee.tw/m/shopping-festival",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "startDate": "2027-01-11"
     },
     {
       "cat": "購物",
@@ -466,7 +471,7 @@
       "code": "",
       "deadline": "2027-01-04",
       "deadlineText": "1/1 11:00–1/4 10:59",
-      "condition": "官網限定；官方貼文未列適用品項，適用商品以官網活動頁為準",
+      "condition": "官網限定；活動頁未列適用品項，適用商品以官網活動頁為準",
       "source": "https://affclkr.com/track/clicks/1765/c627c2bc9b0623d8fc8fec23d62e9e44246b4bcd63b2a0f90667b40071401de3c021e7e5593c99616c",
       "verified": "2027-01-02",
       "id": "ob-plus1-20270104",
@@ -479,7 +484,7 @@
       "code": "",
       "deadline": "2027-03-31",
       "deadlineText": "1/1–3/31，各支付工具活動日不同",
-      "condition": "LINE Pay每週一（1/4–3/29）單筆滿600元回饋8% LINE POINTS，單筆上限50點、每月限2次；悠遊卡每週三（1/6–3/31）量販滿599元折50元、樂家康/Mia C'bon滿299元折24元，每卡每週限1次；icash Pay每月10日後的週五六日單筆滿600元回饋5% OPENPOINT，綁uniopen聯名卡再加碼3%（不適用萬家福線上商城）；銀聯卡量販單筆滿3,000元週一至四折150元、週五至日折250元。部分Mia C'bon門市不參加，額滿與排除品項以官方活動頁為準",
+      "condition": "LINE Pay每週一（1/4–3/29）單筆滿600元回饋8% LINE POINTS，單筆上限50點、每月限2次；悠遊卡每週三（1/6–3/31）量販滿599元折50元、樂家康/Mia C'bon滿299元折24元，每卡每週限1次；icash Pay每月10日後的週五六日單筆滿600元回饋5% OPENPOINT，綁uniopen聯名卡再加碼3%（不適用萬家福線上商城）；銀聯卡量販單筆滿3,000元週一至四折150元、週五至日折250元。部分Mia C'bon門市不參加，額滿與排除品項以活動頁為準",
       "source": "https://afftck.com/track/clicks/4459/c627c2bc9b0622d8ff8eec23d62e9e44246b4bcd63b2a0f90364b70c71401de3c021e7e5593c99616c",
       "verified": "2027-01-02",
       "id": "wan-jia-fu-payment-2027q1",
@@ -564,7 +569,7 @@
       "code": "",
       "deadline": "",
       "deadlineText": "週期性活動：每週一、三、五、日；官方頁未載截止日",
-      "condition": "週一景點門票買1送1、週三日韓商品5折、週五國旅優惠、週日全球商品5折；數量有限、可能需於APP領碼搶購。官方頁未載活動截止日，查證日較早，請以官方活動頁與結帳顯示為準",
+      "condition": "週一景點門票買1送1、週三日韓商品5折、週五國旅優惠、週日全球商品5折；數量有限、可能需於APP領碼搶購。官方頁未載活動截止日，請以官方活動頁與結帳顯示為準",
       "source": "https://afftck.site/track/clicks/3731/c627c2bc9b0622d8fd8dec23d62e9e44246b4bcd63b2a0f90467b10471401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.klook.com%252Fzh-TW%252Fblog%252Fklook-discount-collection%252F",
       "verified": "2026-12-31",
       "usableWeekdays": [
@@ -630,10 +635,11 @@
       "code": "",
       "deadline": "",
       "deadlineText": "門市參考價・人工核對更新",
-      "condition": "門市參考價，可搜尋品項；特殊門市／外送可能不同，以門市與APP為準。1+1星級點NT$69於2027/1/2依官方頁更新，其餘品項2026/12/29人工核對",
+      "condition": "門市參考價（非官網標價），可搜尋品項；特殊門市／外送可能不同，以門市與APP為準。1+1星級點NT$69於2027/1/2依官方頁更新，其餘品項2026/12/29人工核對",
       "source": "https://www.mcdonalds.com/tw/zh-tw/full-menu.html",
       "verified": "2026-12-29",
-      "link": "menu-mcdonalds"
+      "link": "menu-mcdonalds",
+      "sourceLabel": "官方菜單（品項）↗"
     }
   ]
 }
