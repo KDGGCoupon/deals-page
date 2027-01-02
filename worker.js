@@ -3288,8 +3288,11 @@ function seoStatus(it, today) {
 }
 function seoCard(it, today) {
   const title = it.cat === "PTT熱門" ? String(it.title || "").replace(/^\s*[\[【][^\]】]+[\]】]\s*/, "") : String(it.title || "");
+  // 寄杯卡的 deadline 是購買截止、不是兌換期限：期限文案已分寫
+  // 「購買至 M/D；兌換期限依…」時，不再於兌換說明後補「（截止 …）」，
+  // 避免把購買截止誤看成兌換期限。
   const deadline = it.deadlineText
-    ? "期限：" + it.deadlineText + (it.deadline ? "（截止 " + it.deadline + "）" : "")
+    ? "期限：" + it.deadlineText + (it.deadline && !/兌換期限/.test(it.deadlineText) ? "（截止 " + it.deadline + "）" : "")
     : (it.deadline ? "期限：至 " + it.deadline : "期限：官方未提供（依官方頁說明為準）");
   const inner = it.link
     ? '<a class="src" href="/' + seoEsc(it.link) + '">看完整價目表 →</a>'

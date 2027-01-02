@@ -222,7 +222,8 @@ function shareText(it){
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`條件：${point}`);
  if(it.code)lines.push(`代碼：${it.code}`);
- lines.push(`期限：${it.deadlineText||"見來源"}${it.deadline&&!(it.deadlineText||"").includes(it.deadline.slice(0,4))?`（至 ${it.deadline.split("-").map(Number).join("/")}）`:""}`);
+ // 寄杯期限已分寫購買／兌換時不補「（至 …）」，deadline 是購買截止、不是兌換期限
+ lines.push(`期限：${it.deadlineText||"見來源"}${it.deadline&&!/兌換期限/.test(it.deadlineText||"")&&!(it.deadlineText||"").includes(it.deadline.slice(0,4))?`（至 ${it.deadline.split("-").map(Number).join("/")}）`:""}`);
  lines.push(`這則優惠：${shareUrl(it)}`);
  lines.push(`${srcLabel(it).replace(/ ↗$/,"")}：${abs(it.link||it.source)}${isAffiliate(it)?"（分潤連結）":""}`);
  lines.push("🍗 肯德基優惠碼：https://kdggcoupon.com/｜🍕 必勝客優惠碼：https://psk.kdggcoupon.com/");
