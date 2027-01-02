@@ -81,14 +81,17 @@
       "code": "",
       "deadline": "2027-01-05",
       "deadlineText": "購買1/1–1/5；兌換至2027/3/31",
-      "condition": "購買截止2027/1/5，兌換期限至2027/3/31，兩者分開；特選美式買8送8省520元、特選拿鐵買8送8省640元，依OPENPOINT行動隨時取公告",
-      "source": "https://www.instagram.com/p/DhodvI2iR0i/",
-      "verified": "2027-01-01",
+      "condition": "購買截止2027/1/5，兌換期限至2027/3/31，兩者分開；特選美式買8送8省520元、特選拿鐵買8送8省640元，依7-ELEVEN官方公告與OPENPOINT行動隨時取說明",
+      "source": "https://facebook.com/100064803307850/posts/pfbid02pDMiwS2K9dx4Z53qaNqWpQuHjLuSbgxFwatQL3ZMr3QScfst79f7VMG8mpqzAVVbl/",
+      "sourceLabel": "官方來源 ↗",
+      "source2": "https://www.instagram.com/p/DhodvI2iR0i/",
+      "source2Label": "品牌社群來源 ↗",
+      "verified": "2027-01-02",
+      "id": "7-eleven-d2e832dd",
       "pick": true,
       "pickOrder": 3,
       "coffeeBrand": "7-ELEVEN",
-      "coffeeType": "寄杯",
-      "sourceLabel": "品牌社群來源 ↗"
+      "coffeeType": "寄杯"
     },
     {
       "cat": "超商",
