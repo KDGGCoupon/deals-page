@@ -169,3 +169,19 @@ main{padding-bottom:88px}
 
 /* 期限未提供徽章（PTT 無期限卡）：灰底虛線，與有期限的綠/黃/紅徽章分開 */
 .badge.no-deadline{background:#f1f3f5;color:#666;border:1.5px dashed #adb5bd}
+
+/* R12：價目表手機紅標頭防爆版（390/360 無橫向溢出）：h1 取消 nowrap 可換行，品牌膠囊與姐妹站膠囊縮字級/padding */
+@media(max-width:480px){
+.site-header.menu-header{grid-template-columns:auto minmax(0,1fr);column-gap:8px;padding:6px 8px 8px}
+.site-header.menu-header .brand{height:44px;gap:6px;padding:3px 8px 3px 3px}
+.site-header.menu-header .brand-logo{width:32px;height:32px}
+.site-header.menu-header .brand-name{gap:4px}
+.site-header.menu-header .brand-en{font-size:14px;letter-spacing:0}
+.site-header.menu-header .brand-zh{font-size:12px;letter-spacing:0}
+.site-header.menu-header h1{white-space:normal;min-width:0;font-size:17px;line-height:22px;letter-spacing:0;overflow-wrap:anywhere}
+.site-header.menu-header .sister{gap:6px}
+.site-header.menu-header .sister a{font-size:12px;padding:0 4px}
+.site-header.menu-header .menu-nav{gap:6px}
+.site-header.menu-header .menu-nav .back{font-size:13px;padding:4px}
+.site-header.menu-header .menu-nav .back small{font-size:10.5px}
+}

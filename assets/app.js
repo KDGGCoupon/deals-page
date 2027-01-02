@@ -137,10 +137,11 @@ function badge(it){const st=statusOf(it),n=st.n;
   return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">檔期進行中</span> <span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
  }
  // R10 P1-4：「今日可用／目前可用」合併為單一狀態徽章；限時段依系統時間提示開賣／結束
+ // R12：未開賣顯示完整時段含結束時間，如「今日10:00–14:00（尚未開賣）」
  let statusBadge;
  if(tw){
   const now=new Date(),mins=now.getHours()*60+now.getMinutes();
-  statusBadge=mins<tw.start?`<span class="badge soon">⏰ 今日 ${tw.startLabel} 開賣</span>`
+  statusBadge=mins<tw.start?`<span class="badge soon">⏰ 今日${tw.label}（尚未開賣）</span>`
    :mins>=tw.end?`<span class="badge exp">今日時段已結束・${tw.label}</span>`
    :`<span class="badge status-active">✅ 目前可用・今日 ${tw.label}</span>`;
  }else if(it.usableWeekdays){
@@ -202,7 +203,7 @@ function shareText(it){
  else if(it.usableWeekdays&&!it.usableWeekdays.includes(new Date().getDay()))
   lines.push(`🚫 今日不適用，只有${it.usableWeekdays.map(d=>WD[d]).join("、")}能用（檔期進行中）`);
  else{const tw=timeWindow(it),now=new Date(),mins=now.getHours()*60+now.getMinutes();
-  lines.push(tw?(mins<tw.start?`⏰ 今日 ${tw.startLabel} 開賣`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 目前可用・今日 ${tw.label}`):"✅ 目前可用");}
+  lines.push(tw?(mins<tw.start?`⏰ 今日${tw.label}（尚未開賣）`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 目前可用・今日 ${tw.label}`):"✅ 目前可用");}
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`條件：${point}`);
