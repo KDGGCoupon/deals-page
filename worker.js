@@ -3251,40 +3251,108 @@ function seoPrice(it) {
 function seoToday() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
-function seoCard(it) {
+function seoIsAffiliate(it) { const s = String(it.source || ""); return !!it.affiliate || s.startsWith("/go/") || /aff(clkr|tck|ckr)/.test(s); }
+function seoSrcLabel(it) {
+  const s = String(it.source || "");
+  if (it.sourceLabel) return it.sourceLabel;
+  if (it.cat === "PTT熱門") return "PTT原文（使用者回報，非官方確認）↗";
+  if (/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews/.test(s)) return "媒體報導 ↗";
+  if (/facebook\.com|instagram\.com/.test(s)) return "品牌社群來源 ↗";
+  if (seoIsAffiliate(it)) return "官方活動頁 ↗";
+  return "官方來源 ↗";
+}
+function seoTaipeiNow() {
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+  const get = t => (parts.find(x => x.type === t) || {}).value || "";
+  return { day: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[get("weekday")], minutes: (Number(get("hour")) % 24) * 60 + Number(get("minute")) };
+}
+function seoStatus(it, today) {
+  if (it.deadline && it.deadline < today) return "⛔ 已結束";
+  if (it.startDate && it.startDate > today) return "🕐 尚未開始・" + it.startDate + " 開始";
+  const tw = String(it.deadlineText || "").match(/(\d{1,2}):(\d{2})\s*[–—~～-]\s*(\d{1,2}):(\d{2})/);
+  if (tw && Array.isArray(it.usableWeekdays)) {
+    const now = seoTaipeiNow(), start = +tw[1] * 60 + +tw[2], end = +tw[3] * 60 + +tw[4];
+    const label = tw[1].padStart(2, "0") + ":" + tw[2] + "–" + tw[3].padStart(2, "0") + ":" + tw[4];
+    const wd = ["週日", "週一", "週二", "週三", "週四", "週五", "週六"];
+    if (it.usableWeekdays.includes(now.day)) {
+      if (now.minutes < start) return "⏰ 尚未開始・今日 " + label;
+      if (now.minutes >= end) return "今日時段已結束・" + label + "（下次時段：" + it.usableWeekdays.map(d => wd[d]).join("、") + " " + label + "）";
+      return "✅ 進行中・今日 " + label;
+    }
+    return "🚫 今日不適用・只有" + it.usableWeekdays.map(d => wd[d]).join("、") + " " + label + "能用";
+  }
+  if (it.cat === "PTT熱門") return "近期回報可用，需結帳確認" + (!it.deadline ? "・官方期限未公開，PTT使用者回報，非官方確認，以原文及結帳為準" : "");
+  if (!it.deadline && /週期性/.test(String(it.deadlineText || ""))) return "週期性活動；官方頁未載截止日";
+  if (!it.deadline && /送完為止/.test(String(it.deadlineText || ""))) return "送完為止（無固定到期日）";
+  return "";
+}
+function seoCard(it, today) {
   const title = it.cat === "PTT熱門" ? String(it.title || "").replace(/^\s*[\[【][^\]】]+[\]】]\s*/, "") : String(it.title || "");
   const deadline = it.deadlineText
     ? "期限：" + it.deadlineText + (it.deadline ? "（截止 " + it.deadline + "）" : "")
-    : (it.deadline ? "期限：至 " + it.deadline : "期限：未提供（依官方頁說明為準）");
-  const srcLabel = it.cat === "PTT熱門" ? "PTT原文 ↗" : "官方來源 ↗";
+    : (it.deadline ? "期限：至 " + it.deadline : "期限：官方未提供（依官方頁說明為準）");
   const inner = it.link
     ? '<a class="src" href="/' + seoEsc(it.link) + '">看完整價目表 →</a>'
     : '<a class="src" href="/?deal=' + seoEsc(seoDealId(it)) + '">這則優惠的固定連結</a>';
+  const status = seoStatus(it, today || seoToday());
+  const price = it.paidAmount && it.totalQuantity
+    ? "NT$" + Number(it.paidAmount).toLocaleString("en-US") + "÷" + it.totalQuantity + "杯＝平均每杯NT$" + (Math.round(it.paidAmount / it.totalQuantity * 10) / 10)
+    : seoPrice(it);
   return '<article class="card"><div class="brand">' + seoEsc(it.brand) + (it.pick ? ' <span class="badge pick">⭐ 今日精選</span>' : "") + "</div>"
     + '<h3 class="title">' + seoEsc(title) + "</h3>"
-    + '<p class="small">價格／優惠：' + seoEsc(seoPrice(it)) + (it.code ? "｜優惠代碼：" + seoEsc(it.code) : "") + "</p>"
+    + (status ? '<p class="small">狀態：' + seoEsc(status) + "</p>" : "")
+    + '<p class="small">價格／優惠：' + seoEsc(price) + (it.code ? "｜優惠代碼：" + seoEsc(it.code) : "") + "</p>"
     + '<p class="small">' + seoEsc(deadline) + "</p>"
     + (it.condition ? '<p class="small">條件：' + seoEsc(it.condition) + "</p>" : "")
-    + '<p class="verified">最後查證日：' + seoEsc(it.verified || "未提供") + '　<a class="src" href="' + seoEsc(it.source || "/") + '" target="_blank" rel="noopener">' + srcLabel + "</a>　" + inner + "</p></article>";
+    + '<p class="verified">最後查證日：' + seoEsc(it.verified || "未提供") + '　<a class="src" href="' + seoEsc(it.source || "/") + '" target="_blank" rel="noopener">' + seoEsc(seoSrcLabel(it)) + "</a>"
+    + (seoIsAffiliate(it) ? ' <span class="badge muted">分潤連結</span>' : "")
+    + (it.source2 ? '　<a class="src" href="' + seoEsc(it.source2) + '" target="_blank" rel="noopener">' + seoEsc(it.source2Label || "第二來源 ↗") + "</a>" : "")
+    + "　" + inner + "</p></article>";
 }
 function seoSummary(data, pathname) {
   const today = seoToday();
   const active = (data.items || []).filter(it => !it.deadline || it.deadline >= today);
-  const note = '<p class="small">資料更新日：' + seoEsc(data.updatedAt || "未提供") + "；以下為目前未過期優惠，價格、期限與查證日逐則標示，實際以官方頁及結帳顯示為準。部分連結含分潤，價格不會因此變貴。</p>";
+  const note = '<p class="small">資料更新日：' + seoEsc(data.updatedAt || "未提供") + "；以下為目前未過期優惠（已過期不列入可用清單），價格、期限、來源種類與查證日逐則標示，實際以官方頁及結帳顯示為準。標「分潤連結」者為分潤連結。</p>";
   const topic = SEO_TOPICS[pathname];
+  if (pathname === "/coffee-deals") {
+    const brands = ["7-ELEVEN", "全家", "萊爾富", "OKmart"];
+    const coffee = active.filter(it => it.coffeeBrand || SEO_TOPICS[pathname].test(it));
+    let html = "<h2>目前超商咖啡優惠（" + coffee.length + " 則）</h2>" + note
+      + '<p class="small">寄杯與門市現購分開列；平均每杯價只用來比較同一品牌、同一品項／杯型、同一型態的優惠，不跨品項宣稱最便宜。購買期限與兌換期限分開標示，官方未提供的兌換截止不推算。</p>';
+    for (const brand of brands) {
+      const list = coffee.filter(it => (it.coffeeBrand || it.brand) === brand);
+      html += "<h2>" + seoEsc(brand) + "</h2>";
+      if (!list.length) { html += '<p class="small">目前無已查證優惠。</p>'; continue; }
+      for (const type of ["寄杯", "現購"]) {
+        const group = list.filter(it => (it.coffeeType || "現購") === type)
+          .sort((a, b) => {
+            const ua = a.paidAmount && a.totalQuantity ? a.paidAmount / a.totalQuantity : null;
+            const ub = b.paidAmount && b.totalQuantity ? b.paidAmount / b.totalQuantity : null;
+            if (ua !== null && ub !== null) return ua - ub;
+            if (ua !== null) return -1;
+            if (ub !== null) return 1;
+            return String(a.deadline || "9999") < String(b.deadline || "9999") ? -1 : 1;
+          });
+        if (group.length) html += "<h3>" + type + "</h3>" + group.map(it => seoCard(it, today)).join("");
+      }
+    }
+    return html;
+  }
   if (topic) {
     const items = active.filter(topic.test);
     return "<h2>" + topic.heading + "（" + items.length + " 則）</h2>" + note
-      + (items.length ? items.map(seoCard).join("") : '<p class="small">目前沒有未過期的此類優惠，請回<a href="/">優惠總整理首頁</a>看其他分類。</p>');
+      + (items.length ? items.map(it => seoCard(it, today)).join("") : '<p class="small">目前沒有未過期的此類優惠，請回<a href="/">優惠總整理首頁</a>看其他分類。</p>');
   }
   const picks = active.filter(it => it.pick).sort((a, b) => (a.pickOrder || 99) - (b.pickOrder || 99));
+  const pd = String(data.pickDate || "");
+  const pickHeading = pd === today ? "⭐ 今日精選" : (pd ? "⭐ 精選（" + Number(pd.slice(5, 7)) + "/" + Number(pd.slice(8, 10)) + "挑選）" : "⭐ 精選");
   let html = "";
-  if (picks.length) html += "<h2>⭐ 今日精選（" + picks.length + " 則）</h2>" + note + picks.map(seoCard).join("");
+  if (picks.length) html += "<h2>" + pickHeading + "（" + picks.length + " 則）</h2>" + note + picks.map(it => seoCard(it, today)).join("");
   else html += "<h2>目前優惠</h2>" + note;
   for (const cat of data.categories || []) {
     let items = active.filter(it => it.cat === cat && !it.pick);
     if (cat === "PTT熱門") items = items.slice().sort((a, b) => (b.pushes || 0) - (a.pushes || 0));
-    if (items.length) html += "<h2>" + (SEO_ICONS[cat] || "🎁") + " " + seoEsc(cat) + "</h2>" + items.map(seoCard).join("");
+    if (items.length) html += "<h2>" + (SEO_ICONS[cat] || "🎁") + " " + seoEsc(cat) + "</h2>" + items.map(it => seoCard(it, today)).join("");
   }
   return html;
 }

@@ -154,6 +154,8 @@ function badge(it){const st=statusOf(it),n=st.n;
   statusBadge=mins<tw.start?`<span class="badge soon">⏰ 尚未開始・今日 ${tw.label}</span>`
    :mins>=tw.end?`<span class="badge exp">今日時段已結束・${tw.label}</span>`
    :`<span class="badge status-active">✅ 進行中・今日 ${tw.label}</span>`;
+ }else if(it.cat==="PTT熱門"){
+  statusBadge=`<span class="badge soon">近期回報可用，需結帳確認</span>`;
  }else if(it.usableWeekdays){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
   statusBadge=`<span class="badge status-active">✅ 目前可用・今日可用（${days}限定）</span>`;
@@ -162,7 +164,7 @@ function badge(it){const st=statusOf(it),n=st.n;
  const dlText=tw?String(it.deadlineText).replace(/\s*\d{1,2}:\d{2}\s*[–—~～-]\s*\d{1,2}:\d{2}/,""):it.deadlineText;
  let main;
  // PTT 沒給期限的卡：發文日/推數照顯示，另外明講期限未提供，不要讓人以為那是截止日
- if(n===null&&it.cat==="PTT熱門")main=`<span class="badge">🔥 ${dlText}</span> <span class="badge no-deadline">期限未提供・以原文為準</span>`;
+ if(n===null&&it.cat==="PTT熱門")main=`<span class="badge">🔥 ${dlText}</span> <span class="badge no-deadline">官方期限未公開・PTT使用者回報，非官方確認・以原文及結帳為準</span>`;
  else if(n===null)main=`<span class="badge">⏰ ${dlText}</span>`;
  else if(n===0){const now=new Date();
   // R6：當日截止、18:00 後改標今晚倒數，提醒今晚就要用掉
@@ -173,11 +175,13 @@ function badge(it){const st=statusOf(it),n=st.n;
  else if(n<=3)main=`<span class="badge soon">⏰ 剩 ${n} 天・${dlText}</span>`;
  else main=`<span class="badge">⏰ 剩 ${n} 天・${dlText}</span>`;
  return `${statusBadge} ${main}`}
+function isAffiliate(it){const s=it.source||"";return !!it.affiliate||s.startsWith("/go/")||/aff(clkr|tck|ckr)/.test(s)}
 function srcLabel(it){const s=it.source||"";
- if(it.cat==="PTT熱門")return "PTT原文 ↗";
- if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com/.test(s))return "媒體來源 ↗";
- if(/facebook\.com/.test(s))return "品牌社群來源 ↗";
- if(s.startsWith("/go/")||/aff(clkr|tck|ckr)/.test(s))return "官方來源（含分潤連結）↗";
+ if(it.sourceLabel)return it.sourceLabel;
+ if(it.cat==="PTT熱門")return "PTT原文（使用者回報，非官方確認）↗";
+ if(/supertaste\.tvbs|ettoday|udn\.com|chinatimes|ltn\.com|rti\.org\.tw|nownews/.test(s))return "媒體報導 ↗";
+ if(/facebook\.com|instagram\.com/.test(s))return "品牌社群來源 ↗";
+ if(isAffiliate(it))return "官方活動頁 ↗";
  return "官方來源 ↗"}
 function cleanTitle(it){return it.cat==="PTT熱門"?it.title.replace(/^\s*[\[【][^\]】]+[\]】]\s*/,""):it.title}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
@@ -193,7 +197,7 @@ function card(it){
    <div class="row">${badge(it)}${r6?" "+r6:""}</div>
    <p class="small">條件：${esc(it.condition)}</p>
    ${it.link?`<div class="row"><a class="copy" style="text-decoration:none" href="${it.link}">看完整價目表 →</a></div>`:""}
-   <div class="card-foot"><p class="verified"><span>最後查證日：${it.verified}</span><a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a></p><span class="card-actions"><a class="permalink" href="/?deal=${id}" aria-label="這則優惠的固定連結：${esc(title)}">固定連結</a><button type="button" class="share-btn" data-share="${id}" aria-label="分享：${esc(title)}">🔗 分享</button></span></div>
+   <div class="card-foot"><p class="verified"><span>最後查證日：${it.verified}</span><a class="src" href="${it.source}" target="_blank" rel="noopener">${srcLabel(it)}</a>${isAffiliate(it)?' <span class="badge muted">分潤連結</span>':""}${it.source2?` <a class="src" href="${esc(it.source2)}" target="_blank" rel="noopener">${esc(it.source2Label||"第二來源 ↗")}</a>`:""}</p><span class="card-actions"><a class="permalink" href="/?deal=${id}" aria-label="這則優惠的固定連結：${esc(title)}">固定連結</a><button type="button" class="share-btn" data-share="${id}" aria-label="分享：${esc(title)}">🔗 分享</button></span></div>
   </article>`}
 // R6：每卡分享文字＝標題＋重點（條件）＋期限＋來源，複製後可直接貼給朋友
 function shareText(it){
@@ -213,14 +217,14 @@ function shareText(it){
  else if(it.usableWeekdays&&!it.usableWeekdays.includes(taipeiNow().day))
   lines.push(`🚫 今日不適用，只有${it.usableWeekdays.map(d=>WD[d]).join("、")}能用（檔期進行中）`);
  else{const tw=timeWindow(it),mins=taipeiNow().minutes;
-  lines.push(tw?(mins<tw.start?`⏰ 尚未開始・今日 ${tw.label}`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 進行中・今日 ${tw.label}`):"✅ 目前可用");}
+  lines.push(tw?(mins<tw.start?`⏰ 尚未開始・今日 ${tw.label}`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 進行中・今日 ${tw.label}`):(it.cat==="PTT熱門"?"近期回報可用，需結帳確認（PTT使用者回報，非官方確認）":"✅ 目前可用"));}
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`條件：${point}`);
  if(it.code)lines.push(`代碼：${it.code}`);
  lines.push(`期限：${it.deadlineText||"見來源"}${it.deadline&&!(it.deadlineText||"").includes(it.deadline.slice(0,4))?`（至 ${it.deadline.split("-").map(Number).join("/")}）`:""}`);
  lines.push(`這則優惠：${shareUrl(it)}`);
- lines.push(`官方來源：${abs(it.link||it.source)}`);
+ lines.push(`${srcLabel(it).replace(/ ↗$/,"")}：${abs(it.link||it.source)}${isAffiliate(it)?"（分潤連結）":""}`);
  lines.push("🍗 肯德基優惠碼：https://kdggcoupon.com/｜🍕 必勝客優惠碼：https://psk.kdggcoupon.com/");
  return lines.join("\n");
 }

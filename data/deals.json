@@ -85,7 +85,10 @@
       "source": "https://www.instagram.com/p/DhodvI2iR0i/",
       "verified": "2027-01-01",
       "pick": true,
-      "pickOrder": 3
+      "pickOrder": 3,
+      "coffeeBrand": "7-ELEVEN",
+      "coffeeType": "寄杯",
+      "sourceLabel": "品牌社群來源 ↗"
     },
     {
       "cat": "超商",
@@ -101,13 +104,59 @@
     {
       "cat": "超商",
       "brand": "萊爾富",
+      "title": "Hi Café寄杯：大杯美式買30送30（共60杯）",
+      "code": "",
+      "deadline": "2027-01-05",
+      "deadlineText": "購買至2027/1/5；兌換截止官方未提供／待確認",
+      "condition": "寄杯：總價NT$1,350÷60杯＝平均每杯NT$22.5。萊爾富官方頁確認活動名稱與2026/12/9–2027/1/5活動期；總價與平均每杯價為2026/12/28媒體報導，待官方價格核實，購買前以官方結帳金額為準。兌換截止官方未提供，不要用購買截止推算",
+      "source": "https://hievent.hilife.com.tw/HiShare/Menu/",
+      "sourceLabel": "官方來源（活動名稱與期間）↗",
+      "source2": "https://www.womenshealthmag.com/tw/food-nutrition/restaurant/a74801378/2027-new-year-coffee-deals-711-familymart-hilife-okmart-starbucks/",
+      "source2Label": "媒體報導（總價，待官方價格核實）↗",
+      "verified": "2027-01-02",
+      "id": "hilife-coffee-americano-30plus30",
+      "coffeeBrand": "萊爾富",
+      "coffeeType": "寄杯",
+      "coffeeItem": "大杯美式",
+      "paidAmount": 1350,
+      "totalQuantity": 60,
+      "unitPrice": 22.5,
+      "priceStatus": "media-reported-pending-official"
+    },
+    {
+      "cat": "超商",
+      "brand": "萊爾富",
+      "title": "Hi Café寄杯：大杯拿鐵買30送25（共55杯）",
+      "code": "",
+      "deadline": "2027-01-05",
+      "deadlineText": "購買至2027/1/5；兌換截止官方未提供／待確認",
+      "condition": "寄杯：總價NT$1,650÷55杯＝平均每杯NT$30。萊爾富官方頁確認活動名稱與2026/12/9–2027/1/5活動期；總價與平均每杯價為2026/12/28媒體報導，待官方價格核實，購買前以官方結帳金額為準。兌換截止官方未提供，不要用購買截止推算",
+      "source": "https://hievent.hilife.com.tw/HiShare/Menu/?listid=A02",
+      "sourceLabel": "官方來源（活動名稱與期間）↗",
+      "source2": "https://www.womenshealthmag.com/tw/food-nutrition/restaurant/a74801378/2027-new-year-coffee-deals-711-familymart-hilife-okmart-starbucks/",
+      "source2Label": "媒體報導（總價，待官方價格核實）↗",
+      "verified": "2027-01-02",
+      "id": "hilife-coffee-latte-30plus25",
+      "coffeeBrand": "萊爾富",
+      "coffeeType": "寄杯",
+      "coffeeItem": "大杯拿鐵",
+      "paidAmount": 1650,
+      "totalQuantity": 55,
+      "unitPrice": 30,
+      "priceStatus": "media-reported-pending-official"
+    },
+    {
+      "cat": "超商",
+      "brand": "萊爾富",
       "title": "Hi Café：大杯卡布奇諾買一送一、特濃美式/拿鐵第2杯5元",
       "code": "",
       "deadline": "2027-01-05",
       "deadlineText": "12/9–2027/1/5",
       "condition": "門市現購當場領取，不寄杯",
       "source": "https://hievent.hilife.com.tw/HiShare/Menu/",
-      "verified": "2026-12-27"
+      "verified": "2026-12-27",
+      "coffeeBrand": "萊爾富",
+      "coffeeType": "現購"
     },
     {
       "cat": "超商",
@@ -116,7 +165,7 @@
       "code": "",
       "deadline": "2027-01-03",
       "deadlineText": "12/12–2027/1/3 每週六日10:00–14:00",
-      "condition": "門市現購，限指定時段品項",
+      "condition": "門市現購，限週六日10:00–14:00指定品項；來源為媒體報導，非萊爾富官方活動頁，品項與供應以門市公告為準",
       "source": "https://www.ettoday.net/news/20261209/3285504.htm",
       "verified": "2026-12-27",
       "usableWeekdays": [
@@ -124,18 +173,21 @@
         0
       ],
       "pick": true,
-      "pickOrder": 1
+      "pickOrder": 1,
+      "coffeeBrand": "萊爾富",
+      "coffeeType": "現購",
+      "sourceLabel": "媒體報導 ↗"
     },
     {
       "cat": "餐飲",
       "brand": "麥當勞",
-      "title": "2026霹靂甜心卡買A送B；1+1星級點69元起",
+      "title": "2026霹靂甜心卡買A送B；1+1星級點紅區+白區NT$69",
       "code": "",
       "deadline": "2027-03-31",
       "deadlineText": "甜心卡至2027/3/31",
-      "condition": "購卡綁定APP；不適用外送平台",
+      "condition": "1+1星級點：紅區選1、白區選1，麥當勞官方頁標NT$69（2027/1/2查證，舊NT$50組合已更正）；甜心卡購卡綁定APP；不適用外送平台。實際組合、門市供應與金額以官方APP／門市為準",
       "source": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
-      "verified": "2026-12-27"
+      "verified": "2027-01-02"
     },
     {
       "cat": "餐飲",
@@ -414,7 +466,8 @@
       "condition": "官網限定；官方貼文未列適用品項，適用商品以官網活動頁為準",
       "source": "https://affclkr.com/track/clicks/1765/c627c2bc9b0623d8fc8fec23d62e9e44246b4bcd63b2a0f90667b40071401de3c021e7e5593c99616c",
       "verified": "2027-01-02",
-      "id": "ob-plus1-20270104"
+      "id": "ob-plus1-20270104",
+      "affiliate": true
     },
     {
       "cat": "購物",
@@ -426,7 +479,8 @@
       "condition": "LINE Pay每週一（1/4–3/29）單筆滿600元回饋8% LINE POINTS，單筆上限50點、每月限2次；悠遊卡每週三（1/6–3/31）量販滿599元折50元、樂家康/Mia C'bon滿299元折24元，每卡每週限1次；icash Pay每月10日後的週五六日單筆滿600元回饋5% OPENPOINT，綁uniopen聯名卡再加碼3%（不適用萬家福線上商城）；銀聯卡量販單筆滿3,000元週一至四折150元、週五至日折250元。部分Mia C'bon門市不參加，額滿與排除品項以官方活動頁為準",
       "source": "https://afftck.com/track/clicks/4459/c627c2bc9b0622d8ff8eec23d62e9e44246b4bcd63b2a0f90364b70c71401de3c021e7e5593c99616c",
       "verified": "2027-01-02",
-      "id": "wan-jia-fu-payment-2027q1"
+      "id": "wan-jia-fu-payment-2027q1",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -437,7 +491,8 @@
       "deadlineText": "即日起至2027/1/31，適用1/10–5/31出發",
       "condition": "每人限用2次；東京迪士尼、環球影城、JR PASS、機票不適用",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -448,7 +503,8 @@
       "deadlineText": "2027/1/1–1/31",
       "condition": "須刷國泰世華CUBE卡，全球商品（部分除外），每月限量500組",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -459,7 +515,8 @@
       "deadlineText": "2027/1/1–1/31",
       "condition": "限JCB晶緻卡/極緻卡，每帳號每月限用1次；日本環球影城、JR PASS等不適用",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -470,7 +527,8 @@
       "deadlineText": "2027/1/1–1/31",
       "condition": "須刷玉山國旅卡；日本環球影城、香港迪士尼、JR PASS等不適用",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -481,7 +539,8 @@
       "deadlineText": "2027/1/1–1/31，出發至2027/6/30",
       "condition": "須刷玉山信用卡（全卡適用），每帳號限用2次",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -492,7 +551,8 @@
       "deadlineText": "2027/1/1–6/30",
       "condition": "限中信uniopen卡；每月限量650組，活動期間每人限用6次",
       "source": "https://affclkr.com/track/clicks/2652/c627c2bc9b0622d8fd8cec23d62e9e44246b4bcd63b2a0f90566b70771401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.kkday.com%252Fzh-tw%252Fblog%252F25229%252Fkkday-bank-coupon",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -500,8 +560,8 @@
       "title": "週週檔：週一門票買1送1、週三日韓5折、週五國旅優惠、週日全球5折",
       "code": "",
       "deadline": "",
-      "deadlineText": "每週一、三、五、日",
-      "condition": "數量有限，以結帳顯示為準",
+      "deadlineText": "週期性活動：每週一、三、五、日；官方頁未載截止日",
+      "condition": "週一景點門票買1送1、週三日韓商品5折、週五國旅優惠、週日全球商品5折；數量有限、可能需於APP領碼搶購。官方頁未載活動截止日，查證日較早，請以官方活動頁與結帳顯示為準",
       "source": "https://afftck.site/track/clicks/3731/c627c2bc9b0622d8fd8dec23d62e9e44246b4bcd63b2a0f90467b10471401de3c021e7e5593c99616c?t=https%253A%252F%252Fwww.klook.com%252Fzh-TW%252Fblog%252Fklook-discount-collection%252F",
       "verified": "2026-12-31",
       "usableWeekdays": [
@@ -509,7 +569,8 @@
         3,
         5,
         0
-      ]
+      ],
+      "affiliate": true
     },
     {
       "cat": "旅遊",
@@ -517,10 +578,10 @@
       "title": "台灣景點票券、體驗95折",
       "code": "TWHOT5",
       "deadline": "",
-      "deadlineText": "送完為止",
-      "condition": "指定票券/體驗適用",
+      "deadlineText": "送完為止（無固定到期日）",
+      "condition": "適用台灣景點票券、活動體驗等指定商品享95折；不適用商品與排除條件官方頁未逐項列明，輸入代碼後以結帳顯示為準。無固定到期日、送完為止",
       "source": "https://tw.trip.com/blog/tw-promo-code",
-      "verified": "2026-12-27"
+      "verified": "2027-01-02"
     },
     {
       "cat": "政府補助",
@@ -529,9 +590,9 @@
       "code": "",
       "deadline": "2027-12-31",
       "deadlineText": "1/1 09:00起受理，至2027/12/31 17:00",
-      "condition": "同一地址每6.88平方公尺限核1戶，超額又協議不成同批全數駁回；資格與期限依國土管理署官方公告",
+      "condition": "主要資格：國內設有戶籍的成年國民（特定未成年人例外）；家庭成員均無自有房屋；平均每人每月所得低於租屋所在地門檻（一般低於最低生活費3倍，新婚／育兒家庭3.5倍）；承租房屋須具房屋稅籍且已保存登記或取得合法證明、供居住使用、租金不超過上限；原則未重複接受其他住宅協助；出租人／屋主不得為家庭成員或直系親屬。計畫74萬戶是計畫戶數，不等於保證核定名額，仍須審查。同一地址每6.88平方公尺限核1戶，超額又協議不成同批全數駁回。完整資格以國土管理署官方公告為準",
       "source": "https://www.nlma.gov.tw/ch/legislation/law&regunu/7312",
-      "verified": "2027-01-01"
+      "verified": "2027-01-02"
     },
     {
       "cat": "政府補助",
@@ -540,11 +601,12 @@
       "code": "",
       "deadline": "2027-08-31",
       "deadlineText": "登記1/20起分流、1/25全面開放；領取至8/31",
-      "condition": "登記入帳1/20起連續5天依身分證字號尾數分流預登記，1/25全面開放登記，首批1/26入帳；直接入帳1/26、ATM領現2/15、郵局領現2/22開放。尚未開放領取，登記網站細節等行政院1月上旬說明，可疑連結先打165查證",
+      "condition": "來源為媒體報導引述官方說明，登記網站與細節以行政院／財政部正式公告為準；登記入帳1/20起連續5天依身分證字號尾數分流預登記，1/25全面開放登記，首批1/26入帳；直接入帳1/26、ATM領現2/15、郵局領現2/22開放。尚未開放領取，登記網站細節等行政院1月上旬說明，可疑連結先打165查證",
       "source": "https://www.rti.org.tw/news?uid=3&pid=1060940",
       "verified": "2027-01-02",
       "id": "gov-cash-10000-2027",
-      "startDate": "2027-01-20"
+      "startDate": "2027-01-20",
+      "sourceLabel": "媒體報導／引述官方說明 ↗"
     },
     {
       "cat": "各大速食價目表",
@@ -561,11 +623,11 @@
     {
       "cat": "各大速食價目表",
       "brand": "麥當勞 McDonald's",
-      "title": "麥當勞完整餐點價目表：大麥克、麥香鷄、薯條、早餐（72項）",
+      "title": "麥當勞完整餐點價目表：大麥克、麥香鷄、薯條、早餐（71項）",
       "code": "",
       "deadline": "",
       "deadlineText": "門市參考價・人工核對更新",
-      "condition": "門市參考價，可搜尋品項；特殊門市／外送可能不同，以門市與APP為準",
+      "condition": "門市參考價，可搜尋品項；特殊門市／外送可能不同，以門市與APP為準。1+1星級點NT$69於2027/1/2依官方頁更新，其餘品項2026/12/29人工核對",
       "source": "https://www.mcdonalds.com/tw/zh-tw/full-menu.html",
       "verified": "2026-12-29",
       "link": "menu-mcdonalds"
