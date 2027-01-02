@@ -3282,7 +3282,7 @@ function seoStatus(it, today) {
     return "🚫 今日不適用・只有" + it.usableWeekdays.map(d => wd[d]).join("、") + " " + label + "能用";
   }
   if (it.cat === "PTT熱門") return "近期回報可用，需結帳確認" + (!it.deadline ? "・官方期限未公開，PTT使用者回報，非官方確認，以原文及結帳為準" : "");
-  if (!it.deadline && /週期性/.test(String(it.deadlineText || ""))) return "週期性活動；官方頁未載截止日";
+  if (!it.deadline && /週期性|常態/.test(String(it.deadlineText || ""))) return "常態／週期性活動；官方頁未載截止日";
   if (!it.deadline && /送完為止/.test(String(it.deadlineText || ""))) return "送完為止（無固定到期日）";
   return "";
 }
@@ -3295,12 +3295,30 @@ function seoCard(it, today) {
     ? '<a class="src" href="/' + seoEsc(it.link) + '">看完整價目表 →</a>'
     : '<a class="src" href="/?deal=' + seoEsc(seoDealId(it)) + '">這則優惠的固定連結</a>';
   const status = seoStatus(it, today || seoToday());
-  const price = it.paidAmount && it.totalQuantity
+  const officialUnit = it.priceStatus === "official" && it.paidAmount && it.totalQuantity;
+  const price = officialUnit
     ? "NT$" + Number(it.paidAmount).toLocaleString("en-US") + "÷" + it.totalQuantity + "杯＝平均每杯NT$" + (Math.round(it.paidAmount / it.totalQuantity * 10) / 10)
     : seoPrice(it);
+  // 咖啡卡結構化欄位（規格）：型態／品項杯數、購買與兌換期限分欄、來源種類
+  let coffeeMeta = "";
+  if (it.coffeeBrand) {
+    const bits = [];
+    if (it.offer_type) bits.push("型態：" + it.offer_type);
+    if (it.product_name) bits.push("品項：" + it.product_name);
+    if (it.paid_quantity != null && it.bonus_quantity) bits.push("買" + it.paid_quantity + "送" + it.bonus_quantity + "，共" + it.total_redeemable_quantity + "杯");
+    else if (it.total_redeemable_quantity) bits.push("共" + it.total_redeemable_quantity + "杯");
+    if (bits.length) coffeeMeta += '<p class="small">' + seoEsc(bits.join("｜")) + "</p>";
+    const pbits = [];
+    if (it.purchase_start || it.purchase_end) pbits.push("購買期限：" + (it.purchase_start || "官方未提供") + "–" + (it.purchase_end || "官方未提供"));
+    else if (it.offer_type === "寄杯") pbits.push("購買期限：官方未提供");
+    if (it.offer_type === "寄杯") pbits.push("兌換期限：" + (it.redemption_end || it.redemption_note || "官方未提供"));
+    if (it.source_type) pbits.push("來源種類：" + it.source_type);
+    if (pbits.length) coffeeMeta += '<p class="small">' + seoEsc(pbits.join("｜")) + "</p>";
+  }
   return '<article class="card"><div class="brand">' + seoEsc(it.brand) + (it.pick ? ' <span class="badge pick">⭐ 今日精選</span>' : "") + "</div>"
     + '<h3 class="title">' + seoEsc(title) + "</h3>"
     + (status ? '<p class="small">狀態：' + seoEsc(status) + "</p>" : "")
+    + coffeeMeta
     + '<p class="small">價格／優惠：' + seoEsc(price) + (it.code ? "｜優惠代碼：" + seoEsc(it.code) : "") + "</p>"
     + '<p class="small">' + seoEsc(deadline) + "</p>"
     + (it.condition ? '<p class="small">條件：' + seoEsc(it.condition) + "</p>" : "")
@@ -3318,16 +3336,16 @@ function seoSummary(data, pathname) {
     const brands = ["7-ELEVEN", "全家", "萊爾富", "OKmart"];
     const coffee = active.filter(it => it.coffeeBrand || SEO_TOPICS[pathname].test(it));
     let html = "<h2>目前超商咖啡優惠（" + coffee.length + " 則）</h2>" + note
-      + '<p class="small">寄杯與門市現購分開列；平均每杯價只用來比較同一品牌、同一品項／杯型、同一型態的優惠，不跨品項宣稱最便宜。購買期限與兌換期限分開標示，官方未提供的兌換截止不推算。</p>';
+      + '<p class="small">寄杯與門市現購分開列；只有官方明列實付金額才計算平均每杯價（實付÷總可兌杯數），媒體報導價格不計入比較、不寫成官方確認。平均每杯價只比較同一品牌、同一品項／杯型、同一型態，不跨品項宣稱最便宜。購買期限與兌換期限分欄標示，官方未提供的兌換截止不推算。</p>';
     for (const brand of brands) {
       const list = coffee.filter(it => (it.coffeeBrand || it.brand) === brand);
       html += "<h2>" + seoEsc(brand) + "</h2>";
-      if (!list.length) { html += '<p class="small">目前無已查證優惠。</p>'; continue; }
+      if (!list.length) { html += '<p class="small">目前無已查證優惠' + (brand === "OKmart" ? "（官方 OK mall 有預售、跨店領取服務，但本次未找到仍有效的 OKCAFE 寄杯活動，不以過期活動補位）" : "") + "。</p>"; continue; }
       for (const type of ["寄杯", "現購"]) {
         const group = list.filter(it => (it.coffeeType || "現購") === type)
           .sort((a, b) => {
-            const ua = a.paidAmount && a.totalQuantity ? a.paidAmount / a.totalQuantity : null;
-            const ub = b.paidAmount && b.totalQuantity ? b.paidAmount / b.totalQuantity : null;
+            const ua = a.priceStatus === "official" && a.paidAmount && a.totalQuantity ? a.paidAmount / a.totalQuantity : null;
+            const ub = b.priceStatus === "official" && b.paidAmount && b.totalQuantity ? b.paidAmount / b.totalQuantity : null;
             if (ua !== null && ub !== null) return ua - ub;
             if (ua !== null) return -1;
             if (ub !== null) return 1;
