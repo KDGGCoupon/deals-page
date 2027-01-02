@@ -82,6 +82,16 @@ function statusOf(it){
  return{key:"active",label:"目前可用",start,n};
 }
 const WD=["週日","週一","週二","週三","週四","週五","週六"];
+// 限星期／限時段優惠一律以台北時間判斷，避免裝置時區不同造成進行中／尚未開始誤判。
+function taipeiNow(){
+ try{
+  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+  const get=t=>(parts.find(x=>x.type===t)||{}).value||"";
+  const day={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[get("weekday")];
+  if(day!==undefined)return{day,minutes:(Number(get("hour"))%24)*60+Number(get("minute"))};
+ }catch(e){}
+ const n=new Date();return{day:n.getDay(),minutes:n.getHours()*60+n.getMinutes()};
+}
 // R6：PTT 推文回報疑額滿偵測（沒了／額滿／已結束／搶光等），命中者加警示並往後排
 function pttSuspect(it){
  if(it.cat!=="PTT熱門")return false;
@@ -132,7 +142,7 @@ function badge(it){const st=statusOf(it),n=st.n;
   return `<span class="badge status-ended">⛔ 已結束</span> <span class="badge exp">期限 ${endedDeadlineText(it)}</span>`;
  const tw=timeWindow(it);
  // R10 P1-2：今日不適用時不再掛綠色「目前可用」，改中性灰底「檔期進行中」，避免紅綠矛盾
- if(it.usableWeekdays&&!it.usableWeekdays.includes(new Date().getDay())){
+ if(it.usableWeekdays&&!it.usableWeekdays.includes(taipeiNow().day)){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
   return `<span class="badge not-today">🚫 今日不適用・只有${days}能用</span><span class="badge muted">檔期進行中</span> <span class="badge muted">活動期限 ${it.deadlineText}${n!==null&&n>=0?`・剩 ${n} 天`:""}</span>`;
  }
@@ -140,10 +150,10 @@ function badge(it){const st=statusOf(it),n=st.n;
  // R12：未開賣顯示完整時段含結束時間，如「今日10:00–14:00（尚未開賣）」
  let statusBadge;
  if(tw){
-  const now=new Date(),mins=now.getHours()*60+now.getMinutes();
-  statusBadge=mins<tw.start?`<span class="badge soon">⏰ 今日${tw.label}（尚未開賣）</span>`
+  const mins=taipeiNow().minutes;
+  statusBadge=mins<tw.start?`<span class="badge soon">⏰ 尚未開始・今日 ${tw.label}</span>`
    :mins>=tw.end?`<span class="badge exp">今日時段已結束・${tw.label}</span>`
-   :`<span class="badge status-active">✅ 目前可用・今日 ${tw.label}</span>`;
+   :`<span class="badge status-active">✅ 進行中・今日 ${tw.label}</span>`;
  }else if(it.usableWeekdays){
   const days=it.usableWeekdays.map(d=>WD[d]).join("、");
   statusBadge=`<span class="badge status-active">✅ 目前可用・今日可用（${days}限定）</span>`;
@@ -200,10 +210,10 @@ function shareText(it){
  const lines=[`💰 ${priceHook?priceHook+"｜":""}【${it.brand}】${cleanTitle(it)}`];
  if(st.key==="upcoming")lines.push(`🕐 尚未開始，${fmtMD(st.start)} 才開始，先不要白跑`);
  else if(st.key==="ended")lines.push("⛔ 這則優惠已結束");
- else if(it.usableWeekdays&&!it.usableWeekdays.includes(new Date().getDay()))
+ else if(it.usableWeekdays&&!it.usableWeekdays.includes(taipeiNow().day))
   lines.push(`🚫 今日不適用，只有${it.usableWeekdays.map(d=>WD[d]).join("、")}能用（檔期進行中）`);
- else{const tw=timeWindow(it),now=new Date(),mins=now.getHours()*60+now.getMinutes();
-  lines.push(tw?(mins<tw.start?`⏰ 今日${tw.label}（尚未開賣）`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 目前可用・今日 ${tw.label}`):"✅ 目前可用");}
+ else{const tw=timeWindow(it),mins=taipeiNow().minutes;
+  lines.push(tw?(mins<tw.start?`⏰ 尚未開始・今日 ${tw.label}`:mins>=tw.end?`今日時段已結束（${tw.label}）`:`✅ 進行中・今日 ${tw.label}`):"✅ 目前可用");}
  if(pttSuspect(it))lines.push("⚠ 推文回報疑額滿，先確認還有沒有");
  if(pttEarly(it))lines.push("🌅 早場限定");
  if(point)lines.push(`條件：${point}`);
@@ -358,8 +368,8 @@ function render(){
  bindCards();
 }
 // R6：頁面開著跨過 11:00／18:00 或整點時自動重繪，讓早場／今晚倒數標籤跟上時間
-let lastHour=new Date().getHours();
-setInterval(()=>{const h=new Date().getHours();
+let lastHour=Math.floor(taipeiNow().minutes/60);
+setInterval(()=>{const h=Math.floor(taipeiNow().minutes/60);
  if(DATA&&h!==lastHour){lastHour=h;render()}},30000);
 fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`共 ${activeCount()} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`;
