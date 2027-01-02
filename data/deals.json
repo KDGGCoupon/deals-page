@@ -1,7 +1,7 @@
 {
   "updatedAt": "2027-01-02",
   "pickDate": "2027-01-02",
-  "pttUpdatedAt": "2027-01-02T14:59:05+08:00",
+  "pttUpdatedAt": "2027-01-02T18:56:55+08:00",
   "categories": [
     "PTT熱門",
     "超商",
@@ -20,11 +20,11 @@
       "title": "[情報] 蝦皮7-11商品卡",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・65推",
+      "deadlineText": "1/1・67推",
       "condition": "蝦皮7-11商品卡20張500元、面額共1萬元售價8,526元（約85折，各帳號價格可能不同）；推文提醒實體卡不能存APP歸戶、條碼要保存好，另有10張約4,350元版本，1/2有人看到8,800元，有人回報買太多被蝦皮取消，詳見原文",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
       "verified": "2027-01-02",
-      "pushes": 65
+      "pushes": 67
     },
     {
       "cat": "PTT熱門",
@@ -68,11 +68,11 @@
       "title": "[情報] food熊貓會員 免費大冰奶",
       "code": "",
       "deadline": "",
-      "deadlineText": "1/1・23推",
+      "deadlineText": "1/1・24推",
       "condition": "foodpanda pro會員輸入優惠碼「請你吃早餐」，早餐店外帶自取折45元；1/2上午仍有人成功使用，10:44有人回報今日達上限、13:29又有人用成功，可用與否時有時無，以APP結帳顯示為準",
       "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
       "verified": "2027-01-02",
-      "pushes": 23
+      "pushes": 24
     },
     {
       "cat": "超商",
@@ -403,6 +403,18 @@
         5
       ],
       "id": "cosmed-esun-friday-988"
+    },
+    {
+      "cat": "購物",
+      "brand": "OB嚴選",
+      "title": "官網限定加1元多1件（限時72小時）",
+      "code": "",
+      "deadline": "2027-01-04",
+      "deadlineText": "1/1 11:00–1/4 10:59",
+      "condition": "官網限定；官方貼文未列適用品項，適用商品以官網活動頁為準",
+      "source": "https://www.instagram.com/reel/DhryrFAAbRn/",
+      "verified": "2027-01-02",
+      "id": "ob-plus1-20270104"
     },
     {
       "cat": "旅遊",
