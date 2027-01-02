@@ -215,7 +215,7 @@
       "deadline": "2027-12-31",
       "deadlineText": "至2027/12/31，輸碼後14天有效",
       "condition": "限Uber Eats新用戶、單筆商品小計滿80元、指定美食外送/外帶商家，生鮮雜貨不適用；限量100,000組",
-      "source": "/go/ubereats?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh-tw%2Fblog%2F2025-partnership-firstbank%2F",
+      "source": "https://www.uber.com/tw/zh-tw/blog/2025-partnership-firstbank/",
       "verified": "2027-01-01"
     },
     {
@@ -259,7 +259,7 @@
       "deadline": "2027-11-30",
       "deadlineText": "至2027/11/30",
       "condition": "限新戶送機至指定機場，不適用接機",
-      "source": "/go/uber?t=https%3A%2F%2Fwww.uber.com%2Ftw%2Fzh-tw%2Fblog%2Fchinaairlines-promo-2027%2F",
+      "source": "https://www.uber.com/tw/zh-tw/blog/chinaairlines-promo-2027/",
       "verified": "2026-12-27"
     },
     {
