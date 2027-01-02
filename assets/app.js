@@ -379,8 +379,8 @@ fetch("data/deals.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{DATA=d;
  $("#updated").textContent=`共 ${activeCount()} 條優惠・更新於 ${d.updatedAt.split("-").map(Number).join("/")}（每日更新，PTT熱門 08/11/15/19/23 時）`;
  readUrlState(); // 先還原 ?deal=／?cat=&q=，分類膠囊才會亮在正確位置
  const cats=["全部","今日精選",...d.categories];
- $("#tabs").innerHTML=cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":c==="今日精選"?"⭐ "+pickShort():(ICONS[c]||"🎁")+" "+c}</button>`).join("");
- document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{dealSlug=null;dealMissing=false;cat=b.dataset.cat;markTabs();syncUrl();render()});
+ $("#tabs").innerHTML=`<a class="tab tab-link" href="/coffee-deals">☕ 咖啡比較 →</a>`+cats.map(c=>`<button class="tab${c===cat?" on":""}" data-cat="${c}">${c==="全部"?"全部":c==="今日精選"?"⭐ "+pickShort():(ICONS[c]||"🎁")+" "+c}</button>`).join("");
+ document.querySelectorAll("button.tab").forEach(b=>b.onclick=()=>{dealSlug=null;dealMissing=false;cat=b.dataset.cat;markTabs();syncUrl();render()});
  ["q","onlyCode","hideExpired"].forEach(id=>$("#"+id).addEventListener("input",()=>{dealSlug=null;dealMissing=false;syncUrl();render()}));
  window.addEventListener("popstate",()=>{readUrlState();markTabs();render()});
  render();
